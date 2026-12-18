@@ -9,7 +9,7 @@
     "RevisionHistory": [
       {
         "Number": "1",
-        "Date": "2026-11-03T23:12:16Z",
+        "Date": "2026-12-10T18:40:51Z",
         "Description": "current"
       }
     ]
@@ -4465,7 +4465,7 @@
       "Threats": [
         {
           "Type": "Impact",
-          "Severity": "moderate"
+          "Severity": "important"
         }
       ],
       "References": null,
