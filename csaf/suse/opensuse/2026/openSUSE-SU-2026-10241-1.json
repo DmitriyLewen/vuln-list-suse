@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_10241-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_10241-1.json"
       },
       {
         "category": "self",
@@ -66,7 +66,7 @@
     ],
     "title": "cacti-1.2.30+git231.bca15e70c-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-09-17T16:54:43Z",
+      "current_release_date": "2026-12-02T09:56:04Z",
       "generator": {
         "date": "2026-02-24T00:00:00Z",
         "engine": {
@@ -96,10 +96,20 @@
           "date": "2026-09-17T16:54:43Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:14:42Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T09:56:04Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -115,7 +125,7 @@
                   "name": "cacti-0:1.2.30+git231.bca15e70c-1.1.aarch64",
                   "product_id": "cacti-0:1.2.30+git231.bca15e70c-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:cacti:cacti:1.2.30+git231.bca15e70c:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:cacti:cacti:1.2.30\\+git231.bca15e70c:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cacti@1.2.30+git231.bca15e70c-1.1?arch=aarch64"
                   }
                 }
@@ -133,7 +143,7 @@
                   "name": "cacti-0:1.2.30+git231.bca15e70c-1.1.ppc64le",
                   "product_id": "cacti-0:1.2.30+git231.bca15e70c-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:cacti:cacti:1.2.30+git231.bca15e70c:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:cacti:cacti:1.2.30\\+git231.bca15e70c:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cacti@1.2.30+git231.bca15e70c-1.1?arch=ppc64le"
                   }
                 }
@@ -151,7 +161,7 @@
                   "name": "cacti-0:1.2.30+git231.bca15e70c-1.1.s390x",
                   "product_id": "cacti-0:1.2.30+git231.bca15e70c-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:cacti:cacti:1.2.30+git231.bca15e70c:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:cacti:cacti:1.2.30\\+git231.bca15e70c:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cacti@1.2.30+git231.bca15e70c-1.1?arch=s390x"
                   }
                 }
@@ -169,7 +179,7 @@
                   "name": "cacti-0:1.2.30+git231.bca15e70c-1.1.x86_64",
                   "product_id": "cacti-0:1.2.30+git231.bca15e70c-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:cacti:cacti:1.2.30+git231.bca15e70c:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:cacti:cacti:1.2.30\\+git231.bca15e70c:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cacti@1.2.30+git231.bca15e70c-1.1?arch=x86_64"
                   }
                 }

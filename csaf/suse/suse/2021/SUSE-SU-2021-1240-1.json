@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2021_1240-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2021/suse-su-2021_1240-1.json"
       },
       {
         "category": "self",
@@ -291,7 +291,7 @@
     ],
     "title": "Security update for qemu",
     "tracking": {
-      "current_release_date": "2026-09-20T13:53:04Z",
+      "current_release_date": "2026-12-06T08:45:22Z",
       "generator": {
         "date": "2021-04-16T11:58:20Z",
         "engine": {
@@ -311,10 +311,20 @@
           "date": "2026-09-20T13:53:04Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T13:50:29Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:45:22Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -702,7 +712,7 @@
                   "name": "qemu-ipxe-0:1.0.0+-6.47.1.noarch",
                   "product_id": "qemu-ipxe-0:1.0.0+-6.47.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qemu:qemu:1.0.0+:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qemu:qemu:1.0.0\\+:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/qemu-ipxe@1.0.0+-6.47.1?arch=noarch\u0026upstream=qemu-0:1.0.0+-6.47.1.src.rpm"
                   }
                 }

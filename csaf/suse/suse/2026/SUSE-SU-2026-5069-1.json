@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_5069-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_5069-1.json"
       },
       {
         "category": "self",
@@ -381,7 +381,7 @@
     ],
     "title": "Security update for curl",
     "tracking": {
-      "current_release_date": "2026-11-03T21:51:25Z",
+      "current_release_date": "2026-12-09T19:57:53Z",
       "generator": {
         "date": "2026-11-03T08:13:44Z",
         "engine": {
@@ -401,10 +401,25 @@
           "date": "2026-11-03T21:51:25Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:06:59Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-13T19:19:04Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-09T19:57:53Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -5900,6 +5915,11 @@
           "category": "external",
           "summary": "SUSE Bug 1285018 for CVE-2026-92386",
           "url": "https://bugzilla.suse.com/1285018"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294320 for CVE-2026-92386",
+          "url": "https://bugzilla.suse.com/1294320"
         }
       ],
       "remediations": [
@@ -7604,6 +7624,11 @@
           "category": "external",
           "summary": "SUSE Bug 1285010 for CVE-2026-94266",
           "url": "https://bugzilla.suse.com/1285010"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1289483 for CVE-2026-94266",
+          "url": "https://bugzilla.suse.com/1289483"
         }
       ],
       "remediations": [

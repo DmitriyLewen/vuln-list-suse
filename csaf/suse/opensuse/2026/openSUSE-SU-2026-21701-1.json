@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_21701-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_21701-1.json"
       },
       {
         "category": "self",
@@ -306,7 +306,7 @@
     ],
     "title": "Security update for postgresql16",
     "tracking": {
-      "current_release_date": "2026-09-17T17:43:01Z",
+      "current_release_date": "2026-12-15T17:30:51Z",
       "generator": {
         "date": "2026-08-30T15:41:31Z",
         "engine": {
@@ -336,10 +336,25 @@
           "date": "2026-09-17T17:43:01Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T16:00:06Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-13T11:05:44Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T17:30:51Z",
+          "number": "7",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -5123,6 +5138,11 @@
           "category": "external",
           "summary": "SUSE Bug 1275048 for CVE-2026-18408",
           "url": "https://bugzilla.suse.com/1275048"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1295920 for CVE-2026-18408",
+          "url": "https://bugzilla.suse.com/1295920"
         }
       ],
       "remediations": [
@@ -5513,6 +5533,11 @@
           "category": "external",
           "summary": "SUSE Bug 1275046 for CVE-2026-6464",
           "url": "https://bugzilla.suse.com/1275046"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1290237 for CVE-2026-6464",
+          "url": "https://bugzilla.suse.com/1290237"
         }
       ],
       "remediations": [

@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_4665-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_4665-1.json"
       },
       {
         "category": "self",
@@ -1201,7 +1201,7 @@
     ],
     "title": "Security update for the Linux Kernel",
     "tracking": {
-      "current_release_date": "2026-10-28T17:55:47Z",
+      "current_release_date": "2026-12-01T16:11:13Z",
       "generator": {
         "date": "2026-10-14T12:53:55Z",
         "engine": {
@@ -1241,10 +1241,25 @@
           "date": "2026-10-28T17:55:47Z",
           "number": "6",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:02:10Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-27T10:09:19Z",
+          "number": "8",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-01T16:11:13Z",
+          "number": "9",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -2760,6 +2775,26 @@
           "category": "external",
           "summary": "SUSE Bug 1277850 for CVE-2026-68445",
           "url": "https://bugzilla.suse.com/1277850"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1292029 for CVE-2026-68445",
+          "url": "https://bugzilla.suse.com/1292029"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1292031 for CVE-2026-68445",
+          "url": "https://bugzilla.suse.com/1292031"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1292032 for CVE-2026-68445",
+          "url": "https://bugzilla.suse.com/1292032"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1292485 for CVE-2026-68445",
+          "url": "https://bugzilla.suse.com/1292485"
         }
       ],
       "remediations": [

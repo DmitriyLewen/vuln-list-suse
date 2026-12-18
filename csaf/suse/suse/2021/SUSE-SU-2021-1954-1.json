@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2021_1954-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2021/suse-su-2021_1954-1.json"
       },
       {
         "category": "self",
@@ -171,7 +171,7 @@
     ],
     "title": "Security update for containerd, docker, runc",
     "tracking": {
-      "current_release_date": "2026-09-20T13:59:01Z",
+      "current_release_date": "2026-12-06T08:46:08Z",
       "generator": {
         "date": "2021-06-11T08:45:35Z",
         "engine": {
@@ -191,10 +191,20 @@
           "date": "2026-09-20T13:59:01Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T13:57:21Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:46:08Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -270,7 +280,7 @@
                   "name": "runc-0:1.0.0~rc93-1.14.2.aarch64",
                   "product_id": "runc-0:1.0.0~rc93-1.14.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0~rc93:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0\\~rc93:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/runc@1.0.0~rc93-1.14.2?arch=aarch64\u0026upstream=runc-0:1.0.0~rc93-1.14.2.src.rpm"
                   }
                 }
@@ -324,7 +334,7 @@
                   "name": "runc-0:1.0.0~rc93-1.14.2.i586",
                   "product_id": "runc-0:1.0.0~rc93-1.14.2.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0~rc93:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0\\~rc93:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/runc@1.0.0~rc93-1.14.2?arch=i586\u0026upstream=runc-0:1.0.0~rc93-1.14.2.src.rpm"
                   }
                 }
@@ -480,7 +490,7 @@
                   "name": "runc-0:1.0.0~rc93-1.14.2.ppc64le",
                   "product_id": "runc-0:1.0.0~rc93-1.14.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0~rc93:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0\\~rc93:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/runc@1.0.0~rc93-1.14.2?arch=ppc64le\u0026upstream=runc-0:1.0.0~rc93-1.14.2.src.rpm"
                   }
                 }
@@ -558,7 +568,7 @@
                   "name": "runc-0:1.0.0~rc93-1.14.2.s390x",
                   "product_id": "runc-0:1.0.0~rc93-1.14.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0~rc93:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0\\~rc93:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/runc@1.0.0~rc93-1.14.2?arch=s390x\u0026upstream=runc-0:1.0.0~rc93-1.14.2.src.rpm"
                   }
                 }
@@ -636,7 +646,7 @@
                   "name": "runc-0:1.0.0~rc93-1.14.2.x86_64",
                   "product_id": "runc-0:1.0.0~rc93-1.14.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0~rc93:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0\\~rc93:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/runc@1.0.0~rc93-1.14.2?arch=x86_64\u0026upstream=runc-0:1.0.0~rc93-1.14.2.src.rpm"
                   }
                 }

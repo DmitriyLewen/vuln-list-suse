@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2020_0081-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2020/suse-su-2020_0081-1.json"
       },
       {
         "category": "self",
@@ -121,7 +121,7 @@
     ],
     "title": "Security update for crowbar-core, crowbar-openstack, openstack-horizon-plugin-monasca-ui, openstack-monasca-api, openstack-monasca-log-api, openstack-neutron, rubygem-puma, rubygem-rest-client",
     "tracking": {
-      "current_release_date": "2026-09-20T13:23:46Z",
+      "current_release_date": "2026-12-06T08:42:05Z",
       "generator": {
         "date": "2020-01-13T09:38:16Z",
         "engine": {
@@ -141,10 +141,20 @@
           "date": "2026-09-20T13:23:46Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T13:15:14Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:42:05Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -255,7 +265,7 @@
                   "name": "crowbar-openstack-0:4.0+git.1574869671.9c7bade2d-9.65.1.noarch",
                   "product_id": "crowbar-openstack-0:4.0+git.1574869671.9c7bade2d-9.65.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:crowbar-openstack_project:crowbar-openstack:4.0+git.1574869671.9c7bade2d:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:crowbar-openstack_project:crowbar-openstack:4.0\\+git.1574869671.9c7bade2d:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/crowbar-openstack@4.0+git.1574869671.9c7bade2d-9.65.1?arch=noarch\u0026upstream=crowbar-openstack-0:4.0+git.1574869671.9c7bade2d-9.65.1.src.rpm"
                   }
                 }
@@ -311,7 +321,7 @@
                   "name": "openstack-neutron-0:9.4.2~dev21-7.38.1.noarch",
                   "product_id": "openstack-neutron-0:9.4.2~dev21-7.38.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2~dev21:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2\\~dev21:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron@9.4.2~dev21-7.38.1?arch=noarch\u0026upstream=openstack-neutron-0:9.4.2~dev21-7.38.1.src.rpm"
                   }
                 }
@@ -323,7 +333,7 @@
                   "name": "openstack-neutron-dhcp-agent-0:9.4.2~dev21-7.38.1.noarch",
                   "product_id": "openstack-neutron-dhcp-agent-0:9.4.2~dev21-7.38.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2~dev21:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2\\~dev21:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-dhcp-agent@9.4.2~dev21-7.38.1?arch=noarch\u0026upstream=openstack-neutron-0:9.4.2~dev21-7.38.1.src.rpm"
                   }
                 }
@@ -335,7 +345,7 @@
                   "name": "openstack-neutron-doc-0:9.4.2~dev21-7.38.1.noarch",
                   "product_id": "openstack-neutron-doc-0:9.4.2~dev21-7.38.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2~dev21:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2\\~dev21:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-doc@9.4.2~dev21-7.38.1?arch=noarch\u0026upstream=openstack-neutron-doc-0:9.4.2~dev21-7.38.1.src.rpm"
                   }
                 }
@@ -347,7 +357,7 @@
                   "name": "openstack-neutron-ha-tool-0:9.4.2~dev21-7.38.1.noarch",
                   "product_id": "openstack-neutron-ha-tool-0:9.4.2~dev21-7.38.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2~dev21:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2\\~dev21:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-ha-tool@9.4.2~dev21-7.38.1?arch=noarch\u0026upstream=openstack-neutron-0:9.4.2~dev21-7.38.1.src.rpm"
                   }
                 }
@@ -359,7 +369,7 @@
                   "name": "openstack-neutron-l3-agent-0:9.4.2~dev21-7.38.1.noarch",
                   "product_id": "openstack-neutron-l3-agent-0:9.4.2~dev21-7.38.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2~dev21:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2\\~dev21:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-l3-agent@9.4.2~dev21-7.38.1?arch=noarch\u0026upstream=openstack-neutron-0:9.4.2~dev21-7.38.1.src.rpm"
                   }
                 }
@@ -371,7 +381,7 @@
                   "name": "openstack-neutron-linuxbridge-agent-0:9.4.2~dev21-7.38.1.noarch",
                   "product_id": "openstack-neutron-linuxbridge-agent-0:9.4.2~dev21-7.38.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2~dev21:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2\\~dev21:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-linuxbridge-agent@9.4.2~dev21-7.38.1?arch=noarch\u0026upstream=openstack-neutron-0:9.4.2~dev21-7.38.1.src.rpm"
                   }
                 }
@@ -383,7 +393,7 @@
                   "name": "openstack-neutron-macvtap-agent-0:9.4.2~dev21-7.38.1.noarch",
                   "product_id": "openstack-neutron-macvtap-agent-0:9.4.2~dev21-7.38.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2~dev21:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2\\~dev21:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-macvtap-agent@9.4.2~dev21-7.38.1?arch=noarch\u0026upstream=openstack-neutron-0:9.4.2~dev21-7.38.1.src.rpm"
                   }
                 }
@@ -395,7 +405,7 @@
                   "name": "openstack-neutron-metadata-agent-0:9.4.2~dev21-7.38.1.noarch",
                   "product_id": "openstack-neutron-metadata-agent-0:9.4.2~dev21-7.38.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2~dev21:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2\\~dev21:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-metadata-agent@9.4.2~dev21-7.38.1?arch=noarch\u0026upstream=openstack-neutron-0:9.4.2~dev21-7.38.1.src.rpm"
                   }
                 }
@@ -407,7 +417,7 @@
                   "name": "openstack-neutron-metering-agent-0:9.4.2~dev21-7.38.1.noarch",
                   "product_id": "openstack-neutron-metering-agent-0:9.4.2~dev21-7.38.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2~dev21:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2\\~dev21:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-metering-agent@9.4.2~dev21-7.38.1?arch=noarch\u0026upstream=openstack-neutron-0:9.4.2~dev21-7.38.1.src.rpm"
                   }
                 }
@@ -419,7 +429,7 @@
                   "name": "openstack-neutron-openvswitch-agent-0:9.4.2~dev21-7.38.1.noarch",
                   "product_id": "openstack-neutron-openvswitch-agent-0:9.4.2~dev21-7.38.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2~dev21:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2\\~dev21:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-openvswitch-agent@9.4.2~dev21-7.38.1?arch=noarch\u0026upstream=openstack-neutron-0:9.4.2~dev21-7.38.1.src.rpm"
                   }
                 }
@@ -431,7 +441,7 @@
                   "name": "openstack-neutron-server-0:9.4.2~dev21-7.38.1.noarch",
                   "product_id": "openstack-neutron-server-0:9.4.2~dev21-7.38.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2~dev21:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2\\~dev21:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-server@9.4.2~dev21-7.38.1?arch=noarch\u0026upstream=openstack-neutron-0:9.4.2~dev21-7.38.1.src.rpm"
                   }
                 }
@@ -487,7 +497,7 @@
                   "name": "python-neutron-0:9.4.2~dev21-7.38.1.noarch",
                   "product_id": "python-neutron-0:9.4.2~dev21-7.38.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2~dev21:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:9.4.2\\~dev21:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-neutron@9.4.2~dev21-7.38.1?arch=noarch\u0026upstream=openstack-neutron-0:9.4.2~dev21-7.38.1.src.rpm"
                   }
                 }

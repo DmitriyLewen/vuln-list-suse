@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_3510-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_3510-1.json"
       },
       {
         "category": "self",
@@ -96,7 +96,7 @@
     ],
     "title": "Security update for php7",
     "tracking": {
-      "current_release_date": "2026-09-17T16:38:56Z",
+      "current_release_date": "2026-12-15T10:34:52Z",
       "generator": {
         "date": "2026-08-05T13:50:16Z",
         "engine": {
@@ -126,10 +126,25 @@
           "date": "2026-09-17T16:38:56Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:44:40Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T16:54:42Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:34:52Z",
+          "number": "7",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -3448,7 +3463,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               },
@@ -3536,7 +3551,7 @@
                   "name": "Open Enterprise Server 23.4",
                   "product_id": "Open Enterprise Server 23.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:23.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:23.4"
                   }
                 }
               },
@@ -3547,7 +3562,7 @@
                   "name": "Open Enterprise Server 24.4",
                   "product_id": "Open Enterprise Server 24.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:24.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:24.4"
                   }
                 }
               },

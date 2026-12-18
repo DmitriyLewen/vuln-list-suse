@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2017_3171-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2017/suse-su-2017_3171-1.json"
       },
       {
         "category": "self",
@@ -161,7 +161,7 @@
     ],
     "title": "Security update for ceph",
     "tracking": {
-      "current_release_date": "2026-09-20T12:35:51Z",
+      "current_release_date": "2026-12-06T08:38:55Z",
       "generator": {
         "date": "2017-12-01T10:31:17Z",
         "engine": {
@@ -181,10 +181,20 @@
           "date": "2026-09-20T12:35:51Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T12:18:59Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:38:55Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -200,7 +210,7 @@
                   "name": "ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -212,7 +222,7 @@
                   "name": "ceph-base-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "ceph-base-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-base@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -224,7 +234,7 @@
                   "name": "ceph-common-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "ceph-common-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-common@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -236,7 +246,7 @@
                   "name": "ceph-fuse-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "ceph-fuse-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-fuse@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -248,7 +258,7 @@
                   "name": "ceph-mds-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "ceph-mds-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mds@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -260,7 +270,7 @@
                   "name": "ceph-mon-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "ceph-mon-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mon@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -272,7 +282,7 @@
                   "name": "ceph-osd-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "ceph-osd-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-osd@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -284,7 +294,7 @@
                   "name": "ceph-radosgw-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "ceph-radosgw-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-radosgw@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -307,7 +317,7 @@
                   "name": "libcephfs1-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "libcephfs1-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcephfs1@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -319,7 +329,7 @@
                   "name": "librados2-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "librados2-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librados2@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -331,7 +341,7 @@
                   "name": "libradosstriper1-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "libradosstriper1-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libradosstriper1@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -343,7 +353,7 @@
                   "name": "librbd1-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "librbd1-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librbd1@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -355,7 +365,7 @@
                   "name": "librgw2-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "librgw2-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librgw2@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -367,7 +377,7 @@
                   "name": "python-ceph-compat-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "python-ceph-compat-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-ceph-compat@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -379,7 +389,7 @@
                   "name": "python-cephfs-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "python-cephfs-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-cephfs@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -391,7 +401,7 @@
                   "name": "python-rados-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "python-rados-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-rados@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -403,7 +413,7 @@
                   "name": "python-rbd-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "python-rbd-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-rbd@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -415,7 +425,7 @@
                   "name": "rbd-fuse-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "rbd-fuse-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-fuse@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -427,7 +437,7 @@
                   "name": "rbd-mirror-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "rbd-mirror-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-mirror@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -439,7 +449,7 @@
                   "name": "rbd-nbd-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_id": "rbd-nbd-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-nbd@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=aarch64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -457,7 +467,7 @@
                   "name": "ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -469,7 +479,7 @@
                   "name": "ceph-base-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "ceph-base-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-base@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -481,7 +491,7 @@
                   "name": "ceph-common-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "ceph-common-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-common@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -493,7 +503,7 @@
                   "name": "ceph-fuse-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "ceph-fuse-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-fuse@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -505,7 +515,7 @@
                   "name": "ceph-mds-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "ceph-mds-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mds@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -517,7 +527,7 @@
                   "name": "ceph-mon-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "ceph-mon-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mon@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -529,7 +539,7 @@
                   "name": "ceph-osd-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "ceph-osd-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-osd@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -541,7 +551,7 @@
                   "name": "ceph-radosgw-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "ceph-radosgw-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-radosgw@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -564,7 +574,7 @@
                   "name": "libcephfs1-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "libcephfs1-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcephfs1@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -576,7 +586,7 @@
                   "name": "librados2-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "librados2-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librados2@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -588,7 +598,7 @@
                   "name": "libradosstriper1-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "libradosstriper1-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libradosstriper1@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -600,7 +610,7 @@
                   "name": "librbd1-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "librbd1-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librbd1@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -612,7 +622,7 @@
                   "name": "librgw2-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "librgw2-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librgw2@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -624,7 +634,7 @@
                   "name": "python-ceph-compat-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "python-ceph-compat-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-ceph-compat@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -636,7 +646,7 @@
                   "name": "python-cephfs-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "python-cephfs-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-cephfs@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -648,7 +658,7 @@
                   "name": "python-rados-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "python-rados-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-rados@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -660,7 +670,7 @@
                   "name": "python-rbd-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "python-rbd-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-rbd@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -672,7 +682,7 @@
                   "name": "rbd-fuse-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "rbd-fuse-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-fuse@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -684,7 +694,7 @@
                   "name": "rbd-mirror-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "rbd-mirror-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-mirror@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }
@@ -696,7 +706,7 @@
                   "name": "rbd-nbd-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_id": "rbd-nbd-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:10.2.10\\+git.1510313171.6d5f0aeac1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-nbd@10.2.10+git.1510313171.6d5f0aeac1-13.7.3?arch=x86_64\u0026upstream=ceph-0:10.2.10+git.1510313171.6d5f0aeac1-13.7.3.src.rpm"
                   }
                 }

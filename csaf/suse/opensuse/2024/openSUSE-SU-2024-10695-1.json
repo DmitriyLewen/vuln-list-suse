@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2024_10695-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2024/opensuse-su-2024_10695-1.json"
       },
       {
         "category": "self",
@@ -61,7 +61,7 @@
     ],
     "title": "corosync-2.4.5+git70.64010f57-1.2 on GA media",
     "tracking": {
-      "current_release_date": "2026-09-20T20:03:54Z",
+      "current_release_date": "2026-12-06T16:25:25Z",
       "generator": {
         "date": "2024-06-15T00:00:00Z",
         "engine": {
@@ -81,10 +81,20 @@
           "date": "2026-09-20T20:03:54Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T19:15:19Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T16:25:25Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -100,7 +110,7 @@
                   "name": "corosync-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "corosync-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/corosync@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -134,7 +144,7 @@
                   "name": "corosync-testagents-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "corosync-testagents-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/corosync-testagents@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -146,7 +156,7 @@
                   "name": "libcfg6-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libcfg6-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcfg6@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -158,7 +168,7 @@
                   "name": "libcfg6-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libcfg6-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcfg6-32bit@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -170,7 +180,7 @@
                   "name": "libcmap4-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libcmap4-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcmap4@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -182,7 +192,7 @@
                   "name": "libcmap4-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libcmap4-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcmap4-32bit@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -194,7 +204,7 @@
                   "name": "libcorosync-devel-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libcorosync-devel-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcorosync-devel@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -206,7 +216,7 @@
                   "name": "libcorosync_common4-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libcorosync_common4-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcorosync_common4@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -218,7 +228,7 @@
                   "name": "libcorosync_common4-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libcorosync_common4-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcorosync_common4-32bit@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -230,7 +240,7 @@
                   "name": "libcpg4-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libcpg4-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcpg4@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -242,7 +252,7 @@
                   "name": "libcpg4-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libcpg4-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcpg4-32bit@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -254,7 +264,7 @@
                   "name": "libquorum5-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libquorum5-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquorum5@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -266,7 +276,7 @@
                   "name": "libquorum5-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libquorum5-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquorum5-32bit@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -278,7 +288,7 @@
                   "name": "libsam4-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libsam4-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsam4@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -290,7 +300,7 @@
                   "name": "libsam4-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libsam4-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsam4-32bit@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -302,7 +312,7 @@
                   "name": "libtotem_pg5-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libtotem_pg5-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtotem_pg5@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -314,7 +324,7 @@
                   "name": "libtotem_pg5-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libtotem_pg5-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtotem_pg5-32bit@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -326,7 +336,7 @@
                   "name": "libvotequorum8-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libvotequorum8-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libvotequorum8@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -338,7 +348,7 @@
                   "name": "libvotequorum8-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_id": "libvotequorum8-32bit-0:2.4.5+git70.64010f57-1.2.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libvotequorum8-32bit@2.4.5+git70.64010f57-1.2?arch=aarch64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -356,7 +366,7 @@
                   "name": "corosync-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "corosync-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/corosync@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -390,7 +400,7 @@
                   "name": "corosync-testagents-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "corosync-testagents-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/corosync-testagents@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -402,7 +412,7 @@
                   "name": "libcfg6-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libcfg6-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcfg6@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -414,7 +424,7 @@
                   "name": "libcfg6-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libcfg6-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcfg6-32bit@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -426,7 +436,7 @@
                   "name": "libcmap4-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libcmap4-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcmap4@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -438,7 +448,7 @@
                   "name": "libcmap4-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libcmap4-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcmap4-32bit@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -450,7 +460,7 @@
                   "name": "libcorosync-devel-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libcorosync-devel-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcorosync-devel@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -462,7 +472,7 @@
                   "name": "libcorosync_common4-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libcorosync_common4-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcorosync_common4@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -474,7 +484,7 @@
                   "name": "libcorosync_common4-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libcorosync_common4-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcorosync_common4-32bit@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -486,7 +496,7 @@
                   "name": "libcpg4-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libcpg4-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcpg4@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -498,7 +508,7 @@
                   "name": "libcpg4-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libcpg4-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcpg4-32bit@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -510,7 +520,7 @@
                   "name": "libquorum5-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libquorum5-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquorum5@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -522,7 +532,7 @@
                   "name": "libquorum5-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libquorum5-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquorum5-32bit@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -534,7 +544,7 @@
                   "name": "libsam4-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libsam4-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsam4@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -546,7 +556,7 @@
                   "name": "libsam4-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libsam4-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsam4-32bit@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -558,7 +568,7 @@
                   "name": "libtotem_pg5-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libtotem_pg5-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtotem_pg5@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -570,7 +580,7 @@
                   "name": "libtotem_pg5-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libtotem_pg5-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtotem_pg5-32bit@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -582,7 +592,7 @@
                   "name": "libvotequorum8-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libvotequorum8-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libvotequorum8@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -594,7 +604,7 @@
                   "name": "libvotequorum8-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_id": "libvotequorum8-32bit-0:2.4.5+git70.64010f57-1.2.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libvotequorum8-32bit@2.4.5+git70.64010f57-1.2?arch=ppc64le\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -612,7 +622,7 @@
                   "name": "corosync-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "corosync-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/corosync@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -646,7 +656,7 @@
                   "name": "corosync-testagents-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "corosync-testagents-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/corosync-testagents@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -658,7 +668,7 @@
                   "name": "libcfg6-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libcfg6-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcfg6@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -670,7 +680,7 @@
                   "name": "libcfg6-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libcfg6-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcfg6-32bit@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -682,7 +692,7 @@
                   "name": "libcmap4-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libcmap4-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcmap4@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -694,7 +704,7 @@
                   "name": "libcmap4-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libcmap4-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcmap4-32bit@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -706,7 +716,7 @@
                   "name": "libcorosync-devel-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libcorosync-devel-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcorosync-devel@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -718,7 +728,7 @@
                   "name": "libcorosync_common4-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libcorosync_common4-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcorosync_common4@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -730,7 +740,7 @@
                   "name": "libcorosync_common4-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libcorosync_common4-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcorosync_common4-32bit@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -742,7 +752,7 @@
                   "name": "libcpg4-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libcpg4-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcpg4@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -754,7 +764,7 @@
                   "name": "libcpg4-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libcpg4-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcpg4-32bit@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -766,7 +776,7 @@
                   "name": "libquorum5-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libquorum5-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquorum5@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -778,7 +788,7 @@
                   "name": "libquorum5-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libquorum5-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquorum5-32bit@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -790,7 +800,7 @@
                   "name": "libsam4-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libsam4-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsam4@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -802,7 +812,7 @@
                   "name": "libsam4-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libsam4-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsam4-32bit@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -814,7 +824,7 @@
                   "name": "libtotem_pg5-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libtotem_pg5-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtotem_pg5@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -826,7 +836,7 @@
                   "name": "libtotem_pg5-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libtotem_pg5-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtotem_pg5-32bit@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -838,7 +848,7 @@
                   "name": "libvotequorum8-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libvotequorum8-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libvotequorum8@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -850,7 +860,7 @@
                   "name": "libvotequorum8-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_id": "libvotequorum8-32bit-0:2.4.5+git70.64010f57-1.2.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libvotequorum8-32bit@2.4.5+git70.64010f57-1.2?arch=s390x\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -868,7 +878,7 @@
                   "name": "corosync-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "corosync-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/corosync@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -902,7 +912,7 @@
                   "name": "corosync-testagents-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "corosync-testagents-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/corosync-testagents@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -914,7 +924,7 @@
                   "name": "libcfg6-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libcfg6-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcfg6@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -926,7 +936,7 @@
                   "name": "libcfg6-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libcfg6-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcfg6-32bit@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -938,7 +948,7 @@
                   "name": "libcmap4-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libcmap4-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcmap4@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -950,7 +960,7 @@
                   "name": "libcmap4-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libcmap4-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcmap4-32bit@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -962,7 +972,7 @@
                   "name": "libcorosync-devel-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libcorosync-devel-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcorosync-devel@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -974,7 +984,7 @@
                   "name": "libcorosync_common4-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libcorosync_common4-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcorosync_common4@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -986,7 +996,7 @@
                   "name": "libcorosync_common4-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libcorosync_common4-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcorosync_common4-32bit@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -998,7 +1008,7 @@
                   "name": "libcpg4-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libcpg4-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcpg4@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -1010,7 +1020,7 @@
                   "name": "libcpg4-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libcpg4-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcpg4-32bit@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -1022,7 +1032,7 @@
                   "name": "libquorum5-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libquorum5-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquorum5@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -1034,7 +1044,7 @@
                   "name": "libquorum5-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libquorum5-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquorum5-32bit@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -1046,7 +1056,7 @@
                   "name": "libsam4-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libsam4-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsam4@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -1058,7 +1068,7 @@
                   "name": "libsam4-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libsam4-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsam4-32bit@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -1070,7 +1080,7 @@
                   "name": "libtotem_pg5-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libtotem_pg5-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtotem_pg5@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -1082,7 +1092,7 @@
                   "name": "libtotem_pg5-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libtotem_pg5-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtotem_pg5-32bit@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -1094,7 +1104,7 @@
                   "name": "libvotequorum8-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libvotequorum8-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libvotequorum8@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }
@@ -1106,7 +1116,7 @@
                   "name": "libvotequorum8-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_id": "libvotequorum8-32bit-0:2.4.5+git70.64010f57-1.2.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5+git70.64010f57:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:corosync:corosync:2.4.5\\+git70.64010f57:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libvotequorum8-32bit@2.4.5+git70.64010f57-1.2?arch=x86_64\u0026upstream=corosync-0:2.4.5+git70.64010f57-1.2.src.rpm"
                   }
                 }

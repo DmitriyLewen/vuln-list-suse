@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_20778-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_20778-1.json"
       },
       {
         "category": "self",
@@ -186,7 +186,7 @@
     ],
     "title": "Security update for gnutls",
     "tracking": {
-      "current_release_date": "2026-11-03T21:53:59Z",
+      "current_release_date": "2026-11-21T09:11:42Z",
       "generator": {
         "date": "2026-05-18T10:08:52Z",
         "engine": {
@@ -246,10 +246,20 @@
           "date": "2026-11-03T21:53:59Z",
           "number": "10",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T15:50:33Z",
+          "number": "11",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-21T09:11:42Z",
+          "number": "12",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "10"
+      "version": "12"
     }
   },
   "product_tree": {
@@ -820,6 +830,11 @@
           "category": "external",
           "summary": "SUSE Bug 1286320 for CVE-2026-33845",
           "url": "https://bugzilla.suse.com/1286320"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1289731 for CVE-2026-33845",
+          "url": "https://bugzilla.suse.com/1289731"
         }
       ],
       "remediations": [
@@ -963,6 +978,11 @@
           "category": "external",
           "summary": "SUSE Bug 1286320 for CVE-2026-33846",
           "url": "https://bugzilla.suse.com/1286320"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1289731 for CVE-2026-33846",
+          "url": "https://bugzilla.suse.com/1289731"
         }
       ],
       "remediations": [
@@ -1372,6 +1392,11 @@
           "category": "external",
           "summary": "SUSE Bug 1286320 for CVE-2026-42009",
           "url": "https://bugzilla.suse.com/1286320"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1289731 for CVE-2026-42009",
+          "url": "https://bugzilla.suse.com/1289731"
         }
       ],
       "remediations": [

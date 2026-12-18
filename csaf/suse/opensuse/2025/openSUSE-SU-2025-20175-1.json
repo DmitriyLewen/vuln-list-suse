@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2025_20175-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2025/opensuse-su-2025_20175-1.json"
       },
       {
         "category": "self",
@@ -81,7 +81,7 @@
     ],
     "title": "Security update for mariadb",
     "tracking": {
-      "current_release_date": "2026-09-20T21:48:39Z",
+      "current_release_date": "2026-11-15T21:10:16Z",
       "generator": {
         "date": "2025-12-22T11:44:04Z",
         "engine": {
@@ -101,10 +101,20 @@
           "date": "2026-09-20T21:48:39Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-08T17:08:09Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T21:10:16Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -1012,6 +1022,16 @@
           "category": "external",
           "summary": "SUSE Bug 1277207 for CVE-2025-13699",
           "url": "https://bugzilla.suse.com/1277207"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1283986 for CVE-2025-13699",
+          "url": "https://bugzilla.suse.com/1283986"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1289735 for CVE-2025-13699",
+          "url": "https://bugzilla.suse.com/1289735"
         }
       ],
       "remediations": [

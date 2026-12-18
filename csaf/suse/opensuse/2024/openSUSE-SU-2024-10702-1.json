@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2024_10702-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2024/opensuse-su-2024_10702-1.json"
       },
       {
         "category": "self",
@@ -61,7 +61,7 @@
     ],
     "title": "cpp10-10.3.1+git1893-2.8 on GA media",
     "tracking": {
-      "current_release_date": "2026-09-20T20:04:03Z",
+      "current_release_date": "2026-12-06T16:25:29Z",
       "generator": {
         "date": "2024-06-15T00:00:00Z",
         "engine": {
@@ -81,10 +81,20 @@
           "date": "2026-09-20T20:04:03Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T19:15:28Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T16:25:29Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -100,7 +110,7 @@
                   "name": "cpp10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "cpp10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cpp10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -112,7 +122,7 @@
                   "name": "gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -124,7 +134,7 @@
                   "name": "gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -136,7 +146,7 @@
                   "name": "gcc10-ada-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-ada-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-ada@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -148,7 +158,7 @@
                   "name": "gcc10-ada-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-ada-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-ada-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -160,7 +170,7 @@
                   "name": "gcc10-c++-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-c++-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-c++@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -172,7 +182,7 @@
                   "name": "gcc10-c++-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-c++-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-c++-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -184,7 +194,7 @@
                   "name": "gcc10-d-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-d-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-d@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -196,7 +206,7 @@
                   "name": "gcc10-d-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-d-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-d-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -219,7 +229,7 @@
                   "name": "gcc10-fortran-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-fortran-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-fortran@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -231,7 +241,7 @@
                   "name": "gcc10-fortran-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-fortran-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-fortran-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -243,7 +253,7 @@
                   "name": "gcc10-go-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-go-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-go@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -255,7 +265,7 @@
                   "name": "gcc10-go-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-go-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-go-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -267,7 +277,7 @@
                   "name": "gcc10-info-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-info-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-info@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -279,7 +289,7 @@
                   "name": "gcc10-locale-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-locale-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-locale@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -291,7 +301,7 @@
                   "name": "gcc10-obj-c++-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-obj-c++-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-obj-c++@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -303,7 +313,7 @@
                   "name": "gcc10-obj-c++-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-obj-c++-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-obj-c++-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -315,7 +325,7 @@
                   "name": "gcc10-objc-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-objc-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-objc@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -327,7 +337,7 @@
                   "name": "gcc10-objc-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "gcc10-objc-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-objc-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -339,7 +349,7 @@
                   "name": "libada10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libada10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libada10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -351,7 +361,7 @@
                   "name": "libada10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libada10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libada10-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -363,7 +373,7 @@
                   "name": "libasan6-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libasan6-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libasan6-gcc10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -375,7 +385,7 @@
                   "name": "libasan6-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libasan6-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libasan6-gcc10-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -387,7 +397,7 @@
                   "name": "libatomic1-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libatomic1-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libatomic1-gcc10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -399,7 +409,7 @@
                   "name": "libatomic1-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libatomic1-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libatomic1-gcc10-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -411,7 +421,7 @@
                   "name": "libgcc_s1-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libgcc_s1-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgcc_s1-gcc10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -423,7 +433,7 @@
                   "name": "libgcc_s1-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libgcc_s1-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgcc_s1-gcc10-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -435,7 +445,7 @@
                   "name": "libgdruntime1-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libgdruntime1-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgdruntime1@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -447,7 +457,7 @@
                   "name": "libgdruntime1-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libgdruntime1-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgdruntime1-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -459,7 +469,7 @@
                   "name": "libgfortran5-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libgfortran5-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgfortran5-gcc10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -471,7 +481,7 @@
                   "name": "libgfortran5-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libgfortran5-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgfortran5-gcc10-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -483,7 +493,7 @@
                   "name": "libgo16-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libgo16-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgo16@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -495,7 +505,7 @@
                   "name": "libgo16-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libgo16-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgo16-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -507,7 +517,7 @@
                   "name": "libgomp1-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libgomp1-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgomp1-gcc10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -519,7 +529,7 @@
                   "name": "libgomp1-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libgomp1-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgomp1-gcc10-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -531,7 +541,7 @@
                   "name": "libgphobos1-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libgphobos1-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgphobos1@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -543,7 +553,7 @@
                   "name": "libgphobos1-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libgphobos1-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgphobos1-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -555,7 +565,7 @@
                   "name": "libitm1-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libitm1-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libitm1-gcc10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -567,7 +577,7 @@
                   "name": "libitm1-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libitm1-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libitm1-gcc10-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -579,7 +589,7 @@
                   "name": "liblsan0-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "liblsan0-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/liblsan0-gcc10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -591,7 +601,7 @@
                   "name": "libobjc4-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libobjc4-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libobjc4-gcc10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -603,7 +613,7 @@
                   "name": "libobjc4-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libobjc4-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libobjc4-gcc10-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -615,7 +625,7 @@
                   "name": "libquadmath0-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libquadmath0-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquadmath0-gcc10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -627,7 +637,7 @@
                   "name": "libquadmath0-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libquadmath0-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquadmath0-gcc10-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -639,7 +649,7 @@
                   "name": "libstdc++6-devel-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libstdc++6-devel-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-devel-gcc10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -651,7 +661,7 @@
                   "name": "libstdc++6-devel-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libstdc++6-devel-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-devel-gcc10-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -663,7 +673,7 @@
                   "name": "libstdc++6-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libstdc++6-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-gcc10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -675,7 +685,7 @@
                   "name": "libstdc++6-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libstdc++6-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-gcc10-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -687,7 +697,7 @@
                   "name": "libstdc++6-gcc10-locale-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libstdc++6-gcc10-locale-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-gcc10-locale@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -699,7 +709,7 @@
                   "name": "libstdc++6-pp-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libstdc++6-pp-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-pp-gcc10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -711,7 +721,7 @@
                   "name": "libstdc++6-pp-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libstdc++6-pp-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-pp-gcc10-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -723,7 +733,7 @@
                   "name": "libtsan0-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libtsan0-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtsan0-gcc10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -735,7 +745,7 @@
                   "name": "libubsan1-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libubsan1-gcc10-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libubsan1-gcc10@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -747,7 +757,7 @@
                   "name": "libubsan1-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_id": "libubsan1-gcc10-32bit-0:10.3.1+git1893-2.8.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libubsan1-gcc10-32bit@10.3.1+git1893-2.8?arch=aarch64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -765,7 +775,7 @@
                   "name": "cpp10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "cpp10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cpp10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -777,7 +787,7 @@
                   "name": "gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -789,7 +799,7 @@
                   "name": "gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -801,7 +811,7 @@
                   "name": "gcc10-ada-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-ada-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-ada@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -813,7 +823,7 @@
                   "name": "gcc10-ada-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-ada-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-ada-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -825,7 +835,7 @@
                   "name": "gcc10-c++-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-c++-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-c++@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -837,7 +847,7 @@
                   "name": "gcc10-c++-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-c++-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-c++-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -849,7 +859,7 @@
                   "name": "gcc10-d-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-d-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-d@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -861,7 +871,7 @@
                   "name": "gcc10-d-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-d-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-d-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -884,7 +894,7 @@
                   "name": "gcc10-fortran-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-fortran-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-fortran@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -896,7 +906,7 @@
                   "name": "gcc10-fortran-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-fortran-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-fortran-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -908,7 +918,7 @@
                   "name": "gcc10-go-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-go-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-go@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -920,7 +930,7 @@
                   "name": "gcc10-go-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-go-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-go-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -932,7 +942,7 @@
                   "name": "gcc10-info-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-info-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-info@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -944,7 +954,7 @@
                   "name": "gcc10-locale-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-locale-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-locale@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -956,7 +966,7 @@
                   "name": "gcc10-obj-c++-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-obj-c++-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-obj-c++@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -968,7 +978,7 @@
                   "name": "gcc10-obj-c++-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-obj-c++-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-obj-c++-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -980,7 +990,7 @@
                   "name": "gcc10-objc-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-objc-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-objc@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -992,7 +1002,7 @@
                   "name": "gcc10-objc-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "gcc10-objc-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-objc-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1004,7 +1014,7 @@
                   "name": "libada10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libada10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libada10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1016,7 +1026,7 @@
                   "name": "libada10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libada10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libada10-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1028,7 +1038,7 @@
                   "name": "libasan6-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libasan6-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libasan6-gcc10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1040,7 +1050,7 @@
                   "name": "libasan6-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libasan6-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libasan6-gcc10-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1052,7 +1062,7 @@
                   "name": "libatomic1-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libatomic1-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libatomic1-gcc10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1064,7 +1074,7 @@
                   "name": "libatomic1-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libatomic1-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libatomic1-gcc10-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1076,7 +1086,7 @@
                   "name": "libgcc_s1-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libgcc_s1-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgcc_s1-gcc10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1088,7 +1098,7 @@
                   "name": "libgcc_s1-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libgcc_s1-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgcc_s1-gcc10-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1100,7 +1110,7 @@
                   "name": "libgdruntime1-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libgdruntime1-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgdruntime1@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1112,7 +1122,7 @@
                   "name": "libgdruntime1-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libgdruntime1-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgdruntime1-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1124,7 +1134,7 @@
                   "name": "libgfortran5-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libgfortran5-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgfortran5-gcc10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1136,7 +1146,7 @@
                   "name": "libgfortran5-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libgfortran5-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgfortran5-gcc10-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1148,7 +1158,7 @@
                   "name": "libgo16-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libgo16-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgo16@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1160,7 +1170,7 @@
                   "name": "libgo16-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libgo16-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgo16-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1172,7 +1182,7 @@
                   "name": "libgomp1-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libgomp1-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgomp1-gcc10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1184,7 +1194,7 @@
                   "name": "libgomp1-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libgomp1-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgomp1-gcc10-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1196,7 +1206,7 @@
                   "name": "libgphobos1-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libgphobos1-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgphobos1@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1208,7 +1218,7 @@
                   "name": "libgphobos1-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libgphobos1-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgphobos1-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1220,7 +1230,7 @@
                   "name": "libitm1-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libitm1-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libitm1-gcc10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1232,7 +1242,7 @@
                   "name": "libitm1-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libitm1-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libitm1-gcc10-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1244,7 +1254,7 @@
                   "name": "liblsan0-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "liblsan0-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/liblsan0-gcc10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1256,7 +1266,7 @@
                   "name": "libobjc4-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libobjc4-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libobjc4-gcc10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1268,7 +1278,7 @@
                   "name": "libobjc4-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libobjc4-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libobjc4-gcc10-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1280,7 +1290,7 @@
                   "name": "libquadmath0-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libquadmath0-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquadmath0-gcc10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1292,7 +1302,7 @@
                   "name": "libquadmath0-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libquadmath0-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquadmath0-gcc10-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1304,7 +1314,7 @@
                   "name": "libstdc++6-devel-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libstdc++6-devel-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-devel-gcc10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1316,7 +1326,7 @@
                   "name": "libstdc++6-devel-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libstdc++6-devel-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-devel-gcc10-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1328,7 +1338,7 @@
                   "name": "libstdc++6-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libstdc++6-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-gcc10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1340,7 +1350,7 @@
                   "name": "libstdc++6-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libstdc++6-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-gcc10-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1352,7 +1362,7 @@
                   "name": "libstdc++6-gcc10-locale-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libstdc++6-gcc10-locale-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-gcc10-locale@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1364,7 +1374,7 @@
                   "name": "libstdc++6-pp-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libstdc++6-pp-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-pp-gcc10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1376,7 +1386,7 @@
                   "name": "libstdc++6-pp-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libstdc++6-pp-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-pp-gcc10-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1388,7 +1398,7 @@
                   "name": "libtsan0-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libtsan0-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtsan0-gcc10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1400,7 +1410,7 @@
                   "name": "libubsan1-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libubsan1-gcc10-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libubsan1-gcc10@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1412,7 +1422,7 @@
                   "name": "libubsan1-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_id": "libubsan1-gcc10-32bit-0:10.3.1+git1893-2.8.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libubsan1-gcc10-32bit@10.3.1+git1893-2.8?arch=ppc64le\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1430,7 +1440,7 @@
                   "name": "cpp10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "cpp10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cpp10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1442,7 +1452,7 @@
                   "name": "gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1454,7 +1464,7 @@
                   "name": "gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1466,7 +1476,7 @@
                   "name": "gcc10-ada-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-ada-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-ada@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1478,7 +1488,7 @@
                   "name": "gcc10-ada-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-ada-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-ada-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1490,7 +1500,7 @@
                   "name": "gcc10-c++-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-c++-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-c++@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1502,7 +1512,7 @@
                   "name": "gcc10-c++-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-c++-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-c++-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1514,7 +1524,7 @@
                   "name": "gcc10-d-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-d-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-d@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1526,7 +1536,7 @@
                   "name": "gcc10-d-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-d-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-d-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1549,7 +1559,7 @@
                   "name": "gcc10-fortran-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-fortran-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-fortran@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1561,7 +1571,7 @@
                   "name": "gcc10-fortran-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-fortran-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-fortran-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1573,7 +1583,7 @@
                   "name": "gcc10-go-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-go-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-go@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1585,7 +1595,7 @@
                   "name": "gcc10-go-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-go-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-go-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1597,7 +1607,7 @@
                   "name": "gcc10-info-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-info-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-info@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1609,7 +1619,7 @@
                   "name": "gcc10-locale-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-locale-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-locale@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1621,7 +1631,7 @@
                   "name": "gcc10-obj-c++-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-obj-c++-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-obj-c++@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1633,7 +1643,7 @@
                   "name": "gcc10-obj-c++-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-obj-c++-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-obj-c++-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1645,7 +1655,7 @@
                   "name": "gcc10-objc-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-objc-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-objc@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1657,7 +1667,7 @@
                   "name": "gcc10-objc-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "gcc10-objc-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-objc-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1669,7 +1679,7 @@
                   "name": "libada10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libada10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libada10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1681,7 +1691,7 @@
                   "name": "libada10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libada10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libada10-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1693,7 +1703,7 @@
                   "name": "libasan6-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libasan6-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libasan6-gcc10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1705,7 +1715,7 @@
                   "name": "libasan6-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libasan6-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libasan6-gcc10-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1717,7 +1727,7 @@
                   "name": "libatomic1-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libatomic1-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libatomic1-gcc10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1729,7 +1739,7 @@
                   "name": "libatomic1-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libatomic1-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libatomic1-gcc10-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1741,7 +1751,7 @@
                   "name": "libgcc_s1-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libgcc_s1-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgcc_s1-gcc10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1753,7 +1763,7 @@
                   "name": "libgcc_s1-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libgcc_s1-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgcc_s1-gcc10-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1765,7 +1775,7 @@
                   "name": "libgdruntime1-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libgdruntime1-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgdruntime1@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1777,7 +1787,7 @@
                   "name": "libgdruntime1-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libgdruntime1-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgdruntime1-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1789,7 +1799,7 @@
                   "name": "libgfortran5-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libgfortran5-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgfortran5-gcc10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1801,7 +1811,7 @@
                   "name": "libgfortran5-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libgfortran5-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgfortran5-gcc10-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1813,7 +1823,7 @@
                   "name": "libgo16-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libgo16-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgo16@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1825,7 +1835,7 @@
                   "name": "libgo16-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libgo16-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgo16-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1837,7 +1847,7 @@
                   "name": "libgomp1-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libgomp1-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgomp1-gcc10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1849,7 +1859,7 @@
                   "name": "libgomp1-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libgomp1-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgomp1-gcc10-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1861,7 +1871,7 @@
                   "name": "libgphobos1-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libgphobos1-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgphobos1@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1873,7 +1883,7 @@
                   "name": "libgphobos1-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libgphobos1-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgphobos1-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1885,7 +1895,7 @@
                   "name": "libitm1-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libitm1-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libitm1-gcc10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1897,7 +1907,7 @@
                   "name": "libitm1-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libitm1-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libitm1-gcc10-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1909,7 +1919,7 @@
                   "name": "liblsan0-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "liblsan0-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/liblsan0-gcc10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1921,7 +1931,7 @@
                   "name": "libobjc4-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libobjc4-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libobjc4-gcc10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1933,7 +1943,7 @@
                   "name": "libobjc4-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libobjc4-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libobjc4-gcc10-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1945,7 +1955,7 @@
                   "name": "libquadmath0-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libquadmath0-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquadmath0-gcc10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1957,7 +1967,7 @@
                   "name": "libquadmath0-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libquadmath0-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquadmath0-gcc10-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1969,7 +1979,7 @@
                   "name": "libstdc++6-devel-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libstdc++6-devel-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-devel-gcc10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1981,7 +1991,7 @@
                   "name": "libstdc++6-devel-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libstdc++6-devel-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-devel-gcc10-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -1993,7 +2003,7 @@
                   "name": "libstdc++6-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libstdc++6-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-gcc10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2005,7 +2015,7 @@
                   "name": "libstdc++6-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libstdc++6-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-gcc10-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2017,7 +2027,7 @@
                   "name": "libstdc++6-gcc10-locale-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libstdc++6-gcc10-locale-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-gcc10-locale@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2029,7 +2039,7 @@
                   "name": "libstdc++6-pp-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libstdc++6-pp-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-pp-gcc10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2041,7 +2051,7 @@
                   "name": "libstdc++6-pp-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libstdc++6-pp-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-pp-gcc10-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2053,7 +2063,7 @@
                   "name": "libtsan0-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libtsan0-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtsan0-gcc10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2065,7 +2075,7 @@
                   "name": "libubsan1-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libubsan1-gcc10-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libubsan1-gcc10@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2077,7 +2087,7 @@
                   "name": "libubsan1-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_id": "libubsan1-gcc10-32bit-0:10.3.1+git1893-2.8.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libubsan1-gcc10-32bit@10.3.1+git1893-2.8?arch=s390x\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2095,7 +2105,7 @@
                   "name": "cpp10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "cpp10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cpp10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2107,7 +2117,7 @@
                   "name": "gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2119,7 +2129,7 @@
                   "name": "gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2131,7 +2141,7 @@
                   "name": "gcc10-ada-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-ada-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-ada@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2143,7 +2153,7 @@
                   "name": "gcc10-ada-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-ada-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-ada-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2155,7 +2165,7 @@
                   "name": "gcc10-c++-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-c++-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-c++@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2167,7 +2177,7 @@
                   "name": "gcc10-c++-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-c++-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-c++-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2179,7 +2189,7 @@
                   "name": "gcc10-d-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-d-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-d@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2191,7 +2201,7 @@
                   "name": "gcc10-d-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-d-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-d-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2214,7 +2224,7 @@
                   "name": "gcc10-fortran-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-fortran-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-fortran@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2226,7 +2236,7 @@
                   "name": "gcc10-fortran-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-fortran-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-fortran-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2238,7 +2248,7 @@
                   "name": "gcc10-go-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-go-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-go@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2250,7 +2260,7 @@
                   "name": "gcc10-go-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-go-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-go-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2262,7 +2272,7 @@
                   "name": "gcc10-info-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-info-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-info@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2274,7 +2284,7 @@
                   "name": "gcc10-locale-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-locale-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-locale@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2286,7 +2296,7 @@
                   "name": "gcc10-obj-c++-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-obj-c++-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-obj-c++@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2298,7 +2308,7 @@
                   "name": "gcc10-obj-c++-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-obj-c++-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-obj-c++-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2310,7 +2320,7 @@
                   "name": "gcc10-objc-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-objc-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-objc@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2322,7 +2332,7 @@
                   "name": "gcc10-objc-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "gcc10-objc-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc10-objc-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2334,7 +2344,7 @@
                   "name": "libada10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libada10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libada10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2346,7 +2356,7 @@
                   "name": "libada10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libada10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libada10-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2358,7 +2368,7 @@
                   "name": "libasan6-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libasan6-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libasan6-gcc10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2370,7 +2380,7 @@
                   "name": "libasan6-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libasan6-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libasan6-gcc10-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2382,7 +2392,7 @@
                   "name": "libatomic1-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libatomic1-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libatomic1-gcc10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2394,7 +2404,7 @@
                   "name": "libatomic1-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libatomic1-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libatomic1-gcc10-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2406,7 +2416,7 @@
                   "name": "libgcc_s1-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libgcc_s1-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgcc_s1-gcc10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2418,7 +2428,7 @@
                   "name": "libgcc_s1-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libgcc_s1-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgcc_s1-gcc10-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2430,7 +2440,7 @@
                   "name": "libgdruntime1-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libgdruntime1-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgdruntime1@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2442,7 +2452,7 @@
                   "name": "libgdruntime1-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libgdruntime1-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgdruntime1-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2454,7 +2464,7 @@
                   "name": "libgfortran5-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libgfortran5-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgfortran5-gcc10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2466,7 +2476,7 @@
                   "name": "libgfortran5-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libgfortran5-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgfortran5-gcc10-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2478,7 +2488,7 @@
                   "name": "libgo16-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libgo16-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgo16@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2490,7 +2500,7 @@
                   "name": "libgo16-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libgo16-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgo16-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2502,7 +2512,7 @@
                   "name": "libgomp1-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libgomp1-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgomp1-gcc10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2514,7 +2524,7 @@
                   "name": "libgomp1-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libgomp1-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgomp1-gcc10-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2526,7 +2536,7 @@
                   "name": "libgphobos1-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libgphobos1-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgphobos1@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2538,7 +2548,7 @@
                   "name": "libgphobos1-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libgphobos1-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgphobos1-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2550,7 +2560,7 @@
                   "name": "libitm1-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libitm1-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libitm1-gcc10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2562,7 +2572,7 @@
                   "name": "libitm1-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libitm1-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libitm1-gcc10-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2574,7 +2584,7 @@
                   "name": "liblsan0-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "liblsan0-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/liblsan0-gcc10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2586,7 +2596,7 @@
                   "name": "libobjc4-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libobjc4-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libobjc4-gcc10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2598,7 +2608,7 @@
                   "name": "libobjc4-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libobjc4-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libobjc4-gcc10-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2610,7 +2620,7 @@
                   "name": "libquadmath0-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libquadmath0-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquadmath0-gcc10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2622,7 +2632,7 @@
                   "name": "libquadmath0-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libquadmath0-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libquadmath0-gcc10-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2634,7 +2644,7 @@
                   "name": "libstdc++6-devel-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libstdc++6-devel-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-devel-gcc10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2646,7 +2656,7 @@
                   "name": "libstdc++6-devel-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libstdc++6-devel-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-devel-gcc10-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2658,7 +2668,7 @@
                   "name": "libstdc++6-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libstdc++6-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-gcc10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2670,7 +2680,7 @@
                   "name": "libstdc++6-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libstdc++6-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-gcc10-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2682,7 +2692,7 @@
                   "name": "libstdc++6-gcc10-locale-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libstdc++6-gcc10-locale-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-gcc10-locale@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2694,7 +2704,7 @@
                   "name": "libstdc++6-pp-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libstdc++6-pp-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-pp-gcc10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2706,7 +2716,7 @@
                   "name": "libstdc++6-pp-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libstdc++6-pp-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-pp-gcc10-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2718,7 +2728,7 @@
                   "name": "libtsan0-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libtsan0-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtsan0-gcc10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2730,7 +2740,7 @@
                   "name": "libubsan1-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libubsan1-gcc10-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libubsan1-gcc10@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }
@@ -2742,7 +2752,7 @@
                   "name": "libubsan1-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_id": "libubsan1-gcc10-32bit-0:10.3.1+git1893-2.8.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1+git1893:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:10.3.1\\+git1893:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libubsan1-gcc10-32bit@10.3.1+git1893-2.8?arch=x86_64\u0026upstream=gcc10-0:10.3.1+git1893-2.8.src.rpm"
                   }
                 }

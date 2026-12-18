@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2024_11821-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2024/opensuse-su-2024_11821-1.json"
       },
       {
         "category": "self",
@@ -116,7 +116,7 @@
     ],
     "title": "ruby3.1-rubygem-actionpack-6.0-6.0.4.4-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-09-20T20:26:12Z",
+      "current_release_date": "2026-11-22T10:07:26Z",
       "generator": {
         "date": "2024-06-15T00:00:00Z",
         "engine": {
@@ -136,10 +136,20 @@
           "date": "2026-09-20T20:26:12Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T19:40:02Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-22T10:07:26Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -458,6 +468,11 @@
           "category": "external",
           "summary": "SUSE Bug 1172177 for CVE-2020-8164",
           "url": "https://bugzilla.suse.com/1172177"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1290561 for CVE-2020-8164",
+          "url": "https://bugzilla.suse.com/1290561"
         }
       ],
       "remediations": [

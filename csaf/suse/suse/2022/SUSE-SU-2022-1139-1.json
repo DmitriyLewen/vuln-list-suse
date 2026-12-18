@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2022_1139-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2022/suse-su-2022_1139-1.json"
       },
       {
         "category": "self",
@@ -86,7 +86,7 @@
     ],
     "title": "Security update for 389-ds",
     "tracking": {
-      "current_release_date": "2026-09-20T14:20:38Z",
+      "current_release_date": "2026-12-06T08:48:02Z",
       "generator": {
         "date": "2022-04-08T14:29:06Z",
         "engine": {
@@ -106,10 +106,20 @@
           "date": "2026-09-20T14:20:38Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T14:20:47Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:48:02Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -125,7 +135,7 @@
                   "name": "389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.aarch64",
                   "product_id": "389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=aarch64\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }
@@ -137,7 +147,7 @@
                   "name": "389-ds-devel-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.aarch64",
                   "product_id": "389-ds-devel-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=aarch64\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }
@@ -149,7 +159,7 @@
                   "name": "389-ds-snmp-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.aarch64",
                   "product_id": "389-ds-snmp-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=aarch64\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }
@@ -161,7 +171,7 @@
                   "name": "libsvrcore0-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.aarch64",
                   "product_id": "libsvrcore0-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=aarch64\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }
@@ -196,7 +206,7 @@
                   "name": "389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.ppc64le",
                   "product_id": "389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=ppc64le\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }
@@ -208,7 +218,7 @@
                   "name": "389-ds-devel-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.ppc64le",
                   "product_id": "389-ds-devel-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=ppc64le\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }
@@ -220,7 +230,7 @@
                   "name": "389-ds-snmp-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.ppc64le",
                   "product_id": "389-ds-snmp-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=ppc64le\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }
@@ -232,7 +242,7 @@
                   "name": "libsvrcore0-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.ppc64le",
                   "product_id": "libsvrcore0-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=ppc64le\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }
@@ -250,7 +260,7 @@
                   "name": "389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.s390x",
                   "product_id": "389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=s390x\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }
@@ -262,7 +272,7 @@
                   "name": "389-ds-devel-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.s390x",
                   "product_id": "389-ds-devel-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=s390x\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }
@@ -274,7 +284,7 @@
                   "name": "389-ds-snmp-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.s390x",
                   "product_id": "389-ds-snmp-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=s390x\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }
@@ -286,7 +296,7 @@
                   "name": "libsvrcore0-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.s390x",
                   "product_id": "libsvrcore0-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=s390x\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }
@@ -304,7 +314,7 @@
                   "name": "389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.x86_64",
                   "product_id": "389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=x86_64\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }
@@ -316,7 +326,7 @@
                   "name": "389-ds-devel-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.x86_64",
                   "product_id": "389-ds-devel-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=x86_64\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }
@@ -328,7 +338,7 @@
                   "name": "389-ds-snmp-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.x86_64",
                   "product_id": "389-ds-snmp-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=x86_64\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }
@@ -340,7 +350,7 @@
                   "name": "libsvrcore0-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.x86_64",
                   "product_id": "libsvrcore0-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31~git13.e5e55afa0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.0.31\\~git13.e5e55afa0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@1.4.0.31~git13.e5e55afa0-150000.4.24.1?arch=x86_64\u0026upstream=389-ds-0:1.4.0.31~git13.e5e55afa0-150000.4.24.1.src.rpm"
                   }
                 }

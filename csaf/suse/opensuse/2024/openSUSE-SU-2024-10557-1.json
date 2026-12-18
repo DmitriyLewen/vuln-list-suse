@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2024_10557-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2024/opensuse-su-2024_10557-1.json"
       },
       {
         "category": "self",
@@ -61,7 +61,7 @@
     ],
     "title": "rtkit-0.11+git.20130926-3.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-09-20T20:01:13Z",
+      "current_release_date": "2026-12-06T16:25:13Z",
       "generator": {
         "date": "2024-06-15T00:00:00Z",
         "engine": {
@@ -81,10 +81,20 @@
           "date": "2026-09-20T20:01:13Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T19:12:18Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T16:25:13Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -100,7 +110,7 @@
                   "name": "rtkit-0:0.11+git.20130926-3.1.aarch64",
                   "product_id": "rtkit-0:0.11+git.20130926-3.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:lennart_poettering:rkit:0.11+git.20130926:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:lennart_poettering:rkit:0.11\\+git.20130926:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rtkit@0.11+git.20130926-3.1?arch=aarch64\u0026upstream=rtkit-0:0.11+git.20130926-3.1.src.rpm"
                   }
                 }
@@ -118,7 +128,7 @@
                   "name": "rtkit-0:0.11+git.20130926-3.1.ppc64le",
                   "product_id": "rtkit-0:0.11+git.20130926-3.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:lennart_poettering:rkit:0.11+git.20130926:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:lennart_poettering:rkit:0.11\\+git.20130926:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rtkit@0.11+git.20130926-3.1?arch=ppc64le\u0026upstream=rtkit-0:0.11+git.20130926-3.1.src.rpm"
                   }
                 }
@@ -136,7 +146,7 @@
                   "name": "rtkit-0:0.11+git.20130926-3.1.s390x",
                   "product_id": "rtkit-0:0.11+git.20130926-3.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:lennart_poettering:rkit:0.11+git.20130926:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:lennart_poettering:rkit:0.11\\+git.20130926:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rtkit@0.11+git.20130926-3.1?arch=s390x\u0026upstream=rtkit-0:0.11+git.20130926-3.1.src.rpm"
                   }
                 }
@@ -154,7 +164,7 @@
                   "name": "rtkit-0:0.11+git.20130926-3.1.x86_64",
                   "product_id": "rtkit-0:0.11+git.20130926-3.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:lennart_poettering:rkit:0.11+git.20130926:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:lennart_poettering:rkit:0.11\\+git.20130926:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rtkit@0.11+git.20130926-3.1?arch=x86_64\u0026upstream=rtkit-0:0.11+git.20130926-3.1.src.rpm"
                   }
                 }

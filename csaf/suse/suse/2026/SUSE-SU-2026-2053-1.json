@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_2053-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_2053-1.json"
       },
       {
         "category": "self",
@@ -76,7 +76,7 @@
     ],
     "title": "Security update for busybox",
     "tracking": {
-      "current_release_date": "2026-09-17T15:27:48Z",
+      "current_release_date": "2026-11-26T10:23:08Z",
       "generator": {
         "date": "2026-05-25T14:01:53Z",
         "engine": {
@@ -106,10 +106,20 @@
           "date": "2026-09-17T15:27:48Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-09T13:55:04Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-26T10:23:08Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -1627,7 +1637,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "BusyBox before commit 42202bf contains a heap buffer overflow vulnerability in the DHCPv6 client (udhcpc6) DNS_SERVERS option handler in networking/udhcp/d6_dhcpc.c that allows network-adjacent attackers to trigger memory corruption by sending a crafted DHCPv6 response with a malformed D6_OPT_DNS_SERVERS option. Attackers can exploit incorrect heap buffer allocation calculations in the option_to_env() function to cause denial of service or achieve arbitrary code execution on embedded systems without heap hardening.",
+          "text": "BusyBox versions 1.27.0 before 1.38.0, fixed in commit 42202bf, contain a heap buffer overflow vulnerability in the DHCPv6 client (udhcpc6) DNS_SERVERS option handler in networking/udhcp/d6_dhcpc.c that allows network-adjacent attackers to trigger memory corruption by sending a crafted DHCPv6 response with a malformed D6_OPT_DNS_SERVERS option. Attackers can exploit incorrect heap buffer allocation calculations in the option_to_env() function to cause denial of service or achieve arbitrary code execution on embedded systems without heap hardening.",
           "title": "CVE description"
         }
       ],

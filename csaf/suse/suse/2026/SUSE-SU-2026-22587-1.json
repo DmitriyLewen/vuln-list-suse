@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_22587-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_22587-1.json"
       },
       {
         "category": "self",
@@ -86,7 +86,7 @@
     ],
     "title": "Security update for haproxy",
     "tracking": {
-      "current_release_date": "2026-09-17T16:00:40Z",
+      "current_release_date": "2026-12-02T09:51:33Z",
       "generator": {
         "date": "2026-07-07T10:11:35Z",
         "engine": {
@@ -116,10 +116,20 @@
           "date": "2026-09-17T16:00:40Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-09T14:34:24Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T09:51:33Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -135,7 +145,7 @@
                   "name": "haproxy-0:3.2.21+git0.dbe43be37-160000.1.1.ppc64le",
                   "product_id": "haproxy-0:3.2.21+git0.dbe43be37-160000.1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:haproxy:haproxy:3.2.21+git0.dbe43be37:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:haproxy:haproxy:3.2.21\\+git0.dbe43be37:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/haproxy@3.2.21+git0.dbe43be37-160000.1.1?arch=ppc64le\u0026upstream=haproxy-0:3.2.21+git0.dbe43be37-160000.1.1.src.rpm"
                   }
                 }
@@ -153,7 +163,7 @@
                   "name": "haproxy-0:3.2.21+git0.dbe43be37-160000.1.1.x86_64",
                   "product_id": "haproxy-0:3.2.21+git0.dbe43be37-160000.1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:haproxy:haproxy:3.2.21+git0.dbe43be37:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:haproxy:haproxy:3.2.21\\+git0.dbe43be37:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/haproxy@3.2.21+git0.dbe43be37-160000.1.1?arch=x86_64\u0026upstream=haproxy-0:3.2.21+git0.dbe43be37-160000.1.1.src.rpm"
                   }
                 }

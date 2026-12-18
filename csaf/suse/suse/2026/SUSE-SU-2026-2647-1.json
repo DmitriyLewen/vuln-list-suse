@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_2647-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_2647-1.json"
       },
       {
         "category": "self",
@@ -256,7 +256,7 @@
     ],
     "title": "Security update for nodejs22",
     "tracking": {
-      "current_release_date": "2026-09-17T16:26:03Z",
+      "current_release_date": "2026-12-14T10:35:10Z",
       "generator": {
         "date": "2026-06-26T10:34:05Z",
         "engine": {
@@ -286,10 +286,25 @@
           "date": "2026-09-17T16:26:03Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T12:49:47Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-13T11:02:26Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-14T10:35:10Z",
+          "number": "7",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -1936,6 +1951,11 @@
           "category": "external",
           "summary": "SUSE Bug 1268598 for CVE-2026-48615",
           "url": "https://bugzilla.suse.com/1268598"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1290153 for CVE-2026-48615",
+          "url": "https://bugzilla.suse.com/1290153"
         }
       ],
       "remediations": [
@@ -3357,6 +3377,11 @@
           "category": "external",
           "summary": "SUSE Bug 1272945 for CVE-2026-48934",
           "url": "https://bugzilla.suse.com/1272945"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1295639 for CVE-2026-48934",
+          "url": "https://bugzilla.suse.com/1295639"
         }
       ],
       "remediations": [
@@ -3711,6 +3736,11 @@
           "category": "external",
           "summary": "SUSE Bug 1268555 for CVE-2026-48937",
           "url": "https://bugzilla.suse.com/1268555"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1290149 for CVE-2026-48937",
+          "url": "https://bugzilla.suse.com/1290149"
         }
       ],
       "remediations": [

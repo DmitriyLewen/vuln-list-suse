@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_12071-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12071-1.json"
       },
       {
         "category": "self",
@@ -66,7 +66,7 @@
     ],
     "title": "AusweisApp-2.6.0-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-10-08T18:02:27Z",
+      "current_release_date": "2026-11-12T11:01:10Z",
       "generator": {
         "date": "2026-10-07T00:00:00Z",
         "engine": {
@@ -86,10 +86,20 @@
           "date": "2026-10-08T18:02:27Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:50:06Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-12T11:01:10Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -254,6 +264,11 @@
           "category": "external",
           "summary": "CVE-2026-76151",
           "url": "https://www.suse.com/security/cve/CVE-2026-76151"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1290112 for CVE-2026-76151",
+          "url": "https://bugzilla.suse.com/1290112"
         }
       ],
       "remediations": [
@@ -268,11 +283,27 @@
           ]
         }
       ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "openSUSE Tumbleweed:AusweisApp-0:2.6.0-1.1.aarch64",
+            "openSUSE Tumbleweed:AusweisApp-0:2.6.0-1.1.ppc64le",
+            "openSUSE Tumbleweed:AusweisApp-0:2.6.0-1.1.s390x",
+            "openSUSE Tumbleweed:AusweisApp-0:2.6.0-1.1.x86_64"
+          ]
+        }
+      ],
       "threats": [
         {
           "category": "impact",
           "date": "2026-10-07T00:00:00Z",
-          "details": "moderate"
+          "details": "important"
         }
       ],
       "title": "CVE-2026-76151"

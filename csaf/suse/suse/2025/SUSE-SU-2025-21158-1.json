@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2025_21158-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2025/suse-su-2025_21158-1.json"
       },
       {
         "category": "self",
@@ -86,7 +86,7 @@
     ],
     "title": "Security update for himmelblau",
     "tracking": {
-      "current_release_date": "2026-09-20T18:23:24Z",
+      "current_release_date": "2026-12-06T09:45:09Z",
       "generator": {
         "date": "2025-11-27T20:17:50Z",
         "engine": {
@@ -111,10 +111,20 @@
           "date": "2026-09-20T18:23:24Z",
           "number": "3",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T17:32:18Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T09:45:09Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -130,7 +140,7 @@
                   "name": "himmelblau-0:0.9.23+git.0.9776141-160000.1.1.aarch64",
                   "product_id": "himmelblau-0:0.9.23+git.0.9776141-160000.1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23+git.0.9776141:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23\\+git.0.9776141:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/himmelblau@0.9.23+git.0.9776141-160000.1.1?arch=aarch64\u0026upstream=himmelblau-0:0.9.23+git.0.9776141-160000.1.1.src.rpm"
                   }
                 }
@@ -142,7 +152,7 @@
                   "name": "himmelblau-qr-greeter-0:0.9.23+git.0.9776141-160000.1.1.aarch64",
                   "product_id": "himmelblau-qr-greeter-0:0.9.23+git.0.9776141-160000.1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23+git.0.9776141:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23\\+git.0.9776141:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/himmelblau-qr-greeter@0.9.23+git.0.9776141-160000.1.1?arch=aarch64\u0026upstream=himmelblau-0:0.9.23+git.0.9776141-160000.1.1.src.rpm"
                   }
                 }
@@ -154,7 +164,7 @@
                   "name": "himmelblau-sso-0:0.9.23+git.0.9776141-160000.1.1.aarch64",
                   "product_id": "himmelblau-sso-0:0.9.23+git.0.9776141-160000.1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23+git.0.9776141:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23\\+git.0.9776141:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/himmelblau-sso@0.9.23+git.0.9776141-160000.1.1?arch=aarch64\u0026upstream=himmelblau-0:0.9.23+git.0.9776141-160000.1.1.src.rpm"
                   }
                 }
@@ -166,7 +176,7 @@
                   "name": "libnss_himmelblau2-0:0.9.23+git.0.9776141-160000.1.1.aarch64",
                   "product_id": "libnss_himmelblau2-0:0.9.23+git.0.9776141-160000.1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23+git.0.9776141:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23\\+git.0.9776141:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libnss_himmelblau2@0.9.23+git.0.9776141-160000.1.1?arch=aarch64\u0026upstream=himmelblau-0:0.9.23+git.0.9776141-160000.1.1.src.rpm"
                   }
                 }
@@ -178,7 +188,7 @@
                   "name": "pam-himmelblau-0:0.9.23+git.0.9776141-160000.1.1.aarch64",
                   "product_id": "pam-himmelblau-0:0.9.23+git.0.9776141-160000.1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23+git.0.9776141:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23\\+git.0.9776141:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pam-himmelblau@0.9.23+git.0.9776141-160000.1.1?arch=aarch64\u0026upstream=himmelblau-0:0.9.23+git.0.9776141-160000.1.1.src.rpm"
                   }
                 }
@@ -196,7 +206,7 @@
                   "name": "himmelblau-sshd-config-0:0.9.23+git.0.9776141-160000.1.1.noarch",
                   "product_id": "himmelblau-sshd-config-0:0.9.23+git.0.9776141-160000.1.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23+git.0.9776141:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23\\+git.0.9776141:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/himmelblau-sshd-config@0.9.23+git.0.9776141-160000.1.1?arch=noarch\u0026upstream=himmelblau-0:0.9.23+git.0.9776141-160000.1.1.src.rpm"
                   }
                 }
@@ -214,7 +224,7 @@
                   "name": "himmelblau-0:0.9.23+git.0.9776141-160000.1.1.x86_64",
                   "product_id": "himmelblau-0:0.9.23+git.0.9776141-160000.1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23+git.0.9776141:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23\\+git.0.9776141:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/himmelblau@0.9.23+git.0.9776141-160000.1.1?arch=x86_64\u0026upstream=himmelblau-0:0.9.23+git.0.9776141-160000.1.1.src.rpm"
                   }
                 }
@@ -226,7 +236,7 @@
                   "name": "himmelblau-qr-greeter-0:0.9.23+git.0.9776141-160000.1.1.x86_64",
                   "product_id": "himmelblau-qr-greeter-0:0.9.23+git.0.9776141-160000.1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23+git.0.9776141:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23\\+git.0.9776141:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/himmelblau-qr-greeter@0.9.23+git.0.9776141-160000.1.1?arch=x86_64\u0026upstream=himmelblau-0:0.9.23+git.0.9776141-160000.1.1.src.rpm"
                   }
                 }
@@ -238,7 +248,7 @@
                   "name": "himmelblau-sso-0:0.9.23+git.0.9776141-160000.1.1.x86_64",
                   "product_id": "himmelblau-sso-0:0.9.23+git.0.9776141-160000.1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23+git.0.9776141:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23\\+git.0.9776141:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/himmelblau-sso@0.9.23+git.0.9776141-160000.1.1?arch=x86_64\u0026upstream=himmelblau-0:0.9.23+git.0.9776141-160000.1.1.src.rpm"
                   }
                 }
@@ -250,7 +260,7 @@
                   "name": "libnss_himmelblau2-0:0.9.23+git.0.9776141-160000.1.1.x86_64",
                   "product_id": "libnss_himmelblau2-0:0.9.23+git.0.9776141-160000.1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23+git.0.9776141:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23\\+git.0.9776141:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libnss_himmelblau2@0.9.23+git.0.9776141-160000.1.1?arch=x86_64\u0026upstream=himmelblau-0:0.9.23+git.0.9776141-160000.1.1.src.rpm"
                   }
                 }
@@ -262,7 +272,7 @@
                   "name": "pam-himmelblau-0:0.9.23+git.0.9776141-160000.1.1.x86_64",
                   "product_id": "pam-himmelblau-0:0.9.23+git.0.9776141-160000.1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23+git.0.9776141:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:0.9.23\\+git.0.9776141:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pam-himmelblau@0.9.23+git.0.9776141-160000.1.1?arch=x86_64\u0026upstream=himmelblau-0:0.9.23+git.0.9776141-160000.1.1.src.rpm"
                   }
                 }

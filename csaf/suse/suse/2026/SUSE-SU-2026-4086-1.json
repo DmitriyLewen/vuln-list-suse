@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_4086-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_4086-1.json"
       },
       {
         "category": "self",
@@ -76,7 +76,7 @@
     ],
     "title": "Security update for perl-Net-DNS",
     "tracking": {
-      "current_release_date": "2026-09-17T16:47:40Z",
+      "current_release_date": "2026-12-15T10:40:34Z",
       "generator": {
         "date": "2026-09-08T10:22:58Z",
         "engine": {
@@ -106,10 +106,35 @@
           "date": "2026-09-17T16:47:40Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-06T18:13:10Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:54:01Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T16:59:23Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-10T09:57:46Z",
+          "number": "8",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:40:34Z",
+          "number": "9",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -186,7 +211,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               }
@@ -282,6 +307,11 @@
           "category": "external",
           "summary": "SUSE Bug 1278084 for CVE-2026-81928",
           "url": "https://bugzilla.suse.com/1278084"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294374 for CVE-2026-81928",
+          "url": "https://bugzilla.suse.com/1294374"
         }
       ],
       "remediations": [
@@ -300,9 +330,9 @@
       "scores": [
         {
           "cvss_v3": {
-            "baseScore": 5.3,
-            "baseSeverity": "MEDIUM",
-            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
             "version": "3.1"
           },
           "products": [
@@ -318,7 +348,7 @@
         {
           "category": "impact",
           "date": "2026-09-08T10:22:58Z",
-          "details": "moderate"
+          "details": "important"
         }
       ],
       "title": "CVE-2026-81928"

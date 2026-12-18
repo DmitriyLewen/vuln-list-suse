@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_3138-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_3138-1.json"
       },
       {
         "category": "self",
@@ -211,7 +211,7 @@
     ],
     "title": "Security update for 389-ds",
     "tracking": {
-      "current_release_date": "2026-09-17T16:33:40Z",
+      "current_release_date": "2026-12-15T10:31:15Z",
       "generator": {
         "date": "2026-07-20T15:10:54Z",
         "engine": {
@@ -241,10 +241,30 @@
           "date": "2026-09-17T16:33:40Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:39:27Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T16:51:27Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-05T10:08:15Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:31:15Z",
+          "number": "8",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -260,7 +280,7 @@
                   "name": "389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.aarch64",
                   "product_id": "389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@2.7.0~git212.9b0755edb-150700.3.19.1?arch=aarch64\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -272,7 +292,7 @@
                   "name": "389-ds-devel-0:2.7.0~git212.9b0755edb-150700.3.19.1.aarch64",
                   "product_id": "389-ds-devel-0:2.7.0~git212.9b0755edb-150700.3.19.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@2.7.0~git212.9b0755edb-150700.3.19.1?arch=aarch64\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -284,7 +304,7 @@
                   "name": "389-ds-snmp-0:2.7.0~git212.9b0755edb-150700.3.19.1.aarch64",
                   "product_id": "389-ds-snmp-0:2.7.0~git212.9b0755edb-150700.3.19.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@2.7.0~git212.9b0755edb-150700.3.19.1?arch=aarch64\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -296,7 +316,7 @@
                   "name": "lib389-0:2.7.0~git212.9b0755edb-150700.3.19.1.aarch64",
                   "product_id": "lib389-0:2.7.0~git212.9b0755edb-150700.3.19.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/lib389@2.7.0~git212.9b0755edb-150700.3.19.1?arch=aarch64\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -308,7 +328,7 @@
                   "name": "libsvrcore0-0:2.7.0~git212.9b0755edb-150700.3.19.1.aarch64",
                   "product_id": "libsvrcore0-0:2.7.0~git212.9b0755edb-150700.3.19.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@2.7.0~git212.9b0755edb-150700.3.19.1?arch=aarch64\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -326,7 +346,7 @@
                   "name": "389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.ppc64le",
                   "product_id": "389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@2.7.0~git212.9b0755edb-150700.3.19.1?arch=ppc64le\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -338,7 +358,7 @@
                   "name": "389-ds-devel-0:2.7.0~git212.9b0755edb-150700.3.19.1.ppc64le",
                   "product_id": "389-ds-devel-0:2.7.0~git212.9b0755edb-150700.3.19.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@2.7.0~git212.9b0755edb-150700.3.19.1?arch=ppc64le\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -350,7 +370,7 @@
                   "name": "389-ds-snmp-0:2.7.0~git212.9b0755edb-150700.3.19.1.ppc64le",
                   "product_id": "389-ds-snmp-0:2.7.0~git212.9b0755edb-150700.3.19.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@2.7.0~git212.9b0755edb-150700.3.19.1?arch=ppc64le\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -362,7 +382,7 @@
                   "name": "lib389-0:2.7.0~git212.9b0755edb-150700.3.19.1.ppc64le",
                   "product_id": "lib389-0:2.7.0~git212.9b0755edb-150700.3.19.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/lib389@2.7.0~git212.9b0755edb-150700.3.19.1?arch=ppc64le\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -374,7 +394,7 @@
                   "name": "libsvrcore0-0:2.7.0~git212.9b0755edb-150700.3.19.1.ppc64le",
                   "product_id": "libsvrcore0-0:2.7.0~git212.9b0755edb-150700.3.19.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@2.7.0~git212.9b0755edb-150700.3.19.1?arch=ppc64le\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -392,7 +412,7 @@
                   "name": "389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.s390x",
                   "product_id": "389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@2.7.0~git212.9b0755edb-150700.3.19.1?arch=s390x\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -404,7 +424,7 @@
                   "name": "389-ds-devel-0:2.7.0~git212.9b0755edb-150700.3.19.1.s390x",
                   "product_id": "389-ds-devel-0:2.7.0~git212.9b0755edb-150700.3.19.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@2.7.0~git212.9b0755edb-150700.3.19.1?arch=s390x\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -416,7 +436,7 @@
                   "name": "389-ds-snmp-0:2.7.0~git212.9b0755edb-150700.3.19.1.s390x",
                   "product_id": "389-ds-snmp-0:2.7.0~git212.9b0755edb-150700.3.19.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@2.7.0~git212.9b0755edb-150700.3.19.1?arch=s390x\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -428,7 +448,7 @@
                   "name": "lib389-0:2.7.0~git212.9b0755edb-150700.3.19.1.s390x",
                   "product_id": "lib389-0:2.7.0~git212.9b0755edb-150700.3.19.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/lib389@2.7.0~git212.9b0755edb-150700.3.19.1?arch=s390x\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -440,7 +460,7 @@
                   "name": "libsvrcore0-0:2.7.0~git212.9b0755edb-150700.3.19.1.s390x",
                   "product_id": "libsvrcore0-0:2.7.0~git212.9b0755edb-150700.3.19.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@2.7.0~git212.9b0755edb-150700.3.19.1?arch=s390x\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -458,7 +478,7 @@
                   "name": "389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.x86_64",
                   "product_id": "389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@2.7.0~git212.9b0755edb-150700.3.19.1?arch=x86_64\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -470,7 +490,7 @@
                   "name": "389-ds-devel-0:2.7.0~git212.9b0755edb-150700.3.19.1.x86_64",
                   "product_id": "389-ds-devel-0:2.7.0~git212.9b0755edb-150700.3.19.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@2.7.0~git212.9b0755edb-150700.3.19.1?arch=x86_64\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -482,7 +502,7 @@
                   "name": "389-ds-snmp-0:2.7.0~git212.9b0755edb-150700.3.19.1.x86_64",
                   "product_id": "389-ds-snmp-0:2.7.0~git212.9b0755edb-150700.3.19.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@2.7.0~git212.9b0755edb-150700.3.19.1?arch=x86_64\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -494,7 +514,7 @@
                   "name": "lib389-0:2.7.0~git212.9b0755edb-150700.3.19.1.x86_64",
                   "product_id": "lib389-0:2.7.0~git212.9b0755edb-150700.3.19.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/lib389@2.7.0~git212.9b0755edb-150700.3.19.1?arch=x86_64\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -506,7 +526,7 @@
                   "name": "libsvrcore0-0:2.7.0~git212.9b0755edb-150700.3.19.1.x86_64",
                   "product_id": "libsvrcore0-0:2.7.0~git212.9b0755edb-150700.3.19.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0~git212.9b0755edb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:2.7.0\\~git212.9b0755edb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@2.7.0~git212.9b0755edb-150700.3.19.1?arch=x86_64\u0026upstream=389-ds-0:2.7.0~git212.9b0755edb-150700.3.19.1.src.rpm"
                   }
                 }
@@ -557,7 +577,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               }

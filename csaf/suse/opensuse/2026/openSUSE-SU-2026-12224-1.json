@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_12224-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12224-1.json"
       },
       {
         "category": "self",
@@ -386,7 +386,7 @@
     ],
     "title": "MozillaThunderbird-153.5.1-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-10-27T21:04:51Z",
+      "current_release_date": "2026-11-10T19:41:30Z",
       "generator": {
         "date": "2026-10-22T00:00:00Z",
         "engine": {
@@ -411,10 +411,25 @@
           "date": "2026-10-27T21:04:51Z",
           "number": "3",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:53:19Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T15:49:28Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T19:41:30Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -3214,7 +3229,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "Frame poisoning in the Layout component. This vulnerability was fixed in Firefox 158, Firefox ESR 153.5, Thunderbird 158, and Thunderbird 153.5.",
+          "text": "Frame poisoning in the Layout component. This vulnerability was fixed in Firefox 158, Firefox ESR 153.5, Thunderbird 158, Thunderbird 153.5, and Firefox ESR 115.45.",
           "title": "CVE description"
         }
       ],
@@ -5774,7 +5789,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "Cryptographic issue in the Security Block-lists, Allow-lists, and other State component. This vulnerability was fixed in Firefox 158.0.1, Firefox ESR 153.5.1, Firefox ESR 115.43.1, Thunderbird 158.0.1, Thunderbird 153.5.1, and Firefox 158.0.2.",
+          "text": "Mozilla blocked compromised intermediate eMudhra certificates via OneCRL on the 17th of October which was distributed to clients via RemoteSettings the same day. This update contains the updated OneCRL block list, ensuring clients will block the compromised certificates even if RemoteSettings is disabled by policy or otherwise unavailable in the user's network environment. This vulnerability was fixed in Firefox 158.0.1, Firefox ESR 153.5.1, Firefox ESR 115.43.1, Thunderbird 158.0.1, Thunderbird 153.5.1, and Firefox 158.0.2.",
           "title": "CVE description"
         }
       ],

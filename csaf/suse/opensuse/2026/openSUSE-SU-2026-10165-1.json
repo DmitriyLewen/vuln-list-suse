@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_10165-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_10165-1.json"
       },
       {
         "category": "self",
@@ -61,7 +61,7 @@
     ],
     "title": "keylime-config-7.14.0+0-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-09-17T16:53:07Z",
+      "current_release_date": "2026-12-02T09:55:57Z",
       "generator": {
         "date": "2026-02-10T00:00:00Z",
         "engine": {
@@ -91,10 +91,20 @@
           "date": "2026-09-17T16:53:07Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:13:01Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T09:55:57Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -110,7 +120,7 @@
                   "name": "keylime-config-0:7.14.0+0-1.1.aarch64",
                   "product_id": "keylime-config-0:7.14.0+0-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-config@7.14.0+0-1.1?arch=aarch64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -122,7 +132,7 @@
                   "name": "keylime-firewalld-0:7.14.0+0-1.1.aarch64",
                   "product_id": "keylime-firewalld-0:7.14.0+0-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-firewalld@7.14.0+0-1.1?arch=aarch64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -134,7 +144,7 @@
                   "name": "keylime-logrotate-0:7.14.0+0-1.1.aarch64",
                   "product_id": "keylime-logrotate-0:7.14.0+0-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-logrotate@7.14.0+0-1.1?arch=aarch64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -146,7 +156,7 @@
                   "name": "keylime-registrar-0:7.14.0+0-1.1.aarch64",
                   "product_id": "keylime-registrar-0:7.14.0+0-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-registrar@7.14.0+0-1.1?arch=aarch64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -158,7 +168,7 @@
                   "name": "keylime-tenant-0:7.14.0+0-1.1.aarch64",
                   "product_id": "keylime-tenant-0:7.14.0+0-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-tenant@7.14.0+0-1.1?arch=aarch64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -170,7 +180,7 @@
                   "name": "keylime-tpm_cert_store-0:7.14.0+0-1.1.aarch64",
                   "product_id": "keylime-tpm_cert_store-0:7.14.0+0-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-tpm_cert_store@7.14.0+0-1.1?arch=aarch64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -182,7 +192,7 @@
                   "name": "keylime-verifier-0:7.14.0+0-1.1.aarch64",
                   "product_id": "keylime-verifier-0:7.14.0+0-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-verifier@7.14.0+0-1.1?arch=aarch64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -216,7 +226,7 @@
                   "name": "python313-keylime-0:7.14.0+0-1.1.aarch64",
                   "product_id": "python313-keylime-0:7.14.0+0-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python313-keylime@7.14.0+0-1.1?arch=aarch64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -234,7 +244,7 @@
                   "name": "keylime-config-0:7.14.0+0-1.1.ppc64le",
                   "product_id": "keylime-config-0:7.14.0+0-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-config@7.14.0+0-1.1?arch=ppc64le\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -246,7 +256,7 @@
                   "name": "keylime-firewalld-0:7.14.0+0-1.1.ppc64le",
                   "product_id": "keylime-firewalld-0:7.14.0+0-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-firewalld@7.14.0+0-1.1?arch=ppc64le\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -258,7 +268,7 @@
                   "name": "keylime-logrotate-0:7.14.0+0-1.1.ppc64le",
                   "product_id": "keylime-logrotate-0:7.14.0+0-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-logrotate@7.14.0+0-1.1?arch=ppc64le\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -270,7 +280,7 @@
                   "name": "keylime-registrar-0:7.14.0+0-1.1.ppc64le",
                   "product_id": "keylime-registrar-0:7.14.0+0-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-registrar@7.14.0+0-1.1?arch=ppc64le\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -282,7 +292,7 @@
                   "name": "keylime-tenant-0:7.14.0+0-1.1.ppc64le",
                   "product_id": "keylime-tenant-0:7.14.0+0-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-tenant@7.14.0+0-1.1?arch=ppc64le\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -294,7 +304,7 @@
                   "name": "keylime-tpm_cert_store-0:7.14.0+0-1.1.ppc64le",
                   "product_id": "keylime-tpm_cert_store-0:7.14.0+0-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-tpm_cert_store@7.14.0+0-1.1?arch=ppc64le\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -306,7 +316,7 @@
                   "name": "keylime-verifier-0:7.14.0+0-1.1.ppc64le",
                   "product_id": "keylime-verifier-0:7.14.0+0-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-verifier@7.14.0+0-1.1?arch=ppc64le\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -340,7 +350,7 @@
                   "name": "python313-keylime-0:7.14.0+0-1.1.ppc64le",
                   "product_id": "python313-keylime-0:7.14.0+0-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python313-keylime@7.14.0+0-1.1?arch=ppc64le\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -358,7 +368,7 @@
                   "name": "keylime-config-0:7.14.0+0-1.1.s390x",
                   "product_id": "keylime-config-0:7.14.0+0-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-config@7.14.0+0-1.1?arch=s390x\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -370,7 +380,7 @@
                   "name": "keylime-firewalld-0:7.14.0+0-1.1.s390x",
                   "product_id": "keylime-firewalld-0:7.14.0+0-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-firewalld@7.14.0+0-1.1?arch=s390x\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -382,7 +392,7 @@
                   "name": "keylime-logrotate-0:7.14.0+0-1.1.s390x",
                   "product_id": "keylime-logrotate-0:7.14.0+0-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-logrotate@7.14.0+0-1.1?arch=s390x\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -394,7 +404,7 @@
                   "name": "keylime-registrar-0:7.14.0+0-1.1.s390x",
                   "product_id": "keylime-registrar-0:7.14.0+0-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-registrar@7.14.0+0-1.1?arch=s390x\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -406,7 +416,7 @@
                   "name": "keylime-tenant-0:7.14.0+0-1.1.s390x",
                   "product_id": "keylime-tenant-0:7.14.0+0-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-tenant@7.14.0+0-1.1?arch=s390x\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -418,7 +428,7 @@
                   "name": "keylime-tpm_cert_store-0:7.14.0+0-1.1.s390x",
                   "product_id": "keylime-tpm_cert_store-0:7.14.0+0-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-tpm_cert_store@7.14.0+0-1.1?arch=s390x\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -430,7 +440,7 @@
                   "name": "keylime-verifier-0:7.14.0+0-1.1.s390x",
                   "product_id": "keylime-verifier-0:7.14.0+0-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-verifier@7.14.0+0-1.1?arch=s390x\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -464,7 +474,7 @@
                   "name": "python313-keylime-0:7.14.0+0-1.1.s390x",
                   "product_id": "python313-keylime-0:7.14.0+0-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python313-keylime@7.14.0+0-1.1?arch=s390x\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -482,7 +492,7 @@
                   "name": "keylime-config-0:7.14.0+0-1.1.x86_64",
                   "product_id": "keylime-config-0:7.14.0+0-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-config@7.14.0+0-1.1?arch=x86_64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -494,7 +504,7 @@
                   "name": "keylime-firewalld-0:7.14.0+0-1.1.x86_64",
                   "product_id": "keylime-firewalld-0:7.14.0+0-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-firewalld@7.14.0+0-1.1?arch=x86_64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -506,7 +516,7 @@
                   "name": "keylime-logrotate-0:7.14.0+0-1.1.x86_64",
                   "product_id": "keylime-logrotate-0:7.14.0+0-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-logrotate@7.14.0+0-1.1?arch=x86_64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -518,7 +528,7 @@
                   "name": "keylime-registrar-0:7.14.0+0-1.1.x86_64",
                   "product_id": "keylime-registrar-0:7.14.0+0-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-registrar@7.14.0+0-1.1?arch=x86_64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -530,7 +540,7 @@
                   "name": "keylime-tenant-0:7.14.0+0-1.1.x86_64",
                   "product_id": "keylime-tenant-0:7.14.0+0-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-tenant@7.14.0+0-1.1?arch=x86_64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -542,7 +552,7 @@
                   "name": "keylime-tpm_cert_store-0:7.14.0+0-1.1.x86_64",
                   "product_id": "keylime-tpm_cert_store-0:7.14.0+0-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-tpm_cert_store@7.14.0+0-1.1?arch=x86_64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -554,7 +564,7 @@
                   "name": "keylime-verifier-0:7.14.0+0-1.1.x86_64",
                   "product_id": "keylime-verifier-0:7.14.0+0-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/keylime-verifier@7.14.0+0-1.1?arch=x86_64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }
@@ -588,7 +598,7 @@
                   "name": "python313-keylime-0:7.14.0+0-1.1.x86_64",
                   "product_id": "python313-keylime-0:7.14.0+0-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0+0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:keylime:keylime:7.14.0\\+0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python313-keylime@7.14.0+0-1.1?arch=x86_64\u0026upstream=keylime-0:7.14.0+0-1.1.src.rpm"
                   }
                 }

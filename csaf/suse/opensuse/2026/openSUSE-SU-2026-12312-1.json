@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_12312-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12312-1.json"
       },
       {
         "category": "self",
@@ -66,7 +66,7 @@
     ],
     "title": "389-ds-3.3.1+28b6d8afc-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-10-29T18:23:18Z",
+      "current_release_date": "2026-12-02T09:58:46Z",
       "generator": {
         "date": "2026-10-28T00:00:00Z",
         "engine": {
@@ -86,10 +86,20 @@
           "date": "2026-10-29T18:23:18Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:55:09Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T09:58:46Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -105,7 +115,7 @@
                   "name": "389-ds-0:3.3.1+28b6d8afc-1.1.aarch64",
                   "product_id": "389-ds-0:3.3.1+28b6d8afc-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@3.3.1+28b6d8afc-1.1?arch=aarch64\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -117,7 +127,7 @@
                   "name": "389-ds-devel-0:3.3.1+28b6d8afc-1.1.aarch64",
                   "product_id": "389-ds-devel-0:3.3.1+28b6d8afc-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@3.3.1+28b6d8afc-1.1?arch=aarch64\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -129,7 +139,7 @@
                   "name": "389-ds-snmp-0:3.3.1+28b6d8afc-1.1.aarch64",
                   "product_id": "389-ds-snmp-0:3.3.1+28b6d8afc-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@3.3.1+28b6d8afc-1.1?arch=aarch64\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -141,7 +151,7 @@
                   "name": "lib389-0:3.3.1+28b6d8afc-1.1.aarch64",
                   "product_id": "lib389-0:3.3.1+28b6d8afc-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/lib389@3.3.1+28b6d8afc-1.1?arch=aarch64\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -153,7 +163,7 @@
                   "name": "libsvrcore0-0:3.3.1+28b6d8afc-1.1.aarch64",
                   "product_id": "libsvrcore0-0:3.3.1+28b6d8afc-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@3.3.1+28b6d8afc-1.1?arch=aarch64\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -171,7 +181,7 @@
                   "name": "389-ds-0:3.3.1+28b6d8afc-1.1.ppc64le",
                   "product_id": "389-ds-0:3.3.1+28b6d8afc-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@3.3.1+28b6d8afc-1.1?arch=ppc64le\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -183,7 +193,7 @@
                   "name": "389-ds-devel-0:3.3.1+28b6d8afc-1.1.ppc64le",
                   "product_id": "389-ds-devel-0:3.3.1+28b6d8afc-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@3.3.1+28b6d8afc-1.1?arch=ppc64le\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -195,7 +205,7 @@
                   "name": "389-ds-snmp-0:3.3.1+28b6d8afc-1.1.ppc64le",
                   "product_id": "389-ds-snmp-0:3.3.1+28b6d8afc-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@3.3.1+28b6d8afc-1.1?arch=ppc64le\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -207,7 +217,7 @@
                   "name": "lib389-0:3.3.1+28b6d8afc-1.1.ppc64le",
                   "product_id": "lib389-0:3.3.1+28b6d8afc-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/lib389@3.3.1+28b6d8afc-1.1?arch=ppc64le\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -219,7 +229,7 @@
                   "name": "libsvrcore0-0:3.3.1+28b6d8afc-1.1.ppc64le",
                   "product_id": "libsvrcore0-0:3.3.1+28b6d8afc-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@3.3.1+28b6d8afc-1.1?arch=ppc64le\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -237,7 +247,7 @@
                   "name": "389-ds-0:3.3.1+28b6d8afc-1.1.s390x",
                   "product_id": "389-ds-0:3.3.1+28b6d8afc-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@3.3.1+28b6d8afc-1.1?arch=s390x\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -249,7 +259,7 @@
                   "name": "389-ds-devel-0:3.3.1+28b6d8afc-1.1.s390x",
                   "product_id": "389-ds-devel-0:3.3.1+28b6d8afc-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@3.3.1+28b6d8afc-1.1?arch=s390x\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -261,7 +271,7 @@
                   "name": "389-ds-snmp-0:3.3.1+28b6d8afc-1.1.s390x",
                   "product_id": "389-ds-snmp-0:3.3.1+28b6d8afc-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@3.3.1+28b6d8afc-1.1?arch=s390x\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -273,7 +283,7 @@
                   "name": "lib389-0:3.3.1+28b6d8afc-1.1.s390x",
                   "product_id": "lib389-0:3.3.1+28b6d8afc-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/lib389@3.3.1+28b6d8afc-1.1?arch=s390x\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -285,7 +295,7 @@
                   "name": "libsvrcore0-0:3.3.1+28b6d8afc-1.1.s390x",
                   "product_id": "libsvrcore0-0:3.3.1+28b6d8afc-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@3.3.1+28b6d8afc-1.1?arch=s390x\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -303,7 +313,7 @@
                   "name": "389-ds-0:3.3.1+28b6d8afc-1.1.x86_64",
                   "product_id": "389-ds-0:3.3.1+28b6d8afc-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@3.3.1+28b6d8afc-1.1?arch=x86_64\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -315,7 +325,7 @@
                   "name": "389-ds-devel-0:3.3.1+28b6d8afc-1.1.x86_64",
                   "product_id": "389-ds-devel-0:3.3.1+28b6d8afc-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@3.3.1+28b6d8afc-1.1?arch=x86_64\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -327,7 +337,7 @@
                   "name": "389-ds-snmp-0:3.3.1+28b6d8afc-1.1.x86_64",
                   "product_id": "389-ds-snmp-0:3.3.1+28b6d8afc-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@3.3.1+28b6d8afc-1.1?arch=x86_64\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -339,7 +349,7 @@
                   "name": "lib389-0:3.3.1+28b6d8afc-1.1.x86_64",
                   "product_id": "lib389-0:3.3.1+28b6d8afc-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/lib389@3.3.1+28b6d8afc-1.1?arch=x86_64\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }
@@ -351,7 +361,7 @@
                   "name": "libsvrcore0-0:3.3.1+28b6d8afc-1.1.x86_64",
                   "product_id": "libsvrcore0-0:3.3.1+28b6d8afc-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1+28b6d8afc:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:3.3.1\\+28b6d8afc:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@3.3.1+28b6d8afc-1.1?arch=x86_64\u0026upstream=389-ds-0:3.3.1+28b6d8afc-1.1.src.rpm"
                   }
                 }

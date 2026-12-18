@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_22224-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22224-1.json"
       },
       {
         "category": "self",
@@ -121,7 +121,7 @@
     ],
     "title": "Security update for rqlite",
     "tracking": {
-      "current_release_date": "2026-11-04T21:58:43Z",
+      "current_release_date": "2026-12-15T11:00:33Z",
       "generator": {
         "date": "2026-11-03T18:20:11Z",
         "engine": {
@@ -141,10 +141,25 @@
           "date": "2026-11-04T21:58:43Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T16:05:31Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-11T10:53:43Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T11:00:33Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -311,6 +326,11 @@
           "category": "external",
           "summary": "SUSE Bug 1266474 for CVE-2026-39821",
           "url": "https://bugzilla.suse.com/1266474"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294616 for CVE-2026-39821",
+          "url": "https://bugzilla.suse.com/1294616"
         }
       ],
       "remediations": [
@@ -619,6 +639,16 @@
           "category": "external",
           "summary": "SUSE Bug 1280617 for CVE-2026-84445",
           "url": "https://bugzilla.suse.com/1280617"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294616 for CVE-2026-84445",
+          "url": "https://bugzilla.suse.com/1294616"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294619 for CVE-2026-84445",
+          "url": "https://bugzilla.suse.com/1294619"
         }
       ],
       "remediations": [

@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_3931-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_3931-1.json"
       },
       {
         "category": "self",
@@ -86,7 +86,7 @@
     ],
     "title": "Security update for dracut",
     "tracking": {
-      "current_release_date": "2026-09-17T16:45:06Z",
+      "current_release_date": "2026-12-15T10:38:28Z",
       "generator": {
         "date": "2026-09-03T07:19:33Z",
         "engine": {
@@ -116,10 +116,30 @@
           "date": "2026-09-17T16:45:06Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:51:10Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T09:54:18Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T16:57:49Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:38:28Z",
+          "number": "8",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -135,7 +155,7 @@
                   "name": "dracut-0:059+suse.576.g72b98359a-150700.3.23.1.aarch64",
                   "product_id": "dracut-0:059+suse.576.g72b98359a-150700.3.23.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut@059+suse.576.g72b98359a-150700.3.23.1?arch=aarch64\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -147,7 +167,7 @@
                   "name": "dracut-extra-0:059+suse.576.g72b98359a-150700.3.23.1.aarch64",
                   "product_id": "dracut-extra-0:059+suse.576.g72b98359a-150700.3.23.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-extra@059+suse.576.g72b98359a-150700.3.23.1?arch=aarch64\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -159,7 +179,7 @@
                   "name": "dracut-fips-0:059+suse.576.g72b98359a-150700.3.23.1.aarch64",
                   "product_id": "dracut-fips-0:059+suse.576.g72b98359a-150700.3.23.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-fips@059+suse.576.g72b98359a-150700.3.23.1?arch=aarch64\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -171,7 +191,7 @@
                   "name": "dracut-ima-0:059+suse.576.g72b98359a-150700.3.23.1.aarch64",
                   "product_id": "dracut-ima-0:059+suse.576.g72b98359a-150700.3.23.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-ima@059+suse.576.g72b98359a-150700.3.23.1?arch=aarch64\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -183,7 +203,7 @@
                   "name": "dracut-mkinitrd-deprecated-0:059+suse.576.g72b98359a-150700.3.23.1.aarch64",
                   "product_id": "dracut-mkinitrd-deprecated-0:059+suse.576.g72b98359a-150700.3.23.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-mkinitrd-deprecated@059+suse.576.g72b98359a-150700.3.23.1?arch=aarch64\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -195,7 +215,7 @@
                   "name": "dracut-tools-0:059+suse.576.g72b98359a-150700.3.23.1.aarch64",
                   "product_id": "dracut-tools-0:059+suse.576.g72b98359a-150700.3.23.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-tools@059+suse.576.g72b98359a-150700.3.23.1?arch=aarch64\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -213,7 +233,7 @@
                   "name": "dracut-0:059+suse.576.g72b98359a-150700.3.23.1.i586",
                   "product_id": "dracut-0:059+suse.576.g72b98359a-150700.3.23.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut@059+suse.576.g72b98359a-150700.3.23.1?arch=i586\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -225,7 +245,7 @@
                   "name": "dracut-extra-0:059+suse.576.g72b98359a-150700.3.23.1.i586",
                   "product_id": "dracut-extra-0:059+suse.576.g72b98359a-150700.3.23.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-extra@059+suse.576.g72b98359a-150700.3.23.1?arch=i586\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -237,7 +257,7 @@
                   "name": "dracut-fips-0:059+suse.576.g72b98359a-150700.3.23.1.i586",
                   "product_id": "dracut-fips-0:059+suse.576.g72b98359a-150700.3.23.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-fips@059+suse.576.g72b98359a-150700.3.23.1?arch=i586\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -249,7 +269,7 @@
                   "name": "dracut-ima-0:059+suse.576.g72b98359a-150700.3.23.1.i586",
                   "product_id": "dracut-ima-0:059+suse.576.g72b98359a-150700.3.23.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-ima@059+suse.576.g72b98359a-150700.3.23.1?arch=i586\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -261,7 +281,7 @@
                   "name": "dracut-mkinitrd-deprecated-0:059+suse.576.g72b98359a-150700.3.23.1.i586",
                   "product_id": "dracut-mkinitrd-deprecated-0:059+suse.576.g72b98359a-150700.3.23.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-mkinitrd-deprecated@059+suse.576.g72b98359a-150700.3.23.1?arch=i586\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -273,7 +293,7 @@
                   "name": "dracut-tools-0:059+suse.576.g72b98359a-150700.3.23.1.i586",
                   "product_id": "dracut-tools-0:059+suse.576.g72b98359a-150700.3.23.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-tools@059+suse.576.g72b98359a-150700.3.23.1?arch=i586\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -291,7 +311,7 @@
                   "name": "dracut-0:059+suse.576.g72b98359a-150700.3.23.1.ppc64le",
                   "product_id": "dracut-0:059+suse.576.g72b98359a-150700.3.23.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut@059+suse.576.g72b98359a-150700.3.23.1?arch=ppc64le\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -303,7 +323,7 @@
                   "name": "dracut-extra-0:059+suse.576.g72b98359a-150700.3.23.1.ppc64le",
                   "product_id": "dracut-extra-0:059+suse.576.g72b98359a-150700.3.23.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-extra@059+suse.576.g72b98359a-150700.3.23.1?arch=ppc64le\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -315,7 +335,7 @@
                   "name": "dracut-fips-0:059+suse.576.g72b98359a-150700.3.23.1.ppc64le",
                   "product_id": "dracut-fips-0:059+suse.576.g72b98359a-150700.3.23.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-fips@059+suse.576.g72b98359a-150700.3.23.1?arch=ppc64le\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -327,7 +347,7 @@
                   "name": "dracut-ima-0:059+suse.576.g72b98359a-150700.3.23.1.ppc64le",
                   "product_id": "dracut-ima-0:059+suse.576.g72b98359a-150700.3.23.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-ima@059+suse.576.g72b98359a-150700.3.23.1?arch=ppc64le\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -339,7 +359,7 @@
                   "name": "dracut-mkinitrd-deprecated-0:059+suse.576.g72b98359a-150700.3.23.1.ppc64le",
                   "product_id": "dracut-mkinitrd-deprecated-0:059+suse.576.g72b98359a-150700.3.23.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-mkinitrd-deprecated@059+suse.576.g72b98359a-150700.3.23.1?arch=ppc64le\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -351,7 +371,7 @@
                   "name": "dracut-tools-0:059+suse.576.g72b98359a-150700.3.23.1.ppc64le",
                   "product_id": "dracut-tools-0:059+suse.576.g72b98359a-150700.3.23.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-tools@059+suse.576.g72b98359a-150700.3.23.1?arch=ppc64le\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -369,7 +389,7 @@
                   "name": "dracut-0:059+suse.576.g72b98359a-150700.3.23.1.s390x",
                   "product_id": "dracut-0:059+suse.576.g72b98359a-150700.3.23.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut@059+suse.576.g72b98359a-150700.3.23.1?arch=s390x\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -381,7 +401,7 @@
                   "name": "dracut-extra-0:059+suse.576.g72b98359a-150700.3.23.1.s390x",
                   "product_id": "dracut-extra-0:059+suse.576.g72b98359a-150700.3.23.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-extra@059+suse.576.g72b98359a-150700.3.23.1?arch=s390x\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -393,7 +413,7 @@
                   "name": "dracut-fips-0:059+suse.576.g72b98359a-150700.3.23.1.s390x",
                   "product_id": "dracut-fips-0:059+suse.576.g72b98359a-150700.3.23.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-fips@059+suse.576.g72b98359a-150700.3.23.1?arch=s390x\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -405,7 +425,7 @@
                   "name": "dracut-ima-0:059+suse.576.g72b98359a-150700.3.23.1.s390x",
                   "product_id": "dracut-ima-0:059+suse.576.g72b98359a-150700.3.23.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-ima@059+suse.576.g72b98359a-150700.3.23.1?arch=s390x\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -417,7 +437,7 @@
                   "name": "dracut-mkinitrd-deprecated-0:059+suse.576.g72b98359a-150700.3.23.1.s390x",
                   "product_id": "dracut-mkinitrd-deprecated-0:059+suse.576.g72b98359a-150700.3.23.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-mkinitrd-deprecated@059+suse.576.g72b98359a-150700.3.23.1?arch=s390x\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -429,7 +449,7 @@
                   "name": "dracut-tools-0:059+suse.576.g72b98359a-150700.3.23.1.s390x",
                   "product_id": "dracut-tools-0:059+suse.576.g72b98359a-150700.3.23.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-tools@059+suse.576.g72b98359a-150700.3.23.1?arch=s390x\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -447,7 +467,7 @@
                   "name": "dracut-0:059+suse.576.g72b98359a-150700.3.23.1.x86_64",
                   "product_id": "dracut-0:059+suse.576.g72b98359a-150700.3.23.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut@059+suse.576.g72b98359a-150700.3.23.1?arch=x86_64\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -459,7 +479,7 @@
                   "name": "dracut-extra-0:059+suse.576.g72b98359a-150700.3.23.1.x86_64",
                   "product_id": "dracut-extra-0:059+suse.576.g72b98359a-150700.3.23.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-extra@059+suse.576.g72b98359a-150700.3.23.1?arch=x86_64\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -471,7 +491,7 @@
                   "name": "dracut-fips-0:059+suse.576.g72b98359a-150700.3.23.1.x86_64",
                   "product_id": "dracut-fips-0:059+suse.576.g72b98359a-150700.3.23.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-fips@059+suse.576.g72b98359a-150700.3.23.1?arch=x86_64\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -483,7 +503,7 @@
                   "name": "dracut-ima-0:059+suse.576.g72b98359a-150700.3.23.1.x86_64",
                   "product_id": "dracut-ima-0:059+suse.576.g72b98359a-150700.3.23.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-ima@059+suse.576.g72b98359a-150700.3.23.1?arch=x86_64\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -495,7 +515,7 @@
                   "name": "dracut-mkinitrd-deprecated-0:059+suse.576.g72b98359a-150700.3.23.1.x86_64",
                   "product_id": "dracut-mkinitrd-deprecated-0:059+suse.576.g72b98359a-150700.3.23.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-mkinitrd-deprecated@059+suse.576.g72b98359a-150700.3.23.1?arch=x86_64\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -507,7 +527,7 @@
                   "name": "dracut-tools-0:059+suse.576.g72b98359a-150700.3.23.1.x86_64",
                   "product_id": "dracut-tools-0:059+suse.576.g72b98359a-150700.3.23.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.576.g72b98359a:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.576.g72b98359a:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-tools@059+suse.576.g72b98359a-150700.3.23.1?arch=x86_64\u0026upstream=dracut-0:059+suse.576.g72b98359a-150700.3.23.1.src.rpm"
                   }
                 }
@@ -569,7 +589,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               },

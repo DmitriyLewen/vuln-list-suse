@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2016_0963-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2016/suse-su-2016_0963-1.json"
       },
       {
         "category": "self",
@@ -121,7 +121,7 @@
     ],
     "title": "Security update for gcc5",
     "tracking": {
-      "current_release_date": "2026-10-11T11:41:09Z",
+      "current_release_date": "2026-12-06T08:38:04Z",
       "generator": {
         "date": "2016-04-06T14:26:59Z",
         "engine": {
@@ -146,10 +146,20 @@
           "date": "2026-10-11T11:41:09Z",
           "number": "3",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T11:49:46Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:38:04Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -165,7 +175,7 @@
                   "name": "gcc5-info-0:5.3.1+r233831-9.1.noarch",
                   "product_id": "gcc5-info-0:5.3.1+r233831-9.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-info@5.3.1+r233831-9.1?arch=noarch\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -183,7 +193,7 @@
                   "name": "cpp5-0:5.3.1+r233831-9.1.ppc64le",
                   "product_id": "cpp5-0:5.3.1+r233831-9.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cpp5@5.3.1+r233831-9.1?arch=ppc64le\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -195,7 +205,7 @@
                   "name": "gcc5-0:5.3.1+r233831-9.1.ppc64le",
                   "product_id": "gcc5-0:5.3.1+r233831-9.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5@5.3.1+r233831-9.1?arch=ppc64le\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -207,7 +217,7 @@
                   "name": "gcc5-c++-0:5.3.1+r233831-9.1.ppc64le",
                   "product_id": "gcc5-c++-0:5.3.1+r233831-9.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-c++@5.3.1+r233831-9.1?arch=ppc64le\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -219,7 +229,7 @@
                   "name": "gcc5-fortran-0:5.3.1+r233831-9.1.ppc64le",
                   "product_id": "gcc5-fortran-0:5.3.1+r233831-9.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-fortran@5.3.1+r233831-9.1?arch=ppc64le\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -231,7 +241,7 @@
                   "name": "gcc5-locale-0:5.3.1+r233831-9.1.ppc64le",
                   "product_id": "gcc5-locale-0:5.3.1+r233831-9.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-locale@5.3.1+r233831-9.1?arch=ppc64le\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -254,7 +264,7 @@
                   "name": "libstdc++6-devel-gcc5-0:5.3.1+r233831-9.1.ppc64le",
                   "product_id": "libstdc++6-devel-gcc5-0:5.3.1+r233831-9.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-devel-gcc5@5.3.1+r233831-9.1?arch=ppc64le\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -266,7 +276,7 @@
                   "name": "libasan2-0:5.3.1+r233831-9.1.ppc64le",
                   "product_id": "libasan2-0:5.3.1+r233831-9.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libasan2@5.3.1+r233831-9.1?arch=ppc64le\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -366,7 +376,7 @@
                   "name": "libubsan0-0:5.3.1+r233831-9.1.ppc64le",
                   "product_id": "libubsan0-0:5.3.1+r233831-9.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libubsan0@5.3.1+r233831-9.1?arch=ppc64le\u0026upstream=gcc7-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -384,7 +394,7 @@
                   "name": "cpp5-0:5.3.1+r233831-9.1.s390x",
                   "product_id": "cpp5-0:5.3.1+r233831-9.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cpp5@5.3.1+r233831-9.1?arch=s390x\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -396,7 +406,7 @@
                   "name": "gcc5-0:5.3.1+r233831-9.1.s390x",
                   "product_id": "gcc5-0:5.3.1+r233831-9.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5@5.3.1+r233831-9.1?arch=s390x\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -408,7 +418,7 @@
                   "name": "gcc5-32bit-0:5.3.1+r233831-9.1.s390x",
                   "product_id": "gcc5-32bit-0:5.3.1+r233831-9.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-32bit@5.3.1+r233831-9.1?arch=s390x\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -420,7 +430,7 @@
                   "name": "gcc5-c++-0:5.3.1+r233831-9.1.s390x",
                   "product_id": "gcc5-c++-0:5.3.1+r233831-9.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-c++@5.3.1+r233831-9.1?arch=s390x\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -432,7 +442,7 @@
                   "name": "gcc5-c++-32bit-0:5.3.1+r233831-9.1.s390x",
                   "product_id": "gcc5-c++-32bit-0:5.3.1+r233831-9.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-c++-32bit@5.3.1+r233831-9.1?arch=s390x\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -444,7 +454,7 @@
                   "name": "gcc5-fortran-0:5.3.1+r233831-9.1.s390x",
                   "product_id": "gcc5-fortran-0:5.3.1+r233831-9.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-fortran@5.3.1+r233831-9.1?arch=s390x\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -456,7 +466,7 @@
                   "name": "gcc5-fortran-32bit-0:5.3.1+r233831-9.1.s390x",
                   "product_id": "gcc5-fortran-32bit-0:5.3.1+r233831-9.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-fortran-32bit@5.3.1+r233831-9.1?arch=s390x\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -468,7 +478,7 @@
                   "name": "gcc5-locale-0:5.3.1+r233831-9.1.s390x",
                   "product_id": "gcc5-locale-0:5.3.1+r233831-9.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-locale@5.3.1+r233831-9.1?arch=s390x\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -502,7 +512,7 @@
                   "name": "libstdc++6-devel-gcc5-0:5.3.1+r233831-9.1.s390x",
                   "product_id": "libstdc++6-devel-gcc5-0:5.3.1+r233831-9.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-devel-gcc5@5.3.1+r233831-9.1?arch=s390x\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -514,7 +524,7 @@
                   "name": "libstdc++6-devel-gcc5-32bit-0:5.3.1+r233831-9.1.s390x",
                   "product_id": "libstdc++6-devel-gcc5-32bit-0:5.3.1+r233831-9.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-devel-gcc5-32bit@5.3.1+r233831-9.1?arch=s390x\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -526,7 +536,7 @@
                   "name": "libgfortran3-32bit-0:5.3.1+r233831-9.1.s390x",
                   "product_id": "libgfortran3-32bit-0:5.3.1+r233831-9.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgfortran3-32bit@5.3.1+r233831-9.1?arch=s390x\u0026upstream=gcc6-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -698,7 +708,7 @@
                   "name": "libasan2-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libasan2-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libasan2@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -710,7 +720,7 @@
                   "name": "libasan2-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libasan2-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libasan2-32bit@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -744,7 +754,7 @@
                   "name": "libcilkrts5-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libcilkrts5-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcilkrts5@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc7-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -756,7 +766,7 @@
                   "name": "libcilkrts5-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libcilkrts5-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcilkrts5-32bit@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc7-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -823,7 +833,7 @@
                   "name": "libgfortran3-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libgfortran3-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgfortran3-32bit@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc6-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -890,7 +900,7 @@
                   "name": "libmpx0-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libmpx0-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libmpx0@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -902,7 +912,7 @@
                   "name": "libmpx0-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libmpx0-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libmpx0-32bit@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -914,7 +924,7 @@
                   "name": "libmpxwrappers0-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libmpxwrappers0-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libmpxwrappers0@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -926,7 +936,7 @@
                   "name": "libmpxwrappers0-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libmpxwrappers0-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libmpxwrappers0-32bit@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -993,7 +1003,7 @@
                   "name": "libtsan0-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libtsan0-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtsan0@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc11-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1005,7 +1015,7 @@
                   "name": "libubsan0-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libubsan0-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libubsan0@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc7-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1017,7 +1027,7 @@
                   "name": "libubsan0-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libubsan0-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libubsan0-32bit@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc7-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1029,7 +1039,7 @@
                   "name": "cpp5-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "cpp5-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cpp5@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1041,7 +1051,7 @@
                   "name": "gcc5-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "gcc5-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1053,7 +1063,7 @@
                   "name": "gcc5-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "gcc5-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-32bit@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1065,7 +1075,7 @@
                   "name": "gcc5-ada-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "gcc5-ada-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-ada@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1077,7 +1087,7 @@
                   "name": "gcc5-ada-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "gcc5-ada-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-ada-32bit@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1089,7 +1099,7 @@
                   "name": "gcc5-c++-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "gcc5-c++-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-c++@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1101,7 +1111,7 @@
                   "name": "gcc5-c++-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "gcc5-c++-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-c++-32bit@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1113,7 +1123,7 @@
                   "name": "gcc5-fortran-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "gcc5-fortran-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-fortran@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1125,7 +1135,7 @@
                   "name": "gcc5-fortran-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "gcc5-fortran-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-fortran-32bit@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1137,7 +1147,7 @@
                   "name": "gcc5-locale-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "gcc5-locale-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gcc5-locale@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1149,7 +1159,7 @@
                   "name": "libada5-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libada5-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libada5@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1161,7 +1171,7 @@
                   "name": "libada5-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libada5-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libada5-32bit@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1195,7 +1205,7 @@
                   "name": "libstdc++6-devel-gcc5-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libstdc++6-devel-gcc5-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-devel-gcc5@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }
@@ -1207,7 +1217,7 @@
                   "name": "libstdc++6-devel-gcc5-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_id": "libstdc++6-devel-gcc5-32bit-0:5.3.1+r233831-9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1+r233831:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:gnu:gcc:5.3.1\\+r233831:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libstdc++6-devel-gcc5-32bit@5.3.1+r233831-9.1?arch=x86_64\u0026upstream=gcc5-0:5.3.1+r233831-9.1.src.rpm"
                   }
                 }

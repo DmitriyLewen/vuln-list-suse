@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_3944-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_3944-1.json"
       },
       {
         "category": "self",
@@ -306,7 +306,7 @@
     ],
     "title": "Security update for postgresql14",
     "tracking": {
-      "current_release_date": "2026-09-17T16:45:25Z",
+      "current_release_date": "2026-12-15T17:27:17Z",
       "generator": {
         "date": "2026-09-03T07:38:14Z",
         "engine": {
@@ -336,10 +336,35 @@
           "date": "2026-09-17T16:45:25Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:51:27Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-13T11:02:48Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T16:58:04Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:38:48Z",
+          "number": "8",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T17:27:17Z",
+          "number": "9",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -1096,7 +1121,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               },
@@ -18330,6 +18355,11 @@
           "category": "external",
           "summary": "SUSE Bug 1275048 for CVE-2026-18408",
           "url": "https://bugzilla.suse.com/1275048"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1295920 for CVE-2026-18408",
+          "url": "https://bugzilla.suse.com/1295920"
         }
       ],
       "remediations": [
@@ -19956,6 +19986,11 @@
           "category": "external",
           "summary": "SUSE Bug 1275046 for CVE-2026-6464",
           "url": "https://bugzilla.suse.com/1275046"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1290237 for CVE-2026-6464",
+          "url": "https://bugzilla.suse.com/1290237"
         }
       ],
       "remediations": [

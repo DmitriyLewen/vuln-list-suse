@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2025_0067-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2025/suse-su-2025_0067-1.json"
       },
       {
         "category": "self",
@@ -286,7 +286,7 @@
     ],
     "title": "Security update for gstreamer-plugins-good",
     "tracking": {
-      "current_release_date": "2026-09-20T17:17:21Z",
+      "current_release_date": "2026-12-17T10:03:36Z",
       "generator": {
         "date": "2025-01-10T16:48:42Z",
         "engine": {
@@ -306,10 +306,30 @@
           "date": "2026-09-20T17:17:21Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-08T17:03:51Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T16:32:43Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T09:27:22Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-17T10:03:36Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -814,7 +834,7 @@
                   "name": "Open Enterprise Server 23.4",
                   "product_id": "Open Enterprise Server 23.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:23.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:23.4"
                   }
                 }
               },
@@ -825,7 +845,7 @@
                   "name": "Open Enterprise Server 24.4",
                   "product_id": "Open Enterprise Server 24.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:24.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:24.4"
                   }
                 }
               },
@@ -4893,6 +4913,11 @@
           "category": "external",
           "summary": "SUSE Bug 1234439 for CVE-2024-47778",
           "url": "https://bugzilla.suse.com/1234439"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1260366 for CVE-2024-47778",
+          "url": "https://bugzilla.suse.com/1260366"
         }
       ],
       "remediations": [

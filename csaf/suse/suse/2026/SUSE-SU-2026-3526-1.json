@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_3526-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_3526-1.json"
       },
       {
         "category": "self",
@@ -146,7 +146,7 @@
     ],
     "title": "Security update for libssh2_org",
     "tracking": {
-      "current_release_date": "2026-11-03T21:49:27Z",
+      "current_release_date": "2026-12-15T10:35:01Z",
       "generator": {
         "date": "2026-08-07T13:09:52Z",
         "engine": {
@@ -186,10 +186,25 @@
           "date": "2026-11-03T21:49:27Z",
           "number": "6",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:44:53Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T16:54:51Z",
+          "number": "8",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:35:01Z",
+          "number": "9",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -516,7 +531,7 @@
                   "name": "Open Enterprise Server 23.4",
                   "product_id": "Open Enterprise Server 23.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:23.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:23.4"
                   }
                 }
               },
@@ -527,7 +542,7 @@
                   "name": "Open Enterprise Server 24.4",
                   "product_id": "Open Enterprise Server 24.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:24.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:24.4"
                   }
                 }
               },

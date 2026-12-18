@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_3366-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_3366-1.json"
       },
       {
         "category": "self",
@@ -136,7 +136,7 @@
     ],
     "title": "Security update for samba",
     "tracking": {
-      "current_release_date": "2026-09-17T16:36:33Z",
+      "current_release_date": "2026-12-15T17:27:01Z",
       "generator": {
         "date": "2026-07-28T12:21:22Z",
         "engine": {
@@ -166,10 +166,30 @@
           "date": "2026-09-17T16:36:33Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:42:09Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T09:53:56Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-08T16:55:01Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T17:27:01Z",
+          "number": "8",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -185,7 +205,7 @@
                   "name": "ctdb-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "ctdb-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -197,7 +217,7 @@
                   "name": "ctdb-pcp-pmda-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "ctdb-pcp-pmda-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb-pcp-pmda@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -209,7 +229,7 @@
                   "name": "libsamba-policy-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "libsamba-policy-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy-devel@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -221,7 +241,7 @@
                   "name": "libsamba-policy-python3-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "libsamba-policy-python3-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy-python3-devel@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -233,7 +253,7 @@
                   "name": "libsamba-policy0-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "libsamba-policy0-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy0-python3@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -245,7 +265,7 @@
                   "name": "samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -257,7 +277,7 @@
                   "name": "samba-ad-dc-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-ad-dc-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ad-dc@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -269,7 +289,7 @@
                   "name": "samba-ad-dc-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-ad-dc-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ad-dc-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -281,7 +301,7 @@
                   "name": "samba-ceph-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-ceph-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ceph@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -293,7 +313,7 @@
                   "name": "samba-client-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-client-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -305,7 +325,7 @@
                   "name": "samba-client-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-client-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -317,7 +337,7 @@
                   "name": "samba-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-devel@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -329,7 +349,7 @@
                   "name": "samba-dsdb-modules-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-dsdb-modules-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-dsdb-modules@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -341,7 +361,7 @@
                   "name": "samba-gpupdate-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-gpupdate-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-gpupdate@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -353,7 +373,7 @@
                   "name": "samba-ldb-ldap-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-ldb-ldap-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ldb-ldap@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -365,7 +385,7 @@
                   "name": "samba-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -377,7 +397,7 @@
                   "name": "samba-libs-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-libs-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs-python3@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -389,7 +409,7 @@
                   "name": "samba-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-python3@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -401,7 +421,7 @@
                   "name": "samba-test-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-test-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-test@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -413,7 +433,7 @@
                   "name": "samba-tool-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-tool-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-tool@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -425,7 +445,7 @@
                   "name": "samba-winbind-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-winbind-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -437,7 +457,7 @@
                   "name": "samba-winbind-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_id": "samba-winbind-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -455,7 +475,7 @@
                   "name": "libsamba-policy0-python3-64bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64_ilp32",
                   "product_id": "libsamba-policy0-python3-64bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64_ilp32",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy0-python3-64bit@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64_ilp32\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -478,7 +498,7 @@
                   "name": "samba-client-64bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64_ilp32",
                   "product_id": "samba-client-64bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64_ilp32",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client-64bit@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64_ilp32\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -512,7 +532,7 @@
                   "name": "samba-libs-64bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64_ilp32",
                   "product_id": "samba-libs-64bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64_ilp32",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs-64bit@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64_ilp32\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -524,7 +544,7 @@
                   "name": "samba-libs-python3-64bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64_ilp32",
                   "product_id": "samba-libs-python3-64bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.aarch64_ilp32",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs-python3-64bit@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=aarch64_ilp32\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -553,7 +573,7 @@
                   "name": "ctdb-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "ctdb-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -565,7 +585,7 @@
                   "name": "ctdb-pcp-pmda-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "ctdb-pcp-pmda-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb-pcp-pmda@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -577,7 +597,7 @@
                   "name": "libsamba-policy-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "libsamba-policy-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy-devel@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -589,7 +609,7 @@
                   "name": "libsamba-policy-python3-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "libsamba-policy-python3-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy-python3-devel@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -601,7 +621,7 @@
                   "name": "libsamba-policy0-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "libsamba-policy0-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy0-python3@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -613,7 +633,7 @@
                   "name": "samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -625,7 +645,7 @@
                   "name": "samba-ad-dc-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-ad-dc-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ad-dc@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -637,7 +657,7 @@
                   "name": "samba-ad-dc-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-ad-dc-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ad-dc-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -649,7 +669,7 @@
                   "name": "samba-client-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-client-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -661,7 +681,7 @@
                   "name": "samba-client-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-client-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -673,7 +693,7 @@
                   "name": "samba-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-devel@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -685,7 +705,7 @@
                   "name": "samba-dsdb-modules-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-dsdb-modules-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-dsdb-modules@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -697,7 +717,7 @@
                   "name": "samba-gpupdate-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-gpupdate-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-gpupdate@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -709,7 +729,7 @@
                   "name": "samba-ldb-ldap-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-ldb-ldap-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ldb-ldap@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -721,7 +741,7 @@
                   "name": "samba-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -733,7 +753,7 @@
                   "name": "samba-libs-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-libs-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs-python3@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -745,7 +765,7 @@
                   "name": "samba-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-python3@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -757,7 +777,7 @@
                   "name": "samba-test-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-test-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-test@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -769,7 +789,7 @@
                   "name": "samba-tool-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-tool-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-tool@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -781,7 +801,7 @@
                   "name": "samba-winbind-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-winbind-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -793,7 +813,7 @@
                   "name": "samba-winbind-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_id": "samba-winbind-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=i586\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -811,7 +831,7 @@
                   "name": "samba-doc-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.noarch",
                   "product_id": "samba-doc-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-doc@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=noarch\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -829,7 +849,7 @@
                   "name": "ctdb-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "ctdb-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -841,7 +861,7 @@
                   "name": "ctdb-pcp-pmda-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "ctdb-pcp-pmda-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb-pcp-pmda@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -853,7 +873,7 @@
                   "name": "libsamba-policy-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "libsamba-policy-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy-devel@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -865,7 +885,7 @@
                   "name": "libsamba-policy-python3-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "libsamba-policy-python3-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy-python3-devel@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -877,7 +897,7 @@
                   "name": "libsamba-policy0-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "libsamba-policy0-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy0-python3@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -889,7 +909,7 @@
                   "name": "samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -901,7 +921,7 @@
                   "name": "samba-ad-dc-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-ad-dc-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ad-dc@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -913,7 +933,7 @@
                   "name": "samba-ad-dc-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-ad-dc-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ad-dc-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -925,7 +945,7 @@
                   "name": "samba-client-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-client-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -937,7 +957,7 @@
                   "name": "samba-client-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-client-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -949,7 +969,7 @@
                   "name": "samba-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-devel@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -961,7 +981,7 @@
                   "name": "samba-dsdb-modules-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-dsdb-modules-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-dsdb-modules@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -973,7 +993,7 @@
                   "name": "samba-gpupdate-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-gpupdate-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-gpupdate@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -985,7 +1005,7 @@
                   "name": "samba-ldb-ldap-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-ldb-ldap-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ldb-ldap@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -997,7 +1017,7 @@
                   "name": "samba-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1009,7 +1029,7 @@
                   "name": "samba-libs-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-libs-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs-python3@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1021,7 +1041,7 @@
                   "name": "samba-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-python3@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1033,7 +1053,7 @@
                   "name": "samba-test-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-test-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-test@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1045,7 +1065,7 @@
                   "name": "samba-tool-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-tool-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-tool@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1057,7 +1077,7 @@
                   "name": "samba-winbind-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-winbind-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1069,7 +1089,7 @@
                   "name": "samba-winbind-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_id": "samba-winbind-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=ppc64le\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1087,7 +1107,7 @@
                   "name": "ctdb-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "ctdb-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1099,7 +1119,7 @@
                   "name": "ctdb-pcp-pmda-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "ctdb-pcp-pmda-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb-pcp-pmda@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1111,7 +1131,7 @@
                   "name": "libsamba-policy-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "libsamba-policy-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy-devel@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1123,7 +1143,7 @@
                   "name": "libsamba-policy-python3-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "libsamba-policy-python3-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy-python3-devel@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1135,7 +1155,7 @@
                   "name": "libsamba-policy0-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "libsamba-policy0-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy0-python3@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1147,7 +1167,7 @@
                   "name": "samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1159,7 +1179,7 @@
                   "name": "samba-ad-dc-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-ad-dc-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ad-dc@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1171,7 +1191,7 @@
                   "name": "samba-ad-dc-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-ad-dc-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ad-dc-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1183,7 +1203,7 @@
                   "name": "samba-client-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-client-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1195,7 +1215,7 @@
                   "name": "samba-client-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-client-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1207,7 +1227,7 @@
                   "name": "samba-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-devel@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1219,7 +1239,7 @@
                   "name": "samba-dsdb-modules-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-dsdb-modules-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-dsdb-modules@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1231,7 +1251,7 @@
                   "name": "samba-gpupdate-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-gpupdate-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-gpupdate@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1243,7 +1263,7 @@
                   "name": "samba-ldb-ldap-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-ldb-ldap-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ldb-ldap@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1255,7 +1275,7 @@
                   "name": "samba-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1267,7 +1287,7 @@
                   "name": "samba-libs-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-libs-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs-python3@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1279,7 +1299,7 @@
                   "name": "samba-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-python3@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1291,7 +1311,7 @@
                   "name": "samba-test-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-test-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-test@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1303,7 +1323,7 @@
                   "name": "samba-tool-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-tool-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-tool@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1315,7 +1335,7 @@
                   "name": "samba-winbind-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-winbind-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1327,7 +1347,7 @@
                   "name": "samba-winbind-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_id": "samba-winbind-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=s390x\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1345,7 +1365,7 @@
                   "name": "ctdb-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "ctdb-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1357,7 +1377,7 @@
                   "name": "ctdb-pcp-pmda-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "ctdb-pcp-pmda-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb-pcp-pmda@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1369,7 +1389,7 @@
                   "name": "libsamba-policy-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "libsamba-policy-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy-devel@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1381,7 +1401,7 @@
                   "name": "libsamba-policy-python3-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "libsamba-policy-python3-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy-python3-devel@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1393,7 +1413,7 @@
                   "name": "libsamba-policy0-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "libsamba-policy0-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy0-python3@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1405,7 +1425,7 @@
                   "name": "libsamba-policy0-python3-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "libsamba-policy0-python3-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy0-python3-32bit@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1417,7 +1437,7 @@
                   "name": "samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1429,7 +1449,7 @@
                   "name": "samba-ad-dc-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-ad-dc-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ad-dc@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1441,7 +1461,7 @@
                   "name": "samba-ad-dc-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-ad-dc-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ad-dc-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1453,7 +1473,7 @@
                   "name": "samba-ad-dc-libs-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-ad-dc-libs-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ad-dc-libs-32bit@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1465,7 +1485,7 @@
                   "name": "samba-ceph-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-ceph-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ceph@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1477,7 +1497,7 @@
                   "name": "samba-client-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-client-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1489,7 +1509,7 @@
                   "name": "samba-client-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-client-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client-32bit@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1501,7 +1521,7 @@
                   "name": "samba-client-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-client-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1513,7 +1533,7 @@
                   "name": "samba-client-libs-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-client-libs-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client-libs-32bit@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1525,7 +1545,7 @@
                   "name": "samba-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-devel-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-devel@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1537,7 +1557,7 @@
                   "name": "samba-devel-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-devel-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-devel-32bit@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1549,7 +1569,7 @@
                   "name": "samba-dsdb-modules-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-dsdb-modules-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-dsdb-modules@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1561,7 +1581,7 @@
                   "name": "samba-gpupdate-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-gpupdate-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-gpupdate@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1573,7 +1593,7 @@
                   "name": "samba-ldb-ldap-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-ldb-ldap-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ldb-ldap@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1585,7 +1605,7 @@
                   "name": "samba-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1597,7 +1617,7 @@
                   "name": "samba-libs-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-libs-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs-32bit@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1609,7 +1629,7 @@
                   "name": "samba-libs-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-libs-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs-python3@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1621,7 +1641,7 @@
                   "name": "samba-libs-python3-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-libs-python3-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs-python3-32bit@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1633,7 +1653,7 @@
                   "name": "samba-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-python3-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-python3@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1645,7 +1665,7 @@
                   "name": "samba-test-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-test-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-test@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1657,7 +1677,7 @@
                   "name": "samba-tool-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-tool-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-tool@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1669,7 +1689,7 @@
                   "name": "samba-winbind-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-winbind-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1681,7 +1701,7 @@
                   "name": "samba-winbind-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-winbind-libs-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind-libs@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -1693,7 +1713,7 @@
                   "name": "samba-winbind-libs-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_id": "samba-winbind-libs-32bit-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.15.13+git.808.eeca19f5e1:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.15.13\\+git.808.eeca19f5e1:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind-libs-32bit@4.15.13+git.808.eeca19f5e1-150300.3.106.1?arch=x86_64\u0026upstream=samba-0:4.15.13+git.808.eeca19f5e1-150300.3.106.1.src.rpm"
                   }
                 }
@@ -2171,7 +2191,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "unknown",
+          "text": "A flaw was found in Samba Active Directory Domain Controller (AD DC). Improper authorization checks allow an authenticated low-privilege domain user to modify internal LDB special records through LDAP. By altering the DSDB module configuration, an attacker can bypass directory ACL enforcement on new LDAP connections and elevate privileges, potentially leading to complete domain compromise.",
           "title": "CVE description"
         }
       ],
@@ -2203,6 +2223,11 @@
           "category": "external",
           "summary": "SUSE Bug 1271676 for CVE-2026-58221",
           "url": "https://bugzilla.suse.com/1271676"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1293995 for CVE-2026-58221",
+          "url": "https://bugzilla.suse.com/1293995"
         }
       ],
       "remediations": [

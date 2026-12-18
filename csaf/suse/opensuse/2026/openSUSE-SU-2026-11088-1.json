@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_11088-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_11088-1.json"
       },
       {
         "category": "self",
@@ -66,7 +66,7 @@
     ],
     "title": "gstreamer-plugins-bad-1.28.4+24-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-09-30T11:17:40Z",
+      "current_release_date": "2026-12-02T09:57:06Z",
       "generator": {
         "date": "2026-06-22T00:00:00Z",
         "engine": {
@@ -101,10 +101,20 @@
           "date": "2026-09-30T11:17:40Z",
           "number": "5",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:30:22Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T09:57:06Z",
+          "number": "7",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -120,7 +130,7 @@
                   "name": "gstreamer-plugins-bad-0:1.28.4+24-1.1.aarch64",
                   "product_id": "gstreamer-plugins-bad-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -143,7 +153,7 @@
                   "name": "gstreamer-plugins-bad-chromaprint-0:1.28.4+24-1.1.aarch64",
                   "product_id": "gstreamer-plugins-bad-chromaprint-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-chromaprint@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -166,7 +176,7 @@
                   "name": "gstreamer-plugins-bad-devel-0:1.28.4+24-1.1.aarch64",
                   "product_id": "gstreamer-plugins-bad-devel-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-devel@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -178,7 +188,7 @@
                   "name": "gstreamer-plugins-bad-extra-0:1.28.4+24-1.1.aarch64",
                   "product_id": "gstreamer-plugins-bad-extra-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-extra@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -212,7 +222,7 @@
                   "name": "gstreamer-plugins-bad-lang-0:1.28.4+24-1.1.aarch64",
                   "product_id": "gstreamer-plugins-bad-lang-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-lang@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -224,7 +234,7 @@
                   "name": "gstreamer-transcoder-0:1.28.4+24-1.1.aarch64",
                   "product_id": "gstreamer-transcoder-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-transcoder@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -247,7 +257,7 @@
                   "name": "libgstadaptivedemux-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstadaptivedemux-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstadaptivedemux-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -270,7 +280,7 @@
                   "name": "libgstanalytics-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstanalytics-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstanalytics-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -293,7 +303,7 @@
                   "name": "libgstbadaudio-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstbadaudio-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstbadaudio-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -316,7 +326,7 @@
                   "name": "libgstbasecamerabinsrc-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstbasecamerabinsrc-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstbasecamerabinsrc-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -339,7 +349,7 @@
                   "name": "libgstcodecparsers-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstcodecparsers-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstcodecparsers-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -362,7 +372,7 @@
                   "name": "libgstcodecs-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstcodecs-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstcodecs-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -385,7 +395,7 @@
                   "name": "libgstcuda-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstcuda-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstcuda-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -408,7 +418,7 @@
                   "name": "libgstdxva-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstdxva-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstdxva-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -431,7 +441,7 @@
                   "name": "libgsthip-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgsthip-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgsthip-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -454,7 +464,7 @@
                   "name": "libgstinsertbin-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstinsertbin-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstinsertbin-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -477,7 +487,7 @@
                   "name": "libgstisoff-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstisoff-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstisoff-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -500,7 +510,7 @@
                   "name": "libgstmpegts-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstmpegts-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstmpegts-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -523,7 +533,7 @@
                   "name": "libgstmse-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstmse-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstmse-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -546,7 +556,7 @@
                   "name": "libgstphotography-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstphotography-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstphotography-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -569,7 +579,7 @@
                   "name": "libgstplay-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstplay-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstplay-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -592,7 +602,7 @@
                   "name": "libgstplayer-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstplayer-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstplayer-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -615,7 +625,7 @@
                   "name": "libgstsctp-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstsctp-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstsctp-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -638,7 +648,7 @@
                   "name": "libgsttranscoder-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgsttranscoder-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgsttranscoder-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -661,7 +671,7 @@
                   "name": "libgsturidownloader-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgsturidownloader-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgsturidownloader-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -684,7 +694,7 @@
                   "name": "libgstva-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstva-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstva-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -707,7 +717,7 @@
                   "name": "libgstvulkan-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstvulkan-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstvulkan-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -730,7 +740,7 @@
                   "name": "libgstwayland-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstwayland-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstwayland-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -753,7 +763,7 @@
                   "name": "libgstwebrtc-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstwebrtc-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstwebrtc-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -776,7 +786,7 @@
                   "name": "libgstwebrtcnice-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "libgstwebrtcnice-1_0-0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstwebrtcnice-1_0-0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -799,7 +809,7 @@
                   "name": "typelib-1_0-CudaGst-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-CudaGst-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-CudaGst-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -811,7 +821,7 @@
                   "name": "typelib-1_0-GstAnalytics-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstAnalytics-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstAnalytics-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -823,7 +833,7 @@
                   "name": "typelib-1_0-GstBadAudio-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstBadAudio-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstBadAudio-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -835,7 +845,7 @@
                   "name": "typelib-1_0-GstCodecParsers-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstCodecParsers-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstCodecParsers-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -847,7 +857,7 @@
                   "name": "typelib-1_0-GstCodecs-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstCodecs-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstCodecs-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -859,7 +869,7 @@
                   "name": "typelib-1_0-GstCuda-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstCuda-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstCuda-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -871,7 +881,7 @@
                   "name": "typelib-1_0-GstDxva-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstDxva-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstDxva-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -883,7 +893,7 @@
                   "name": "typelib-1_0-GstHip-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstHip-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstHip-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -895,7 +905,7 @@
                   "name": "typelib-1_0-GstHipGL-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstHipGL-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstHipGL-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -907,7 +917,7 @@
                   "name": "typelib-1_0-GstInsertBin-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstInsertBin-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstInsertBin-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -919,7 +929,7 @@
                   "name": "typelib-1_0-GstMpegts-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstMpegts-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstMpegts-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -931,7 +941,7 @@
                   "name": "typelib-1_0-GstMse-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstMse-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstMse-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -943,7 +953,7 @@
                   "name": "typelib-1_0-GstPlay-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstPlay-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstPlay-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -955,7 +965,7 @@
                   "name": "typelib-1_0-GstPlayer-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstPlayer-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstPlayer-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -967,7 +977,7 @@
                   "name": "typelib-1_0-GstTranscoder-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstTranscoder-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstTranscoder-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -979,7 +989,7 @@
                   "name": "typelib-1_0-GstVa-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstVa-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVa-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -991,7 +1001,7 @@
                   "name": "typelib-1_0-GstVulkan-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstVulkan-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVulkan-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1003,7 +1013,7 @@
                   "name": "typelib-1_0-GstVulkanWayland-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstVulkanWayland-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVulkanWayland-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1015,7 +1025,7 @@
                   "name": "typelib-1_0-GstVulkanXCB-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstVulkanXCB-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVulkanXCB-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1027,7 +1037,7 @@
                   "name": "typelib-1_0-GstWebRTC-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_id": "typelib-1_0-GstWebRTC-1_0-0:1.28.4+24-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstWebRTC-1_0@1.28.4+24-1.1?arch=aarch64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1045,7 +1055,7 @@
                   "name": "gstreamer-plugins-bad-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "gstreamer-plugins-bad-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1068,7 +1078,7 @@
                   "name": "gstreamer-plugins-bad-chromaprint-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "gstreamer-plugins-bad-chromaprint-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-chromaprint@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1091,7 +1101,7 @@
                   "name": "gstreamer-plugins-bad-devel-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "gstreamer-plugins-bad-devel-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-devel@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1103,7 +1113,7 @@
                   "name": "gstreamer-plugins-bad-extra-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "gstreamer-plugins-bad-extra-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-extra@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1137,7 +1147,7 @@
                   "name": "gstreamer-plugins-bad-lang-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "gstreamer-plugins-bad-lang-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-lang@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1149,7 +1159,7 @@
                   "name": "gstreamer-transcoder-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "gstreamer-transcoder-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-transcoder@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1172,7 +1182,7 @@
                   "name": "libgstadaptivedemux-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstadaptivedemux-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstadaptivedemux-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1195,7 +1205,7 @@
                   "name": "libgstanalytics-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstanalytics-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstanalytics-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1218,7 +1228,7 @@
                   "name": "libgstbadaudio-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstbadaudio-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstbadaudio-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1241,7 +1251,7 @@
                   "name": "libgstbasecamerabinsrc-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstbasecamerabinsrc-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstbasecamerabinsrc-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1264,7 +1274,7 @@
                   "name": "libgstcodecparsers-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstcodecparsers-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstcodecparsers-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1287,7 +1297,7 @@
                   "name": "libgstcodecs-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstcodecs-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstcodecs-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1310,7 +1320,7 @@
                   "name": "libgstcuda-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstcuda-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstcuda-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1333,7 +1343,7 @@
                   "name": "libgstdxva-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstdxva-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstdxva-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1356,7 +1366,7 @@
                   "name": "libgsthip-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgsthip-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgsthip-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1379,7 +1389,7 @@
                   "name": "libgstinsertbin-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstinsertbin-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstinsertbin-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1402,7 +1412,7 @@
                   "name": "libgstisoff-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstisoff-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstisoff-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1425,7 +1435,7 @@
                   "name": "libgstmpegts-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstmpegts-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstmpegts-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1448,7 +1458,7 @@
                   "name": "libgstmse-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstmse-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstmse-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1471,7 +1481,7 @@
                   "name": "libgstphotography-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstphotography-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstphotography-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1494,7 +1504,7 @@
                   "name": "libgstplay-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstplay-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstplay-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1517,7 +1527,7 @@
                   "name": "libgstplayer-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstplayer-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstplayer-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1540,7 +1550,7 @@
                   "name": "libgstsctp-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstsctp-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstsctp-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1563,7 +1573,7 @@
                   "name": "libgsttranscoder-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgsttranscoder-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgsttranscoder-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1586,7 +1596,7 @@
                   "name": "libgsturidownloader-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgsturidownloader-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgsturidownloader-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1609,7 +1619,7 @@
                   "name": "libgstva-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstva-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstva-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1632,7 +1642,7 @@
                   "name": "libgstvulkan-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstvulkan-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstvulkan-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1655,7 +1665,7 @@
                   "name": "libgstwayland-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstwayland-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstwayland-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1678,7 +1688,7 @@
                   "name": "libgstwebrtc-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstwebrtc-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstwebrtc-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1701,7 +1711,7 @@
                   "name": "libgstwebrtcnice-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "libgstwebrtcnice-1_0-0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstwebrtcnice-1_0-0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1724,7 +1734,7 @@
                   "name": "typelib-1_0-CudaGst-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-CudaGst-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-CudaGst-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1736,7 +1746,7 @@
                   "name": "typelib-1_0-GstAnalytics-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstAnalytics-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstAnalytics-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1748,7 +1758,7 @@
                   "name": "typelib-1_0-GstBadAudio-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstBadAudio-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstBadAudio-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1760,7 +1770,7 @@
                   "name": "typelib-1_0-GstCodecParsers-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstCodecParsers-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstCodecParsers-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1772,7 +1782,7 @@
                   "name": "typelib-1_0-GstCodecs-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstCodecs-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstCodecs-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1784,7 +1794,7 @@
                   "name": "typelib-1_0-GstCuda-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstCuda-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstCuda-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1796,7 +1806,7 @@
                   "name": "typelib-1_0-GstDxva-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstDxva-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstDxva-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1808,7 +1818,7 @@
                   "name": "typelib-1_0-GstHip-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstHip-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstHip-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1820,7 +1830,7 @@
                   "name": "typelib-1_0-GstHipGL-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstHipGL-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstHipGL-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1832,7 +1842,7 @@
                   "name": "typelib-1_0-GstInsertBin-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstInsertBin-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstInsertBin-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1844,7 +1854,7 @@
                   "name": "typelib-1_0-GstMpegts-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstMpegts-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstMpegts-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1856,7 +1866,7 @@
                   "name": "typelib-1_0-GstMse-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstMse-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstMse-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1868,7 +1878,7 @@
                   "name": "typelib-1_0-GstPlay-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstPlay-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstPlay-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1880,7 +1890,7 @@
                   "name": "typelib-1_0-GstPlayer-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstPlayer-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstPlayer-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1892,7 +1902,7 @@
                   "name": "typelib-1_0-GstTranscoder-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstTranscoder-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstTranscoder-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1904,7 +1914,7 @@
                   "name": "typelib-1_0-GstVa-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstVa-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVa-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1916,7 +1926,7 @@
                   "name": "typelib-1_0-GstVulkan-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstVulkan-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVulkan-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1928,7 +1938,7 @@
                   "name": "typelib-1_0-GstVulkanWayland-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstVulkanWayland-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVulkanWayland-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1940,7 +1950,7 @@
                   "name": "typelib-1_0-GstVulkanXCB-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstVulkanXCB-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVulkanXCB-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1952,7 +1962,7 @@
                   "name": "typelib-1_0-GstWebRTC-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_id": "typelib-1_0-GstWebRTC-1_0-0:1.28.4+24-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstWebRTC-1_0@1.28.4+24-1.1?arch=ppc64le\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1970,7 +1980,7 @@
                   "name": "gstreamer-plugins-bad-0:1.28.4+24-1.1.s390x",
                   "product_id": "gstreamer-plugins-bad-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -1993,7 +2003,7 @@
                   "name": "gstreamer-plugins-bad-chromaprint-0:1.28.4+24-1.1.s390x",
                   "product_id": "gstreamer-plugins-bad-chromaprint-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-chromaprint@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2016,7 +2026,7 @@
                   "name": "gstreamer-plugins-bad-devel-0:1.28.4+24-1.1.s390x",
                   "product_id": "gstreamer-plugins-bad-devel-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-devel@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2028,7 +2038,7 @@
                   "name": "gstreamer-plugins-bad-extra-0:1.28.4+24-1.1.s390x",
                   "product_id": "gstreamer-plugins-bad-extra-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-extra@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2062,7 +2072,7 @@
                   "name": "gstreamer-plugins-bad-lang-0:1.28.4+24-1.1.s390x",
                   "product_id": "gstreamer-plugins-bad-lang-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-lang@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2074,7 +2084,7 @@
                   "name": "gstreamer-transcoder-0:1.28.4+24-1.1.s390x",
                   "product_id": "gstreamer-transcoder-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-transcoder@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2097,7 +2107,7 @@
                   "name": "libgstadaptivedemux-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstadaptivedemux-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstadaptivedemux-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2120,7 +2130,7 @@
                   "name": "libgstanalytics-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstanalytics-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstanalytics-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2143,7 +2153,7 @@
                   "name": "libgstbadaudio-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstbadaudio-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstbadaudio-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2166,7 +2176,7 @@
                   "name": "libgstbasecamerabinsrc-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstbasecamerabinsrc-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstbasecamerabinsrc-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2189,7 +2199,7 @@
                   "name": "libgstcodecparsers-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstcodecparsers-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstcodecparsers-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2212,7 +2222,7 @@
                   "name": "libgstcodecs-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstcodecs-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstcodecs-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2235,7 +2245,7 @@
                   "name": "libgstcuda-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstcuda-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstcuda-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2258,7 +2268,7 @@
                   "name": "libgstdxva-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstdxva-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstdxva-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2281,7 +2291,7 @@
                   "name": "libgsthip-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgsthip-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgsthip-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2304,7 +2314,7 @@
                   "name": "libgstinsertbin-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstinsertbin-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstinsertbin-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2327,7 +2337,7 @@
                   "name": "libgstisoff-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstisoff-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstisoff-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2350,7 +2360,7 @@
                   "name": "libgstmpegts-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstmpegts-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstmpegts-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2373,7 +2383,7 @@
                   "name": "libgstmse-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstmse-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstmse-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2396,7 +2406,7 @@
                   "name": "libgstphotography-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstphotography-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstphotography-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2419,7 +2429,7 @@
                   "name": "libgstplay-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstplay-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstplay-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2442,7 +2452,7 @@
                   "name": "libgstplayer-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstplayer-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstplayer-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2465,7 +2475,7 @@
                   "name": "libgstsctp-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstsctp-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstsctp-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2488,7 +2498,7 @@
                   "name": "libgsttranscoder-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgsttranscoder-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgsttranscoder-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2511,7 +2521,7 @@
                   "name": "libgsturidownloader-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgsturidownloader-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgsturidownloader-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2534,7 +2544,7 @@
                   "name": "libgstva-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstva-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstva-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2557,7 +2567,7 @@
                   "name": "libgstvulkan-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstvulkan-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstvulkan-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2580,7 +2590,7 @@
                   "name": "libgstwayland-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstwayland-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstwayland-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2603,7 +2613,7 @@
                   "name": "libgstwebrtc-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstwebrtc-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstwebrtc-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2626,7 +2636,7 @@
                   "name": "libgstwebrtcnice-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_id": "libgstwebrtcnice-1_0-0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstwebrtcnice-1_0-0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2649,7 +2659,7 @@
                   "name": "typelib-1_0-CudaGst-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-CudaGst-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-CudaGst-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2661,7 +2671,7 @@
                   "name": "typelib-1_0-GstAnalytics-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstAnalytics-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstAnalytics-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2673,7 +2683,7 @@
                   "name": "typelib-1_0-GstBadAudio-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstBadAudio-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstBadAudio-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2685,7 +2695,7 @@
                   "name": "typelib-1_0-GstCodecParsers-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstCodecParsers-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstCodecParsers-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2697,7 +2707,7 @@
                   "name": "typelib-1_0-GstCodecs-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstCodecs-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstCodecs-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2709,7 +2719,7 @@
                   "name": "typelib-1_0-GstCuda-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstCuda-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstCuda-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2721,7 +2731,7 @@
                   "name": "typelib-1_0-GstDxva-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstDxva-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstDxva-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2733,7 +2743,7 @@
                   "name": "typelib-1_0-GstHip-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstHip-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstHip-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2745,7 +2755,7 @@
                   "name": "typelib-1_0-GstHipGL-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstHipGL-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstHipGL-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2757,7 +2767,7 @@
                   "name": "typelib-1_0-GstInsertBin-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstInsertBin-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstInsertBin-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2769,7 +2779,7 @@
                   "name": "typelib-1_0-GstMpegts-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstMpegts-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstMpegts-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2781,7 +2791,7 @@
                   "name": "typelib-1_0-GstMse-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstMse-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstMse-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2793,7 +2803,7 @@
                   "name": "typelib-1_0-GstPlay-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstPlay-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstPlay-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2805,7 +2815,7 @@
                   "name": "typelib-1_0-GstPlayer-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstPlayer-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstPlayer-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2817,7 +2827,7 @@
                   "name": "typelib-1_0-GstTranscoder-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstTranscoder-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstTranscoder-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2829,7 +2839,7 @@
                   "name": "typelib-1_0-GstVa-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstVa-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVa-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2841,7 +2851,7 @@
                   "name": "typelib-1_0-GstVulkan-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstVulkan-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVulkan-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2853,7 +2863,7 @@
                   "name": "typelib-1_0-GstVulkanWayland-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstVulkanWayland-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVulkanWayland-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2865,7 +2875,7 @@
                   "name": "typelib-1_0-GstVulkanXCB-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstVulkanXCB-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVulkanXCB-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2877,7 +2887,7 @@
                   "name": "typelib-1_0-GstWebRTC-1_0-0:1.28.4+24-1.1.s390x",
                   "product_id": "typelib-1_0-GstWebRTC-1_0-0:1.28.4+24-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstWebRTC-1_0@1.28.4+24-1.1?arch=s390x\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2895,7 +2905,7 @@
                   "name": "gstreamer-plugins-bad-0:1.28.4+24-1.1.x86_64",
                   "product_id": "gstreamer-plugins-bad-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2918,7 +2928,7 @@
                   "name": "gstreamer-plugins-bad-chromaprint-0:1.28.4+24-1.1.x86_64",
                   "product_id": "gstreamer-plugins-bad-chromaprint-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-chromaprint@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2941,7 +2951,7 @@
                   "name": "gstreamer-plugins-bad-devel-0:1.28.4+24-1.1.x86_64",
                   "product_id": "gstreamer-plugins-bad-devel-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-devel@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2953,7 +2963,7 @@
                   "name": "gstreamer-plugins-bad-extra-0:1.28.4+24-1.1.x86_64",
                   "product_id": "gstreamer-plugins-bad-extra-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-extra@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2987,7 +2997,7 @@
                   "name": "gstreamer-plugins-bad-lang-0:1.28.4+24-1.1.x86_64",
                   "product_id": "gstreamer-plugins-bad-lang-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-plugins-bad-lang@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -2999,7 +3009,7 @@
                   "name": "gstreamer-transcoder-0:1.28.4+24-1.1.x86_64",
                   "product_id": "gstreamer-transcoder-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/gstreamer-transcoder@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3022,7 +3032,7 @@
                   "name": "libgstadaptivedemux-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstadaptivedemux-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstadaptivedemux-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3045,7 +3055,7 @@
                   "name": "libgstanalytics-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstanalytics-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstanalytics-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3068,7 +3078,7 @@
                   "name": "libgstbadaudio-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstbadaudio-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstbadaudio-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3091,7 +3101,7 @@
                   "name": "libgstbasecamerabinsrc-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstbasecamerabinsrc-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstbasecamerabinsrc-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3114,7 +3124,7 @@
                   "name": "libgstcodecparsers-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstcodecparsers-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstcodecparsers-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3137,7 +3147,7 @@
                   "name": "libgstcodecs-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstcodecs-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstcodecs-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3160,7 +3170,7 @@
                   "name": "libgstcuda-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstcuda-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstcuda-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3183,7 +3193,7 @@
                   "name": "libgstdxva-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstdxva-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstdxva-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3206,7 +3216,7 @@
                   "name": "libgsthip-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgsthip-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgsthip-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3229,7 +3239,7 @@
                   "name": "libgstinsertbin-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstinsertbin-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstinsertbin-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3252,7 +3262,7 @@
                   "name": "libgstisoff-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstisoff-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstisoff-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3275,7 +3285,7 @@
                   "name": "libgstmpegts-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstmpegts-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstmpegts-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3298,7 +3308,7 @@
                   "name": "libgstmse-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstmse-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstmse-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3321,7 +3331,7 @@
                   "name": "libgstphotography-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstphotography-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstphotography-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3344,7 +3354,7 @@
                   "name": "libgstplay-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstplay-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstplay-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3367,7 +3377,7 @@
                   "name": "libgstplayer-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstplayer-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstplayer-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3390,7 +3400,7 @@
                   "name": "libgstsctp-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstsctp-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstsctp-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3413,7 +3423,7 @@
                   "name": "libgsttranscoder-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgsttranscoder-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgsttranscoder-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3436,7 +3446,7 @@
                   "name": "libgsturidownloader-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgsturidownloader-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgsturidownloader-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3459,7 +3469,7 @@
                   "name": "libgstva-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstva-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstva-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3482,7 +3492,7 @@
                   "name": "libgstvulkan-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstvulkan-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstvulkan-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3505,7 +3515,7 @@
                   "name": "libgstwayland-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstwayland-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstwayland-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3528,7 +3538,7 @@
                   "name": "libgstwebrtc-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstwebrtc-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstwebrtc-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3551,7 +3561,7 @@
                   "name": "libgstwebrtcnice-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "libgstwebrtcnice-1_0-0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libgstwebrtcnice-1_0-0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3574,7 +3584,7 @@
                   "name": "typelib-1_0-CudaGst-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-CudaGst-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-CudaGst-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3586,7 +3596,7 @@
                   "name": "typelib-1_0-GstAnalytics-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstAnalytics-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstAnalytics-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3598,7 +3608,7 @@
                   "name": "typelib-1_0-GstBadAudio-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstBadAudio-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstBadAudio-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3610,7 +3620,7 @@
                   "name": "typelib-1_0-GstCodecParsers-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstCodecParsers-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstCodecParsers-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3622,7 +3632,7 @@
                   "name": "typelib-1_0-GstCodecs-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstCodecs-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstCodecs-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3634,7 +3644,7 @@
                   "name": "typelib-1_0-GstCuda-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstCuda-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstCuda-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3646,7 +3656,7 @@
                   "name": "typelib-1_0-GstDxva-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstDxva-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstDxva-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3658,7 +3668,7 @@
                   "name": "typelib-1_0-GstHip-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstHip-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstHip-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3670,7 +3680,7 @@
                   "name": "typelib-1_0-GstHipGL-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstHipGL-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstHipGL-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3682,7 +3692,7 @@
                   "name": "typelib-1_0-GstInsertBin-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstInsertBin-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstInsertBin-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3694,7 +3704,7 @@
                   "name": "typelib-1_0-GstMpegts-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstMpegts-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstMpegts-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3706,7 +3716,7 @@
                   "name": "typelib-1_0-GstMse-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstMse-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstMse-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3718,7 +3728,7 @@
                   "name": "typelib-1_0-GstPlay-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstPlay-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstPlay-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3730,7 +3740,7 @@
                   "name": "typelib-1_0-GstPlayer-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstPlayer-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstPlayer-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3742,7 +3752,7 @@
                   "name": "typelib-1_0-GstTranscoder-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstTranscoder-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstTranscoder-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3754,7 +3764,7 @@
                   "name": "typelib-1_0-GstVa-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstVa-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVa-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3766,7 +3776,7 @@
                   "name": "typelib-1_0-GstVulkan-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstVulkan-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVulkan-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3778,7 +3788,7 @@
                   "name": "typelib-1_0-GstVulkanWayland-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstVulkanWayland-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVulkanWayland-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3790,7 +3800,7 @@
                   "name": "typelib-1_0-GstVulkanXCB-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstVulkanXCB-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstVulkanXCB-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }
@@ -3802,7 +3812,7 @@
                   "name": "typelib-1_0-GstWebRTC-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_id": "typelib-1_0-GstWebRTC-1_0-0:1.28.4+24-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4+24:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freedesktop:gst-plugins-bad:1.28.4\\+24:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/typelib-1_0-GstWebRTC-1_0@1.28.4+24-1.1?arch=x86_64\u0026upstream=gstreamer-plugins-bad-0:1.28.4+24-1.1.src.rpm"
                   }
                 }

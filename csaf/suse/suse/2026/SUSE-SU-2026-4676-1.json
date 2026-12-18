@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_4676-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_4676-1.json"
       },
       {
         "category": "self",
@@ -1301,7 +1301,7 @@
     ],
     "title": "Security update for webkit2gtk3",
     "tracking": {
-      "current_release_date": "2026-10-15T09:48:25Z",
+      "current_release_date": "2026-12-17T10:21:31Z",
       "generator": {
         "date": "2026-10-14T14:47:47Z",
         "engine": {
@@ -1321,10 +1321,30 @@
           "date": "2026-10-15T09:48:25Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:02:26Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T17:03:01Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:45:37Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-17T10:21:31Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -3229,7 +3249,7 @@
                   "name": "Open Enterprise Server 23.4",
                   "product_id": "Open Enterprise Server 23.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:23.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:23.4"
                   }
                 }
               },
@@ -3240,7 +3260,7 @@
                   "name": "Open Enterprise Server 24.4",
                   "product_id": "Open Enterprise Server 24.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:24.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:24.4"
                   }
                 }
               },
@@ -489906,7 +489926,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "A logic issue was addressed with improved state management. This issue is fixed in Safari 27, iOS 27 and iPadOS 27, macOS Golden Gate 27, visionOS 27. Opening a maliciously crafted webarchive file may lead to universal cross-site scripting.",
+          "text": "A logic issue was addressed with improved state management. This issue is fixed in Safari 27, iOS 27 and iPadOS 27, iPadOS 26.7.4, macOS Golden Gate 27, visionOS 27. Opening a maliciously crafted webarchive file may lead to universal cross-site scripting.",
           "title": "CVE description"
         }
       ],

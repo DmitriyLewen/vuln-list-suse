@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2021_0906-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2021/suse-su-2021_0906-1.json"
       },
       {
         "category": "self",
@@ -231,7 +231,7 @@
     ],
     "title": "Security update for SUSE Manager Server 4.1",
     "tracking": {
-      "current_release_date": "2026-09-20T13:51:28Z",
+      "current_release_date": "2026-12-06T08:45:12Z",
       "generator": {
         "date": "2021-03-19T15:18:39Z",
         "engine": {
@@ -251,10 +251,20 @@
           "date": "2026-09-20T13:51:28Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T13:48:45Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:45:12Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -320,7 +330,7 @@
                   "name": "cobbler-0:3.0.0+git20190806.32c4bae0-5.6.4.noarch",
                   "product_id": "cobbler-0:3.0.0+git20190806.32c4bae0-5.6.4.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.0.0+git20190806.32c4bae0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.0.0\\+git20190806.32c4bae0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cobbler@3.0.0+git20190806.32c4bae0-5.6.4?arch=noarch\u0026upstream=cobbler-0:3.0.0+git20190806.32c4bae0-5.6.4.src.rpm"
                   }
                 }
@@ -332,7 +342,7 @@
                   "name": "cobbler-tests-0:3.0.0+git20190806.32c4bae0-5.6.4.noarch",
                   "product_id": "cobbler-tests-0:3.0.0+git20190806.32c4bae0-5.6.4.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.0.0+git20190806.32c4bae0:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.0.0\\+git20190806.32c4bae0:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cobbler-tests@3.0.0+git20190806.32c4bae0-5.6.4?arch=noarch\u0026upstream=cobbler-0:3.0.0+git20190806.32c4bae0-5.6.4.src.rpm"
                   }
                 }
@@ -1181,7 +1191,7 @@
                   "name": "xstream-0:1.4.15~susemanager-3.3.8.noarch",
                   "product_id": "xstream-0:1.4.15~susemanager-3.3.8.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:xstream_project:xstream:1.4.15~susemanager:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:xstream_project:xstream:1.4.15\\~susemanager:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/xstream@1.4.15~susemanager-3.3.8?arch=noarch\u0026upstream=xstream-0:1.4.15~susemanager-3.3.8.src.rpm"
                   }
                 }
@@ -1193,7 +1203,7 @@
                   "name": "xstream-benchmark-0:1.4.15~susemanager-3.3.8.noarch",
                   "product_id": "xstream-benchmark-0:1.4.15~susemanager-3.3.8.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:xstream_project:xstream:1.4.15~susemanager:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:xstream_project:xstream:1.4.15\\~susemanager:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/xstream-benchmark@1.4.15~susemanager-3.3.8?arch=noarch\u0026upstream=xstream-0:1.4.15~susemanager-3.3.8.src.rpm"
                   }
                 }
@@ -1205,7 +1215,7 @@
                   "name": "xstream-javadoc-0:1.4.15~susemanager-3.3.8.noarch",
                   "product_id": "xstream-javadoc-0:1.4.15~susemanager-3.3.8.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:xstream_project:xstream:1.4.15~susemanager:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:xstream_project:xstream:1.4.15\\~susemanager:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/xstream-javadoc@1.4.15~susemanager-3.3.8?arch=noarch\u0026upstream=xstream-0:1.4.15~susemanager-3.3.8.src.rpm"
                   }
                 }
@@ -1217,7 +1227,7 @@
                   "name": "xstream-parent-0:1.4.15~susemanager-3.3.8.noarch",
                   "product_id": "xstream-parent-0:1.4.15~susemanager-3.3.8.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:xstream_project:xstream:1.4.15~susemanager:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:xstream_project:xstream:1.4.15\\~susemanager:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/xstream-parent@1.4.15~susemanager-3.3.8?arch=noarch\u0026upstream=xstream-0:1.4.15~susemanager-3.3.8.src.rpm"
                   }
                 }

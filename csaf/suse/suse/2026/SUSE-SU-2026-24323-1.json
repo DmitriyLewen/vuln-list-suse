@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_24323-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_24323-1.json"
       },
       {
         "category": "self",
@@ -336,7 +336,7 @@
     ],
     "title": "Security update for expat",
     "tracking": {
-      "current_release_date": "2026-10-26T19:20:12Z",
+      "current_release_date": "2026-11-30T09:05:20Z",
       "generator": {
         "date": "2026-10-17T13:49:25Z",
         "engine": {
@@ -356,10 +356,20 @@
           "date": "2026-10-26T19:20:12Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T12:43:06Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-30T09:05:20Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -2907,6 +2917,11 @@
           "category": "external",
           "summary": "SUSE Bug 1282347 for CVE-2026-93990",
           "url": "https://bugzilla.suse.com/1282347"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1292272 for CVE-2026-93990",
+          "url": "https://bugzilla.suse.com/1292272"
         }
       ],
       "remediations": [

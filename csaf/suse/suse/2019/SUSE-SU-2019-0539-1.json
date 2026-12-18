@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2019_0539-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2019/suse-su-2019_0539-1.json"
       },
       {
         "category": "self",
@@ -166,7 +166,7 @@
     ],
     "title": "Security update for freerdp",
     "tracking": {
-      "current_release_date": "2026-09-20T13:05:27Z",
+      "current_release_date": "2026-12-06T08:40:12Z",
       "generator": {
         "date": "2019-03-04T16:42:27Z",
         "engine": {
@@ -186,10 +186,20 @@
           "date": "2026-09-20T13:05:27Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T12:52:51Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:40:12Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -205,7 +215,7 @@
                   "name": "freerdp-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_id": "freerdp-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp@2.0.0~rc4-3.3.1?arch=aarch64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -217,7 +227,7 @@
                   "name": "freerdp-devel-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_id": "freerdp-devel-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-devel@2.0.0~rc4-3.3.1?arch=aarch64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -229,7 +239,7 @@
                   "name": "freerdp-server-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_id": "freerdp-server-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-server@2.0.0~rc4-3.3.1?arch=aarch64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -241,7 +251,7 @@
                   "name": "freerdp-wayland-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_id": "freerdp-wayland-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-wayland@2.0.0~rc4-3.3.1?arch=aarch64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -253,7 +263,7 @@
                   "name": "libfreerdp2-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_id": "libfreerdp2-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libfreerdp2@2.0.0~rc4-3.3.1?arch=aarch64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -265,7 +275,7 @@
                   "name": "libuwac0-0-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_id": "libuwac0-0-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libuwac0-0@2.0.0~rc4-3.3.1?arch=aarch64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -277,7 +287,7 @@
                   "name": "libwinpr2-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_id": "libwinpr2-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwinpr2@2.0.0~rc4-3.3.1?arch=aarch64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -289,7 +299,7 @@
                   "name": "uwac0-0-devel-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_id": "uwac0-0-devel-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/uwac0-0-devel@2.0.0~rc4-3.3.1?arch=aarch64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -301,7 +311,7 @@
                   "name": "winpr2-devel-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_id": "winpr2-devel-0:2.0.0~rc4-3.3.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/winpr2-devel@2.0.0~rc4-3.3.1?arch=aarch64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -319,7 +329,7 @@
                   "name": "freerdp-0:2.0.0~rc4-3.3.1.i586",
                   "product_id": "freerdp-0:2.0.0~rc4-3.3.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp@2.0.0~rc4-3.3.1?arch=i586\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -331,7 +341,7 @@
                   "name": "freerdp-devel-0:2.0.0~rc4-3.3.1.i586",
                   "product_id": "freerdp-devel-0:2.0.0~rc4-3.3.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-devel@2.0.0~rc4-3.3.1?arch=i586\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -343,7 +353,7 @@
                   "name": "freerdp-server-0:2.0.0~rc4-3.3.1.i586",
                   "product_id": "freerdp-server-0:2.0.0~rc4-3.3.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-server@2.0.0~rc4-3.3.1?arch=i586\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -355,7 +365,7 @@
                   "name": "freerdp-wayland-0:2.0.0~rc4-3.3.1.i586",
                   "product_id": "freerdp-wayland-0:2.0.0~rc4-3.3.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-wayland@2.0.0~rc4-3.3.1?arch=i586\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -367,7 +377,7 @@
                   "name": "libfreerdp2-0:2.0.0~rc4-3.3.1.i586",
                   "product_id": "libfreerdp2-0:2.0.0~rc4-3.3.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libfreerdp2@2.0.0~rc4-3.3.1?arch=i586\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -379,7 +389,7 @@
                   "name": "libuwac0-0-0:2.0.0~rc4-3.3.1.i586",
                   "product_id": "libuwac0-0-0:2.0.0~rc4-3.3.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libuwac0-0@2.0.0~rc4-3.3.1?arch=i586\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -391,7 +401,7 @@
                   "name": "libwinpr2-0:2.0.0~rc4-3.3.1.i586",
                   "product_id": "libwinpr2-0:2.0.0~rc4-3.3.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwinpr2@2.0.0~rc4-3.3.1?arch=i586\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -403,7 +413,7 @@
                   "name": "uwac0-0-devel-0:2.0.0~rc4-3.3.1.i586",
                   "product_id": "uwac0-0-devel-0:2.0.0~rc4-3.3.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/uwac0-0-devel@2.0.0~rc4-3.3.1?arch=i586\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -415,7 +425,7 @@
                   "name": "winpr2-devel-0:2.0.0~rc4-3.3.1.i586",
                   "product_id": "winpr2-devel-0:2.0.0~rc4-3.3.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/winpr2-devel@2.0.0~rc4-3.3.1?arch=i586\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -433,7 +443,7 @@
                   "name": "freerdp-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_id": "freerdp-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp@2.0.0~rc4-3.3.1?arch=ppc64le\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -445,7 +455,7 @@
                   "name": "freerdp-devel-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_id": "freerdp-devel-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-devel@2.0.0~rc4-3.3.1?arch=ppc64le\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -457,7 +467,7 @@
                   "name": "freerdp-server-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_id": "freerdp-server-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-server@2.0.0~rc4-3.3.1?arch=ppc64le\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -469,7 +479,7 @@
                   "name": "freerdp-wayland-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_id": "freerdp-wayland-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-wayland@2.0.0~rc4-3.3.1?arch=ppc64le\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -481,7 +491,7 @@
                   "name": "libfreerdp2-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_id": "libfreerdp2-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libfreerdp2@2.0.0~rc4-3.3.1?arch=ppc64le\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -493,7 +503,7 @@
                   "name": "libuwac0-0-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_id": "libuwac0-0-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libuwac0-0@2.0.0~rc4-3.3.1?arch=ppc64le\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -505,7 +515,7 @@
                   "name": "libwinpr2-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_id": "libwinpr2-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwinpr2@2.0.0~rc4-3.3.1?arch=ppc64le\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -517,7 +527,7 @@
                   "name": "uwac0-0-devel-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_id": "uwac0-0-devel-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/uwac0-0-devel@2.0.0~rc4-3.3.1?arch=ppc64le\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -529,7 +539,7 @@
                   "name": "winpr2-devel-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_id": "winpr2-devel-0:2.0.0~rc4-3.3.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/winpr2-devel@2.0.0~rc4-3.3.1?arch=ppc64le\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -547,7 +557,7 @@
                   "name": "freerdp-0:2.0.0~rc4-3.3.1.s390x",
                   "product_id": "freerdp-0:2.0.0~rc4-3.3.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp@2.0.0~rc4-3.3.1?arch=s390x\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -559,7 +569,7 @@
                   "name": "freerdp-devel-0:2.0.0~rc4-3.3.1.s390x",
                   "product_id": "freerdp-devel-0:2.0.0~rc4-3.3.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-devel@2.0.0~rc4-3.3.1?arch=s390x\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -571,7 +581,7 @@
                   "name": "freerdp-server-0:2.0.0~rc4-3.3.1.s390x",
                   "product_id": "freerdp-server-0:2.0.0~rc4-3.3.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-server@2.0.0~rc4-3.3.1?arch=s390x\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -583,7 +593,7 @@
                   "name": "freerdp-wayland-0:2.0.0~rc4-3.3.1.s390x",
                   "product_id": "freerdp-wayland-0:2.0.0~rc4-3.3.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-wayland@2.0.0~rc4-3.3.1?arch=s390x\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -595,7 +605,7 @@
                   "name": "libfreerdp2-0:2.0.0~rc4-3.3.1.s390x",
                   "product_id": "libfreerdp2-0:2.0.0~rc4-3.3.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libfreerdp2@2.0.0~rc4-3.3.1?arch=s390x\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -607,7 +617,7 @@
                   "name": "libuwac0-0-0:2.0.0~rc4-3.3.1.s390x",
                   "product_id": "libuwac0-0-0:2.0.0~rc4-3.3.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libuwac0-0@2.0.0~rc4-3.3.1?arch=s390x\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -619,7 +629,7 @@
                   "name": "libwinpr2-0:2.0.0~rc4-3.3.1.s390x",
                   "product_id": "libwinpr2-0:2.0.0~rc4-3.3.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwinpr2@2.0.0~rc4-3.3.1?arch=s390x\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -631,7 +641,7 @@
                   "name": "uwac0-0-devel-0:2.0.0~rc4-3.3.1.s390x",
                   "product_id": "uwac0-0-devel-0:2.0.0~rc4-3.3.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/uwac0-0-devel@2.0.0~rc4-3.3.1?arch=s390x\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -643,7 +653,7 @@
                   "name": "winpr2-devel-0:2.0.0~rc4-3.3.1.s390x",
                   "product_id": "winpr2-devel-0:2.0.0~rc4-3.3.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/winpr2-devel@2.0.0~rc4-3.3.1?arch=s390x\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -661,7 +671,7 @@
                   "name": "freerdp-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_id": "freerdp-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp@2.0.0~rc4-3.3.1?arch=x86_64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -673,7 +683,7 @@
                   "name": "freerdp-devel-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_id": "freerdp-devel-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-devel@2.0.0~rc4-3.3.1?arch=x86_64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -685,7 +695,7 @@
                   "name": "freerdp-server-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_id": "freerdp-server-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-server@2.0.0~rc4-3.3.1?arch=x86_64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -697,7 +707,7 @@
                   "name": "freerdp-wayland-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_id": "freerdp-wayland-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-wayland@2.0.0~rc4-3.3.1?arch=x86_64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -709,7 +719,7 @@
                   "name": "libfreerdp2-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_id": "libfreerdp2-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libfreerdp2@2.0.0~rc4-3.3.1?arch=x86_64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -721,7 +731,7 @@
                   "name": "libuwac0-0-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_id": "libuwac0-0-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libuwac0-0@2.0.0~rc4-3.3.1?arch=x86_64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -733,7 +743,7 @@
                   "name": "libwinpr2-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_id": "libwinpr2-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwinpr2@2.0.0~rc4-3.3.1?arch=x86_64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -745,7 +755,7 @@
                   "name": "uwac0-0-devel-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_id": "uwac0-0-devel-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/uwac0-0-devel@2.0.0~rc4-3.3.1?arch=x86_64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }
@@ -757,7 +767,7 @@
                   "name": "winpr2-devel-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_id": "winpr2-devel-0:2.0.0~rc4-3.3.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~rc4:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~rc4:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/winpr2-devel@2.0.0~rc4-3.3.1?arch=x86_64\u0026upstream=freerdp-0:2.0.0~rc4-3.3.1.src.rpm"
                   }
                 }

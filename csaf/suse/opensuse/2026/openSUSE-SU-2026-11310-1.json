@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_11310-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_11310-1.json"
       },
       {
         "category": "self",
@@ -126,7 +126,7 @@
     ],
     "title": "ImageMagick-7.1.2.27-3.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-09-17T17:15:23Z",
+      "current_release_date": "2026-11-21T09:10:17Z",
       "generator": {
         "date": "2026-07-20T00:00:00Z",
         "engine": {
@@ -156,10 +156,20 @@
           "date": "2026-09-17T17:15:23Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:34:44Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-21T09:10:17Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -1487,7 +1497,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "ImageMagick through 7.1.2-18 contains a memory leak vulnerability in the ASHLAR coder when an action fails. Attackers can trigger failed actions to exhaust memory resources and cause denial of service.",
+          "text": "ImageMagick before 7.1.2-18 contains a memory leak vulnerability in the ASHLAR coder when an action fails. Attackers can trigger failed actions to exhaust memory resources and cause denial of service.",
           "title": "CVE description"
         }
       ],

@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2025_01508-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2025/suse-su-2025_01508-1.json"
       },
       {
         "category": "self",
@@ -76,7 +76,7 @@
     ],
     "title": "Security update for openvpn",
     "tracking": {
-      "current_release_date": "2026-09-20T17:18:38Z",
+      "current_release_date": "2026-12-17T10:03:56Z",
       "generator": {
         "date": "2025-06-06T10:05:10Z",
         "engine": {
@@ -96,10 +96,30 @@
           "date": "2026-09-20T17:18:38Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T16:33:54Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-22T09:55:47Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T09:27:56Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-17T10:03:56Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -549,7 +569,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               }
@@ -1595,6 +1615,11 @@
           "category": "external",
           "summary": "SUSE Bug 1240392 for CVE-2025-2704",
           "url": "https://bugzilla.suse.com/1240392"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1290949 for CVE-2025-2704",
+          "url": "https://bugzilla.suse.com/1290949"
         }
       ],
       "remediations": [

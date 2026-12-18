@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2019_1847-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2019/suse-su-2019_1847-1.json"
       },
       {
         "category": "self",
@@ -121,7 +121,7 @@
     ],
     "title": "Security update for xrdp",
     "tracking": {
-      "current_release_date": "2026-09-20T13:15:03Z",
+      "current_release_date": "2026-12-06T08:40:58Z",
       "generator": {
         "date": "2019-07-15T12:38:52Z",
         "engine": {
@@ -141,10 +141,20 @@
           "date": "2026-09-20T13:15:03Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T13:04:16Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:40:58Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -160,7 +170,7 @@
                   "name": "xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.aarch64",
                   "product_id": "xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:neutrinolabs:xrdp:0.9.0~git.1456906198.f422461:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:neutrinolabs:xrdp:0.9.0\\~git.1456906198.f422461:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/xrdp@0.9.0~git.1456906198.f422461-21.9.1?arch=aarch64\u0026upstream=xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.src.rpm"
                   }
                 }
@@ -178,7 +188,7 @@
                   "name": "xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.i586",
                   "product_id": "xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:neutrinolabs:xrdp:0.9.0~git.1456906198.f422461:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:neutrinolabs:xrdp:0.9.0\\~git.1456906198.f422461:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/xrdp@0.9.0~git.1456906198.f422461-21.9.1?arch=i586\u0026upstream=xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.src.rpm"
                   }
                 }
@@ -196,7 +206,7 @@
                   "name": "xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.ppc64le",
                   "product_id": "xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:neutrinolabs:xrdp:0.9.0~git.1456906198.f422461:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:neutrinolabs:xrdp:0.9.0\\~git.1456906198.f422461:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/xrdp@0.9.0~git.1456906198.f422461-21.9.1?arch=ppc64le\u0026upstream=xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.src.rpm"
                   }
                 }
@@ -214,7 +224,7 @@
                   "name": "xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.s390",
                   "product_id": "xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.s390",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:neutrinolabs:xrdp:0.9.0~git.1456906198.f422461:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:neutrinolabs:xrdp:0.9.0\\~git.1456906198.f422461:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/xrdp@0.9.0~git.1456906198.f422461-21.9.1?arch=s390\u0026upstream=xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.src.rpm"
                   }
                 }
@@ -232,7 +242,7 @@
                   "name": "xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.s390x",
                   "product_id": "xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:neutrinolabs:xrdp:0.9.0~git.1456906198.f422461:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:neutrinolabs:xrdp:0.9.0\\~git.1456906198.f422461:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/xrdp@0.9.0~git.1456906198.f422461-21.9.1?arch=s390x\u0026upstream=xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.src.rpm"
                   }
                 }
@@ -250,7 +260,7 @@
                   "name": "xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.x86_64",
                   "product_id": "xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:neutrinolabs:xrdp:0.9.0~git.1456906198.f422461:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:neutrinolabs:xrdp:0.9.0\\~git.1456906198.f422461:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/xrdp@0.9.0~git.1456906198.f422461-21.9.1?arch=x86_64\u0026upstream=xrdp-0:0.9.0~git.1456906198.f422461-21.9.1.src.rpm"
                   }
                 }

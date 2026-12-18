@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_21878-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_21878-1.json"
       },
       {
         "category": "self",
@@ -136,16 +136,16 @@
     ],
     "title": "Security update for ruby3.4",
     "tracking": {
-      "current_release_date": "2026-10-21T11:53:33Z",
+      "current_release_date": "2026-11-25T10:04:00Z",
       "generator": {
-        "date": "2026-09-18T13:34:12Z",
+        "date": "2026-11-23T16:00:25Z",
         "engine": {
           "name": "cve-database.git:bin/generate-csaf.pl",
           "version": "1"
         }
       },
       "id": "openSUSE-SU-2026:21878-1",
-      "initial_release_date": "2026-09-18T13:34:12Z",
+      "initial_release_date": "2026-11-23T16:00:25Z",
       "revision_history": [
         {
           "date": "2026-09-18T13:34:12Z",
@@ -161,16 +161,92 @@
           "date": "2026-10-21T11:53:33Z",
           "number": "3",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T16:01:28Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-25T10:04:00Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "5"
     }
   },
   "product_tree": {
     "branches": [
       {
         "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
+                "product": {
+                  "name": "libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
+                  "product_id": "libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:ruby-lang:ruby:3.4.10:*:*:*:*:*:*:*",
+                    "purl": "pkg:rpm/suse/libruby3_4-3_4@3.4.10-160000.1.1?arch=aarch64\u0026upstream=ruby3.4-0:3.4.10-160000.1.1.src.rpm"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "ruby3.4-0:3.4.10-160000.1.1.aarch64",
+                "product": {
+                  "name": "ruby3.4-0:3.4.10-160000.1.1.aarch64",
+                  "product_id": "ruby3.4-0:3.4.10-160000.1.1.aarch64",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:ruby-lang:ruby:3.4.10:*:*:*:*:*:*:*",
+                    "purl": "pkg:rpm/suse/ruby3.4@3.4.10-160000.1.1?arch=aarch64\u0026upstream=ruby3.4-0:3.4.10-160000.1.1.src.rpm"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
+                "product": {
+                  "name": "ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
+                  "product_id": "ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:ruby-lang:ruby:3.4.10:*:*:*:*:*:*:*",
+                    "purl": "pkg:rpm/suse/ruby3.4-devel@3.4.10-160000.1.1?arch=aarch64\u0026upstream=ruby3.4-0:3.4.10-160000.1.1.src.rpm"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
+                "product": {
+                  "name": "ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
+                  "product_id": "ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:ruby-lang:ruby:3.4.10:*:*:*:*:*:*:*",
+                    "purl": "pkg:rpm/suse/ruby3.4-devel-extra@3.4.10-160000.1.1?arch=aarch64\u0026upstream=ruby3.4-0:3.4.10-160000.1.1.src.rpm"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
+                "product": {
+                  "name": "ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
+                  "product_id": "ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:ruby-lang:ruby:3.4.10:*:*:*:*:*:*:*",
+                    "purl": "pkg:rpm/suse/ruby3.4-doc@3.4.10-160000.1.1?arch=aarch64\u0026upstream=ruby3.4-0:3.4.10-160000.1.1.src.rpm"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "aarch64"
+          },
           {
             "branches": [
               {
@@ -254,6 +330,72 @@
             ],
             "category": "architecture",
             "name": "ppc64le"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
+                "product": {
+                  "name": "libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
+                  "product_id": "libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:ruby-lang:ruby:3.4.10:*:*:*:*:*:*:*",
+                    "purl": "pkg:rpm/suse/libruby3_4-3_4@3.4.10-160000.1.1?arch=s390x\u0026upstream=ruby3.4-0:3.4.10-160000.1.1.src.rpm"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "ruby3.4-0:3.4.10-160000.1.1.s390x",
+                "product": {
+                  "name": "ruby3.4-0:3.4.10-160000.1.1.s390x",
+                  "product_id": "ruby3.4-0:3.4.10-160000.1.1.s390x",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:ruby-lang:ruby:3.4.10:*:*:*:*:*:*:*",
+                    "purl": "pkg:rpm/suse/ruby3.4@3.4.10-160000.1.1?arch=s390x\u0026upstream=ruby3.4-0:3.4.10-160000.1.1.src.rpm"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
+                "product": {
+                  "name": "ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
+                  "product_id": "ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:ruby-lang:ruby:3.4.10:*:*:*:*:*:*:*",
+                    "purl": "pkg:rpm/suse/ruby3.4-devel@3.4.10-160000.1.1?arch=s390x\u0026upstream=ruby3.4-0:3.4.10-160000.1.1.src.rpm"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
+                "product": {
+                  "name": "ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
+                  "product_id": "ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:ruby-lang:ruby:3.4.10:*:*:*:*:*:*:*",
+                    "purl": "pkg:rpm/suse/ruby3.4-devel-extra@3.4.10-160000.1.1?arch=s390x\u0026upstream=ruby3.4-0:3.4.10-160000.1.1.src.rpm"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
+                "product": {
+                  "name": "ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
+                  "product_id": "ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:ruby-lang:ruby:3.4.10:*:*:*:*:*:*:*",
+                    "purl": "pkg:rpm/suse/ruby3.4-doc@3.4.10-160000.1.1?arch=s390x\u0026upstream=ruby3.4-0:3.4.10-160000.1.1.src.rpm"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "s390x"
           },
           {
             "branches": [
@@ -344,10 +486,28 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64 as component of openSUSE Leap 16.0",
+          "product_id": "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64"
+        },
+        "product_reference": "libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
+        "relates_to_product_reference": "openSUSE Leap 16.0"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le as component of openSUSE Leap 16.0",
           "product_id": "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le"
         },
         "product_reference": "libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+        "relates_to_product_reference": "openSUSE Leap 16.0"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libruby3_4-3_4-0:3.4.10-160000.1.1.s390x as component of openSUSE Leap 16.0",
+          "product_id": "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x"
+        },
+        "product_reference": "libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
         "relates_to_product_reference": "openSUSE Leap 16.0"
       },
       {
@@ -362,10 +522,28 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "ruby3.4-0:3.4.10-160000.1.1.aarch64 as component of openSUSE Leap 16.0",
+          "product_id": "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64"
+        },
+        "product_reference": "ruby3.4-0:3.4.10-160000.1.1.aarch64",
+        "relates_to_product_reference": "openSUSE Leap 16.0"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "ruby3.4-0:3.4.10-160000.1.1.ppc64le as component of openSUSE Leap 16.0",
           "product_id": "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le"
         },
         "product_reference": "ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+        "relates_to_product_reference": "openSUSE Leap 16.0"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "ruby3.4-0:3.4.10-160000.1.1.s390x as component of openSUSE Leap 16.0",
+          "product_id": "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x"
+        },
+        "product_reference": "ruby3.4-0:3.4.10-160000.1.1.s390x",
         "relates_to_product_reference": "openSUSE Leap 16.0"
       },
       {
@@ -380,10 +558,28 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "ruby3.4-devel-0:3.4.10-160000.1.1.aarch64 as component of openSUSE Leap 16.0",
+          "product_id": "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64"
+        },
+        "product_reference": "ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
+        "relates_to_product_reference": "openSUSE Leap 16.0"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le as component of openSUSE Leap 16.0",
           "product_id": "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le"
         },
         "product_reference": "ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+        "relates_to_product_reference": "openSUSE Leap 16.0"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "ruby3.4-devel-0:3.4.10-160000.1.1.s390x as component of openSUSE Leap 16.0",
+          "product_id": "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x"
+        },
+        "product_reference": "ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
         "relates_to_product_reference": "openSUSE Leap 16.0"
       },
       {
@@ -398,10 +594,28 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64 as component of openSUSE Leap 16.0",
+          "product_id": "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64"
+        },
+        "product_reference": "ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
+        "relates_to_product_reference": "openSUSE Leap 16.0"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le as component of openSUSE Leap 16.0",
           "product_id": "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le"
         },
         "product_reference": "ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+        "relates_to_product_reference": "openSUSE Leap 16.0"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x as component of openSUSE Leap 16.0",
+          "product_id": "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x"
+        },
+        "product_reference": "ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
         "relates_to_product_reference": "openSUSE Leap 16.0"
       },
       {
@@ -416,10 +630,28 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "ruby3.4-doc-0:3.4.10-160000.1.1.aarch64 as component of openSUSE Leap 16.0",
+          "product_id": "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64"
+        },
+        "product_reference": "ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
+        "relates_to_product_reference": "openSUSE Leap 16.0"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le as component of openSUSE Leap 16.0",
           "product_id": "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le"
         },
         "product_reference": "ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+        "relates_to_product_reference": "openSUSE Leap 16.0"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "ruby3.4-doc-0:3.4.10-160000.1.1.s390x as component of openSUSE Leap 16.0",
+          "product_id": "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x"
+        },
+        "product_reference": "ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
         "relates_to_product_reference": "openSUSE Leap 16.0"
       },
       {
@@ -460,15 +692,25 @@
       ],
       "product_status": {
         "recommended": [
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
           "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
         ]
@@ -490,15 +732,25 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -513,15 +765,25 @@
             "version": "3.1"
           },
           "products": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -530,7 +792,7 @@
       "threats": [
         {
           "category": "impact",
-          "date": "2026-09-18T13:34:12Z",
+          "date": "2026-11-23T16:00:25Z",
           "details": "low"
         }
       ],
@@ -553,15 +815,25 @@
       ],
       "product_status": {
         "recommended": [
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
           "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
         ]
@@ -588,15 +860,25 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -611,15 +893,25 @@
             "version": "3.1"
           },
           "products": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -628,7 +920,7 @@
       "threats": [
         {
           "category": "impact",
-          "date": "2026-09-18T13:34:12Z",
+          "date": "2026-11-23T16:00:25Z",
           "details": "moderate"
         }
       ],
@@ -651,15 +943,25 @@
       ],
       "product_status": {
         "recommended": [
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
           "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
         ]
@@ -681,15 +983,25 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -704,15 +1016,25 @@
             "version": "3.1"
           },
           "products": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -721,7 +1043,7 @@
       "threats": [
         {
           "category": "impact",
-          "date": "2026-09-18T13:34:12Z",
+          "date": "2026-11-23T16:00:25Z",
           "details": "important"
         }
       ],
@@ -744,15 +1066,25 @@
       ],
       "product_status": {
         "recommended": [
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
           "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
         ]
@@ -774,15 +1106,25 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -797,15 +1139,25 @@
             "version": "3.1"
           },
           "products": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -814,7 +1166,7 @@
       "threats": [
         {
           "category": "impact",
-          "date": "2026-09-18T13:34:12Z",
+          "date": "2026-11-23T16:00:25Z",
           "details": "important"
         }
       ],
@@ -837,15 +1189,25 @@
       ],
       "product_status": {
         "recommended": [
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
           "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
         ]
@@ -872,15 +1234,25 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -895,15 +1267,25 @@
             "version": "3.1"
           },
           "products": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -912,7 +1294,7 @@
       "threats": [
         {
           "category": "impact",
-          "date": "2026-09-18T13:34:12Z",
+          "date": "2026-11-23T16:00:25Z",
           "details": "moderate"
         }
       ],
@@ -935,15 +1317,25 @@
       ],
       "product_status": {
         "recommended": [
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
           "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
         ]
@@ -965,15 +1357,25 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -988,15 +1390,25 @@
             "version": "3.1"
           },
           "products": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -1005,7 +1417,7 @@
       "threats": [
         {
           "category": "impact",
-          "date": "2026-09-18T13:34:12Z",
+          "date": "2026-11-23T16:00:25Z",
           "details": "moderate"
         }
       ],
@@ -1028,15 +1440,25 @@
       ],
       "product_status": {
         "recommended": [
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
           "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
         ]
@@ -1058,15 +1480,25 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -1081,15 +1513,25 @@
             "version": "3.1"
           },
           "products": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -1098,7 +1540,7 @@
       "threats": [
         {
           "category": "impact",
-          "date": "2026-09-18T13:34:12Z",
+          "date": "2026-11-23T16:00:25Z",
           "details": "moderate"
         }
       ],
@@ -1121,15 +1563,25 @@
       ],
       "product_status": {
         "recommended": [
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+          "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
           "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
           "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
         ]
@@ -1151,15 +1603,25 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -1174,15 +1636,25 @@
             "version": "3.1"
           },
           "products": [
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:libruby3_4-3_4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-devel-extra-0:3.4.10-160000.1.1.x86_64",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.aarch64",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.ppc64le",
+            "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.s390x",
             "openSUSE Leap 16.0:ruby3.4-doc-0:3.4.10-160000.1.1.x86_64",
             "openSUSE Leap 16.0:ruby3.4-doc-ri-0:3.4.10-160000.1.1.noarch"
           ]
@@ -1191,7 +1663,7 @@
       "threats": [
         {
           "category": "impact",
-          "date": "2026-09-18T13:34:12Z",
+          "date": "2026-11-23T16:00:25Z",
           "details": "moderate"
         }
       ],

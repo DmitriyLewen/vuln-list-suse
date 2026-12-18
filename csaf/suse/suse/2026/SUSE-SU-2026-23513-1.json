@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_23513-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_23513-1.json"
       },
       {
         "category": "self",
@@ -86,7 +86,7 @@
     ],
     "title": "Security update for dracut",
     "tracking": {
-      "current_release_date": "2026-09-17T16:21:55Z",
+      "current_release_date": "2026-12-02T09:52:10Z",
       "generator": {
         "date": "2026-09-02T09:14:58Z",
         "engine": {
@@ -121,10 +121,20 @@
           "date": "2026-09-17T16:21:55Z",
           "number": "5",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-09T14:54:59Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T09:52:10Z",
+          "number": "7",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -140,7 +150,7 @@
                   "name": "dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.aarch64",
                   "product_id": "dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.649.g0274006:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.649.g0274006:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut@059+suse.649.g0274006-slfo.1.1_1.1?arch=aarch64\u0026upstream=dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.src.rpm"
                   }
                 }
@@ -152,7 +162,7 @@
                   "name": "dracut-fips-0:059+suse.649.g0274006-slfo.1.1_1.1.aarch64",
                   "product_id": "dracut-fips-0:059+suse.649.g0274006-slfo.1.1_1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.649.g0274006:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.649.g0274006:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-fips@059+suse.649.g0274006-slfo.1.1_1.1?arch=aarch64\u0026upstream=dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.src.rpm"
                   }
                 }
@@ -170,7 +180,7 @@
                   "name": "dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.ppc64le",
                   "product_id": "dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.649.g0274006:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.649.g0274006:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut@059+suse.649.g0274006-slfo.1.1_1.1?arch=ppc64le\u0026upstream=dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.src.rpm"
                   }
                 }
@@ -182,7 +192,7 @@
                   "name": "dracut-fips-0:059+suse.649.g0274006-slfo.1.1_1.1.ppc64le",
                   "product_id": "dracut-fips-0:059+suse.649.g0274006-slfo.1.1_1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.649.g0274006:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.649.g0274006:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-fips@059+suse.649.g0274006-slfo.1.1_1.1?arch=ppc64le\u0026upstream=dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.src.rpm"
                   }
                 }
@@ -200,7 +210,7 @@
                   "name": "dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.s390x",
                   "product_id": "dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.649.g0274006:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.649.g0274006:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut@059+suse.649.g0274006-slfo.1.1_1.1?arch=s390x\u0026upstream=dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.src.rpm"
                   }
                 }
@@ -212,7 +222,7 @@
                   "name": "dracut-fips-0:059+suse.649.g0274006-slfo.1.1_1.1.s390x",
                   "product_id": "dracut-fips-0:059+suse.649.g0274006-slfo.1.1_1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.649.g0274006:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.649.g0274006:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-fips@059+suse.649.g0274006-slfo.1.1_1.1?arch=s390x\u0026upstream=dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.src.rpm"
                   }
                 }
@@ -230,7 +240,7 @@
                   "name": "dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.x86_64",
                   "product_id": "dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.649.g0274006:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.649.g0274006:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut@059+suse.649.g0274006-slfo.1.1_1.1?arch=x86_64\u0026upstream=dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.src.rpm"
                   }
                 }
@@ -242,7 +252,7 @@
                   "name": "dracut-fips-0:059+suse.649.g0274006-slfo.1.1_1.1.x86_64",
                   "product_id": "dracut-fips-0:059+suse.649.g0274006-slfo.1.1_1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:dracut_project:dracut:059+suse.649.g0274006:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:dracut_project:dracut:059\\+suse.649.g0274006:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dracut-fips@059+suse.649.g0274006-slfo.1.1_1.1?arch=x86_64\u0026upstream=dracut-0:059+suse.649.g0274006-slfo.1.1_1.1.src.rpm"
                   }
                 }

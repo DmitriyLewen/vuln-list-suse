@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_20238-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_20238-1.json"
       },
       {
         "category": "self",
@@ -86,7 +86,7 @@
     ],
     "title": "Security update for libsoup",
     "tracking": {
-      "current_release_date": "2026-10-15T17:04:27Z",
+      "current_release_date": "2026-12-17T18:17:08Z",
       "generator": {
         "date": "2026-02-06T11:13:39Z",
         "engine": {
@@ -211,10 +211,80 @@
           "date": "2026-10-15T17:04:27Z",
           "number": "23",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-08T17:05:34Z",
+          "number": "24",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-09T13:49:17Z",
+          "number": "25",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T17:43:36Z",
+          "number": "26",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-16T09:02:21Z",
+          "number": "27",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-22T10:00:57Z",
+          "number": "28",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-23T09:33:39Z",
+          "number": "29",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-29T09:28:21Z",
+          "number": "30",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-30T09:04:35Z",
+          "number": "31",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T16:17:54Z",
+          "number": "32",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-08T10:02:39Z",
+          "number": "33",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-13T09:02:04Z",
+          "number": "34",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-14T10:32:58Z",
+          "number": "35",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-17T10:19:02Z",
+          "number": "36",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-17T18:17:08Z",
+          "number": "37",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "23"
+      "version": "37"
     }
   },
   "product_tree": {

@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_1745-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_1745-1.json"
       },
       {
         "category": "self",
@@ -166,7 +166,7 @@
     ],
     "title": "Security update for rmt-server",
     "tracking": {
-      "current_release_date": "2026-09-17T15:01:39Z",
+      "current_release_date": "2026-12-15T10:20:25Z",
       "generator": {
         "date": "2026-05-07T07:22:43Z",
         "engine": {
@@ -196,10 +196,30 @@
           "date": "2026-09-17T15:01:39Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-09T13:40:49Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-24T09:44:42Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T16:41:21Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:20:25Z",
+          "number": "8",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -404,7 +424,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               },
@@ -701,6 +721,11 @@
           "category": "external",
           "summary": "SUSE Bug 1261391 for CVE-2026-26961",
           "url": "https://bugzilla.suse.com/1261391"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1285317 for CVE-2026-26961",
+          "url": "https://bugzilla.suse.com/1285317"
         }
       ],
       "remediations": [
@@ -965,6 +990,11 @@
           "category": "external",
           "summary": "SUSE Bug 1261384 for CVE-2026-34230",
           "url": "https://bugzilla.suse.com/1261384"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1285317 for CVE-2026-34230",
+          "url": "https://bugzilla.suse.com/1285317"
         }
       ],
       "remediations": [
@@ -1097,6 +1127,11 @@
           "category": "external",
           "summary": "SUSE Bug 1261401 for CVE-2026-34763",
           "url": "https://bugzilla.suse.com/1261401"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1285317 for CVE-2026-34763",
+          "url": "https://bugzilla.suse.com/1285317"
         }
       ],
       "remediations": [
@@ -1229,6 +1264,11 @@
           "category": "external",
           "summary": "SUSE Bug 1261415 for CVE-2026-34785",
           "url": "https://bugzilla.suse.com/1261415"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1285317 for CVE-2026-34785",
+          "url": "https://bugzilla.suse.com/1285317"
         }
       ],
       "remediations": [
@@ -1361,6 +1401,11 @@
           "category": "external",
           "summary": "SUSE Bug 1261421 for CVE-2026-34786",
           "url": "https://bugzilla.suse.com/1261421"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1285317 for CVE-2026-34786",
+          "url": "https://bugzilla.suse.com/1285317"
         }
       ],
       "remediations": [
@@ -1493,6 +1538,11 @@
           "category": "external",
           "summary": "SUSE Bug 1261431 for CVE-2026-34826",
           "url": "https://bugzilla.suse.com/1261431"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1285317 for CVE-2026-34826",
+          "url": "https://bugzilla.suse.com/1285317"
         }
       ],
       "remediations": [
@@ -1625,6 +1675,11 @@
           "category": "external",
           "summary": "SUSE Bug 1261442 for CVE-2026-34829",
           "url": "https://bugzilla.suse.com/1261442"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1285317 for CVE-2026-34829",
+          "url": "https://bugzilla.suse.com/1285317"
         }
       ],
       "remediations": [
@@ -1757,6 +1812,11 @@
           "category": "external",
           "summary": "SUSE Bug 1261453 for CVE-2026-34830",
           "url": "https://bugzilla.suse.com/1261453"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1285317 for CVE-2026-34830",
+          "url": "https://bugzilla.suse.com/1285317"
         }
       ],
       "remediations": [
@@ -1889,6 +1949,11 @@
           "category": "external",
           "summary": "SUSE Bug 1261464 for CVE-2026-34831",
           "url": "https://bugzilla.suse.com/1261464"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1285317 for CVE-2026-34831",
+          "url": "https://bugzilla.suse.com/1285317"
         }
       ],
       "remediations": [

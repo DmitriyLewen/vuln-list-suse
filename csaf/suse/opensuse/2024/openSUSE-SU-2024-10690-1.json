@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2024_10690-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2024/opensuse-su-2024_10690-1.json"
       },
       {
         "category": "self",
@@ -86,7 +86,7 @@
     ],
     "title": "cobbler-3.2.1.336+git.5639a3af-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-11-01T10:37:55Z",
+      "current_release_date": "2026-12-06T16:25:23Z",
       "generator": {
         "date": "2024-06-15T00:00:00Z",
         "engine": {
@@ -111,10 +111,20 @@
           "date": "2026-11-01T10:37:55Z",
           "number": "3",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T19:15:13Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T16:25:23Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -130,7 +140,7 @@
                   "name": "cobbler-0:3.2.1.336+git.5639a3af-1.1.aarch64",
                   "product_id": "cobbler-0:3.2.1.336+git.5639a3af-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336+git.5639a3af:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336\\+git.5639a3af:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cobbler@3.2.1.336+git.5639a3af-1.1?arch=aarch64\u0026upstream=cobbler-0:3.2.1.336+git.5639a3af-1.1.src.rpm"
                   }
                 }
@@ -142,7 +152,7 @@
                   "name": "cobbler-tests-0:3.2.1.336+git.5639a3af-1.1.aarch64",
                   "product_id": "cobbler-tests-0:3.2.1.336+git.5639a3af-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336+git.5639a3af:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336\\+git.5639a3af:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cobbler-tests@3.2.1.336+git.5639a3af-1.1?arch=aarch64\u0026upstream=cobbler-0:3.2.1.336+git.5639a3af-1.1.src.rpm"
                   }
                 }
@@ -160,7 +170,7 @@
                   "name": "cobbler-0:3.2.1.336+git.5639a3af-1.1.ppc64le",
                   "product_id": "cobbler-0:3.2.1.336+git.5639a3af-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336+git.5639a3af:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336\\+git.5639a3af:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cobbler@3.2.1.336+git.5639a3af-1.1?arch=ppc64le\u0026upstream=cobbler-0:3.2.1.336+git.5639a3af-1.1.src.rpm"
                   }
                 }
@@ -172,7 +182,7 @@
                   "name": "cobbler-tests-0:3.2.1.336+git.5639a3af-1.1.ppc64le",
                   "product_id": "cobbler-tests-0:3.2.1.336+git.5639a3af-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336+git.5639a3af:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336\\+git.5639a3af:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cobbler-tests@3.2.1.336+git.5639a3af-1.1?arch=ppc64le\u0026upstream=cobbler-0:3.2.1.336+git.5639a3af-1.1.src.rpm"
                   }
                 }
@@ -190,7 +200,7 @@
                   "name": "cobbler-0:3.2.1.336+git.5639a3af-1.1.s390x",
                   "product_id": "cobbler-0:3.2.1.336+git.5639a3af-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336+git.5639a3af:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336\\+git.5639a3af:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cobbler@3.2.1.336+git.5639a3af-1.1?arch=s390x\u0026upstream=cobbler-0:3.2.1.336+git.5639a3af-1.1.src.rpm"
                   }
                 }
@@ -202,7 +212,7 @@
                   "name": "cobbler-tests-0:3.2.1.336+git.5639a3af-1.1.s390x",
                   "product_id": "cobbler-tests-0:3.2.1.336+git.5639a3af-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336+git.5639a3af:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336\\+git.5639a3af:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cobbler-tests@3.2.1.336+git.5639a3af-1.1?arch=s390x\u0026upstream=cobbler-0:3.2.1.336+git.5639a3af-1.1.src.rpm"
                   }
                 }
@@ -220,7 +230,7 @@
                   "name": "cobbler-0:3.2.1.336+git.5639a3af-1.1.x86_64",
                   "product_id": "cobbler-0:3.2.1.336+git.5639a3af-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336+git.5639a3af:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336\\+git.5639a3af:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cobbler@3.2.1.336+git.5639a3af-1.1?arch=x86_64\u0026upstream=cobbler-0:3.2.1.336+git.5639a3af-1.1.src.rpm"
                   }
                 }
@@ -232,7 +242,7 @@
                   "name": "cobbler-tests-0:3.2.1.336+git.5639a3af-1.1.x86_64",
                   "product_id": "cobbler-tests-0:3.2.1.336+git.5639a3af-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336+git.5639a3af:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:cobbler_project:cobbler:3.2.1.336\\+git.5639a3af:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cobbler-tests@3.2.1.336+git.5639a3af-1.1?arch=x86_64\u0026upstream=cobbler-0:3.2.1.336+git.5639a3af-1.1.src.rpm"
                   }
                 }

@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_3463-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_3463-1.json"
       },
       {
         "category": "self",
@@ -136,7 +136,7 @@
     ],
     "title": "Security update for libssh",
     "tracking": {
-      "current_release_date": "2026-09-17T16:38:01Z",
+      "current_release_date": "2026-12-15T10:34:17Z",
       "generator": {
         "date": "2026-08-03T12:18:45Z",
         "engine": {
@@ -166,10 +166,35 @@
           "date": "2026-09-17T16:38:01Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:43:54Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-26T16:33:56Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T16:54:08Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-05T10:08:23Z",
+          "number": "8",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:34:17Z",
+          "number": "9",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -556,7 +581,7 @@
                   "name": "Open Enterprise Server 23.4",
                   "product_id": "Open Enterprise Server 23.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:23.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:23.4"
                   }
                 }
               },
@@ -567,7 +592,7 @@
                   "name": "Open Enterprise Server 24.4",
                   "product_id": "Open Enterprise Server 24.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:24.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:24.4"
                   }
                 }
               },
@@ -3980,6 +4005,16 @@
           "category": "external",
           "summary": "SUSE Bug 1272167 for CVE-2026-59846",
           "url": "https://bugzilla.suse.com/1272167"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1284327 for CVE-2026-59846",
+          "url": "https://bugzilla.suse.com/1284327"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1291914 for CVE-2026-59846",
+          "url": "https://bugzilla.suse.com/1291914"
         }
       ],
       "remediations": [

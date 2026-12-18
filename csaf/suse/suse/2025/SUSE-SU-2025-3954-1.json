@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2025_3954-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2025/suse-su-2025_3954-1.json"
       },
       {
         "category": "self",
@@ -91,7 +91,7 @@
     ],
     "title": "Security update for aws-efs-utils",
     "tracking": {
-      "current_release_date": "2026-09-20T18:26:52Z",
+      "current_release_date": "2026-12-17T10:16:03Z",
       "generator": {
         "date": "2025-11-05T14:06:34Z",
         "engine": {
@@ -111,10 +111,25 @@
           "date": "2026-09-20T18:26:52Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T17:36:11Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T16:12:47Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-17T10:16:03Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -281,7 +296,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               },

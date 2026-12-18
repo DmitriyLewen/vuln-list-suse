@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_23364-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_23364-1.json"
       },
       {
         "category": "self",
@@ -116,7 +116,7 @@
     ],
     "title": "Security update for c-ares",
     "tracking": {
-      "current_release_date": "2026-09-20T18:41:32Z",
+      "current_release_date": "2026-11-09T14:52:30Z",
       "generator": {
         "date": "2026-08-28T11:28:12Z",
         "engine": {
@@ -161,10 +161,20 @@
           "date": "2026-09-20T18:41:32Z",
           "number": "7",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-06T18:11:52Z",
+          "number": "8",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-09T14:52:30Z",
+          "number": "9",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -453,6 +463,11 @@
           "category": "external",
           "summary": "SUSE Bug 1270416 for CVE-2026-33630",
           "url": "https://bugzilla.suse.com/1270416"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1289574 for CVE-2026-33630",
+          "url": "https://bugzilla.suse.com/1289574"
         }
       ],
       "remediations": [

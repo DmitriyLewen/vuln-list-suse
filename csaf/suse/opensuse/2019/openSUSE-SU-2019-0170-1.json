@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2019_0170-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2019/opensuse-su-2019_0170-1.json"
       },
       {
         "category": "self",
@@ -111,7 +111,7 @@
     ],
     "title": "Security update for runc",
     "tracking": {
-      "current_release_date": "2026-09-20T18:47:06Z",
+      "current_release_date": "2026-12-06T16:19:37Z",
       "generator": {
         "date": "2019-02-13T16:51:49Z",
         "engine": {
@@ -131,10 +131,20 @@
           "date": "2026-09-20T18:47:06Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T17:51:11Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T16:19:37Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -150,7 +160,7 @@
                   "name": "runc-0:1.0.0~rc6-bp150.2.3.1.aarch64",
                   "product_id": "runc-0:1.0.0~rc6-bp150.2.3.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0~rc6:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0\\~rc6:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/runc@1.0.0~rc6-bp150.2.3.1?arch=aarch64\u0026upstream=runc-0:1.0.0~rc6-bp150.2.3.1.src.rpm"
                   }
                 }
@@ -168,7 +178,7 @@
                   "name": "runc-test-0:1.0.0~rc6-bp150.2.3.1.noarch",
                   "product_id": "runc-test-0:1.0.0~rc6-bp150.2.3.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0~rc6:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0\\~rc6:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/runc-test@1.0.0~rc6-bp150.2.3.1?arch=noarch\u0026upstream=runc-0:1.0.0~rc6-bp150.2.3.1.src.rpm"
                   }
                 }
@@ -186,7 +196,7 @@
                   "name": "runc-0:1.0.0~rc6-bp150.2.3.1.ppc64le",
                   "product_id": "runc-0:1.0.0~rc6-bp150.2.3.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0~rc6:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0\\~rc6:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/runc@1.0.0~rc6-bp150.2.3.1?arch=ppc64le\u0026upstream=runc-0:1.0.0~rc6-bp150.2.3.1.src.rpm"
                   }
                 }
@@ -204,7 +214,7 @@
                   "name": "runc-0:1.0.0~rc6-bp150.2.3.1.s390x",
                   "product_id": "runc-0:1.0.0~rc6-bp150.2.3.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0~rc6:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0\\~rc6:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/runc@1.0.0~rc6-bp150.2.3.1?arch=s390x\u0026upstream=runc-0:1.0.0~rc6-bp150.2.3.1.src.rpm"
                   }
                 }
@@ -222,7 +232,7 @@
                   "name": "runc-0:1.0.0~rc6-bp150.2.3.1.x86_64",
                   "product_id": "runc-0:1.0.0~rc6-bp150.2.3.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0~rc6:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:runc:1.0.0\\~rc6:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/runc@1.0.0~rc6-bp150.2.3.1?arch=x86_64\u0026upstream=runc-0:1.0.0~rc6-bp150.2.3.1.src.rpm"
                   }
                 }

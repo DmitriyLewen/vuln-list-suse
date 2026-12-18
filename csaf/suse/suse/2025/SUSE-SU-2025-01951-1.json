@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2025_01951-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2025/suse-su-2025_01951-1.json"
       },
       {
         "category": "self",
@@ -3961,7 +3961,7 @@
     ],
     "title": "Security update for the Linux Kernel",
     "tracking": {
-      "current_release_date": "2026-10-18T10:20:10Z",
+      "current_release_date": "2026-12-17T10:05:36Z",
       "generator": {
         "date": "2025-06-13T13:54:47Z",
         "engine": {
@@ -3986,10 +3986,30 @@
           "date": "2026-10-18T10:20:10Z",
           "number": "3",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T16:39:14Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-29T09:26:56Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T09:30:44Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-17T10:05:36Z",
+          "number": "7",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -5468,7 +5488,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               },
@@ -107324,6 +107344,11 @@
           "category": "external",
           "summary": "SUSE Bug 1241332 for CVE-2025-22058",
           "url": "https://bugzilla.suse.com/1241332"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1263087 for CVE-2025-22058",
+          "url": "https://bugzilla.suse.com/1263087"
         }
       ],
       "remediations": [

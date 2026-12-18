@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_12319-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12319-1.json"
       },
       {
         "category": "self",
@@ -776,7 +776,7 @@
     ],
     "title": "firefox-esr-153.6.0-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-11-04T21:57:08Z",
+      "current_release_date": "2026-11-25T10:03:07Z",
       "generator": {
         "date": "2026-10-28T00:00:00Z",
         "engine": {
@@ -801,10 +801,30 @@
           "date": "2026-11-04T21:57:08Z",
           "number": "3",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-06T11:26:46Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:55:17Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-17T10:24:29Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-25T10:03:07Z",
+          "number": "7",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -1260,7 +1280,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117860"
@@ -1340,7 +1360,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117861"
@@ -1420,7 +1440,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117862"
@@ -1500,7 +1520,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117863"
@@ -1820,7 +1840,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117867"
@@ -1836,7 +1856,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "Sandbox escape in the DOM: Networking component. This vulnerability was fixed in Firefox 159, Firefox ESR 115.44, Firefox ESR 153.6, Thunderbird 159, and Thunderbird 153.6.",
+          "text": "Privilege escalation in the DOM: Networking component. This vulnerability was fixed in Firefox 159, Firefox ESR 115.44, Firefox ESR 153.6, Thunderbird 159, and Thunderbird 153.6.",
           "title": "CVE description"
         }
       ],
@@ -1900,7 +1920,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117868"
@@ -1980,7 +2000,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117869"
@@ -2060,7 +2080,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117870"
@@ -2140,7 +2160,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117871"
@@ -2220,7 +2240,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117872"
@@ -2300,7 +2320,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117873"
@@ -2460,7 +2480,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117875"
@@ -2620,7 +2640,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117877"
@@ -2780,7 +2800,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117879"
@@ -2860,7 +2880,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117880"
@@ -2940,7 +2960,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117881"
@@ -3180,7 +3200,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117884"
@@ -3340,7 +3360,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117886"
@@ -3500,7 +3520,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117888"
@@ -3580,7 +3600,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117889"
@@ -3660,7 +3680,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117890"
@@ -3740,7 +3760,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117891"
@@ -3820,7 +3840,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117892"
@@ -3900,7 +3920,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117893"
@@ -4220,7 +4240,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117897"
@@ -4300,7 +4320,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117898"
@@ -4460,7 +4480,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117900"
@@ -4556,7 +4576,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "Use-after-free in the Layout: Text and Fonts component. This vulnerability was fixed in Firefox 159, Firefox ESR 153.6, Thunderbird 159, and Thunderbird 153.6.",
+          "text": "Use-after-free in the Layout: Text and Fonts component. This vulnerability was fixed in Firefox 159, Firefox ESR 153.6, Thunderbird 159, Thunderbird 153.6, and Firefox ESR 115.46.",
           "title": "CVE description"
         }
       ],
@@ -4780,7 +4800,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117904"
@@ -4860,7 +4880,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117905"
@@ -4940,7 +4960,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117906"
@@ -5020,7 +5040,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117907"
@@ -5100,7 +5120,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117908"
@@ -5180,7 +5200,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117909"
@@ -5500,7 +5520,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117913"
@@ -5740,7 +5760,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117916"
@@ -5820,7 +5840,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117917"
@@ -5900,7 +5920,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117918"
@@ -5980,7 +6000,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117919"
@@ -6140,7 +6160,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117921"
@@ -6220,7 +6240,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117922"
@@ -6300,7 +6320,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117923"
@@ -6380,7 +6400,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117924"
@@ -6460,7 +6480,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117925"
@@ -6540,7 +6560,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117926"
@@ -6620,7 +6640,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117927"
@@ -6700,7 +6720,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117928"
@@ -6860,7 +6880,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117930"
@@ -6940,7 +6960,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117931"
@@ -7020,7 +7040,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117932"
@@ -7100,7 +7120,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117933"
@@ -7260,7 +7280,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117935"
@@ -7420,7 +7440,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117937"
@@ -7500,7 +7520,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117938"
@@ -7900,7 +7920,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117943"
@@ -7980,7 +8000,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117944"
@@ -8140,7 +8160,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117946"
@@ -8300,7 +8320,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117948"
@@ -8460,7 +8480,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117950"
@@ -8620,7 +8640,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117952"
@@ -8700,7 +8720,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117953"
@@ -8860,7 +8880,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117955"
@@ -8940,7 +8960,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117956"
@@ -9020,7 +9040,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117957"
@@ -9180,7 +9200,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117959"
@@ -9260,7 +9280,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117960"
@@ -9340,7 +9360,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117961"
@@ -9500,7 +9520,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117963"
@@ -9580,7 +9600,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117964"
@@ -9660,7 +9680,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117965"
@@ -9820,7 +9840,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117967"
@@ -9900,7 +9920,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117968"
@@ -10140,7 +10160,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117971"
@@ -10220,7 +10240,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117972"
@@ -10380,7 +10400,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117974"
@@ -10540,7 +10560,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117976"
@@ -10620,7 +10640,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117977"
@@ -10700,7 +10720,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117978"
@@ -10780,7 +10800,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117979"
@@ -10860,7 +10880,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117980"
@@ -10940,7 +10960,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117981"
@@ -11020,7 +11040,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117982"
@@ -11100,7 +11120,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117983"
@@ -11260,7 +11280,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117985"
@@ -11420,7 +11440,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117987"
@@ -11500,7 +11520,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117988"
@@ -11580,7 +11600,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117989"
@@ -11740,7 +11760,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117991"
@@ -11820,7 +11840,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117992"
@@ -11900,7 +11920,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117993"
@@ -12060,7 +12080,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117995"
@@ -12220,7 +12240,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117997"
@@ -12300,7 +12320,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-117998"
@@ -12460,7 +12480,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-118000"
@@ -12540,7 +12560,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-118002"
@@ -12620,7 +12640,7 @@
         {
           "category": "impact",
           "date": "2026-10-28T00:00:00Z",
-          "details": "important"
+          "details": "critical"
         }
       ],
       "title": "CVE-2026-118003"

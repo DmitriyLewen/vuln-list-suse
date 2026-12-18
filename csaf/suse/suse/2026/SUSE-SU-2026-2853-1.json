@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_2853-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_2853-1.json"
       },
       {
         "category": "self",
@@ -91,7 +91,7 @@
     ],
     "title": "Security update for tiff",
     "tracking": {
-      "current_release_date": "2026-11-03T21:49:08Z",
+      "current_release_date": "2026-12-15T10:29:00Z",
       "generator": {
         "date": "2026-07-10T17:54:44Z",
         "engine": {
@@ -131,10 +131,30 @@
           "date": "2026-11-03T21:49:08Z",
           "number": "6",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:35:31Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T16:49:30Z",
+          "number": "8",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-09T10:35:33Z",
+          "number": "9",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:29:00Z",
+          "number": "10",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "10"
     }
   },
   "product_tree": {
@@ -486,7 +506,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               },
@@ -1336,6 +1356,11 @@
           "category": "external",
           "summary": "SUSE Bug 1269779 for CVE-2026-12912",
           "url": "https://bugzilla.suse.com/1269779"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294013 for CVE-2026-12912",
+          "url": "https://bugzilla.suse.com/1294013"
         }
       ],
       "remediations": [
@@ -1927,6 +1952,16 @@
           "category": "external",
           "summary": "SUSE Bug 1283989 for CVE-2026-4775",
           "url": "https://bugzilla.suse.com/1283989"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1289730 for CVE-2026-4775",
+          "url": "https://bugzilla.suse.com/1289730"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294013 for CVE-2026-4775",
+          "url": "https://bugzilla.suse.com/1294013"
         }
       ],
       "remediations": [

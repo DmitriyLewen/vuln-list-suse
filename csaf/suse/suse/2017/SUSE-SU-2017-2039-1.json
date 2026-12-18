@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2017_2039-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2017/suse-su-2017_2039-1.json"
       },
       {
         "category": "self",
@@ -76,7 +76,7 @@
     ],
     "title": "Security update for hawk",
     "tracking": {
-      "current_release_date": "2026-09-20T12:29:41Z",
+      "current_release_date": "2026-12-06T08:38:38Z",
       "generator": {
         "date": "2017-08-03T14:47:50Z",
         "engine": {
@@ -96,10 +96,20 @@
           "date": "2026-09-20T12:29:41Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T12:11:21Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:38:38Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -115,7 +125,7 @@
                   "name": "hawk-templates-0:1.0.0+git.1448981395.15fb8b9-4.3.1.ppc64le",
                   "product_id": "hawk-templates-0:1.0.0+git.1448981395.15fb8b9-4.3.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:hawk:1.0.0+git.1448981395.15fb8b9:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:hawk:1.0.0\\+git.1448981395.15fb8b9:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/hawk-templates@1.0.0+git.1448981395.15fb8b9-4.3.1?arch=ppc64le\u0026upstream=hawk-0:1.0.0+git.1448981395.15fb8b9-4.3.1.src.rpm"
                   }
                 }
@@ -133,7 +143,7 @@
                   "name": "hawk-templates-0:1.0.0+git.1448981395.15fb8b9-4.3.1.s390x",
                   "product_id": "hawk-templates-0:1.0.0+git.1448981395.15fb8b9-4.3.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:hawk:1.0.0+git.1448981395.15fb8b9:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:hawk:1.0.0\\+git.1448981395.15fb8b9:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/hawk-templates@1.0.0+git.1448981395.15fb8b9-4.3.1?arch=s390x\u0026upstream=hawk-0:1.0.0+git.1448981395.15fb8b9-4.3.1.src.rpm"
                   }
                 }
@@ -151,7 +161,7 @@
                   "name": "hawk-templates-0:1.0.0+git.1448981395.15fb8b9-4.3.1.x86_64",
                   "product_id": "hawk-templates-0:1.0.0+git.1448981395.15fb8b9-4.3.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:hawk:1.0.0+git.1448981395.15fb8b9:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:hawk:1.0.0\\+git.1448981395.15fb8b9:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/hawk-templates@1.0.0+git.1448981395.15fb8b9-4.3.1?arch=x86_64\u0026upstream=hawk-0:1.0.0+git.1448981395.15fb8b9-4.3.1.src.rpm"
                   }
                 }

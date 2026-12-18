@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_23529-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_23529-1.json"
       },
       {
         "category": "self",
@@ -6061,7 +6061,7 @@
     ],
     "title": "Security update for the Linux Kernel",
     "tracking": {
-      "current_release_date": "2026-11-03T21:47:10Z",
+      "current_release_date": "2026-12-08T10:03:22Z",
       "generator": {
         "date": "2026-09-08T11:00:17Z",
         "engine": {
@@ -6131,10 +6131,30 @@
           "date": "2026-11-03T21:47:10Z",
           "number": "12",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-09T14:55:14Z",
+          "number": "13",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-27T10:08:15Z",
+          "number": "14",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-01T16:10:14Z",
+          "number": "15",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-08T10:03:22Z",
+          "number": "16",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "12"
+      "version": "16"
     }
   },
   "product_tree": {
@@ -62809,6 +62829,26 @@
           "category": "external",
           "summary": "SUSE Bug 1277850 for CVE-2026-68445",
           "url": "https://bugzilla.suse.com/1277850"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1292029 for CVE-2026-68445",
+          "url": "https://bugzilla.suse.com/1292029"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1292031 for CVE-2026-68445",
+          "url": "https://bugzilla.suse.com/1292031"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1292032 for CVE-2026-68445",
+          "url": "https://bugzilla.suse.com/1292032"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1292485 for CVE-2026-68445",
+          "url": "https://bugzilla.suse.com/1292485"
         }
       ],
       "remediations": [
@@ -71284,6 +71324,11 @@
           "category": "external",
           "summary": "SUSE Bug 1277399 for CVE-2026-74669",
           "url": "https://bugzilla.suse.com/1277399"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1293830 for CVE-2026-74669",
+          "url": "https://bugzilla.suse.com/1293830"
         }
       ],
       "remediations": [

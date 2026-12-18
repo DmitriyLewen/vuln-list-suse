@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2024_10110-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2024/opensuse-su-2024_10110-1.json"
       },
       {
         "category": "self",
@@ -66,7 +66,7 @@
     ],
     "title": "freerdp-2.0.0~git.1463131968.4e66df7-2.5 on GA media",
     "tracking": {
-      "current_release_date": "2026-09-20T19:52:28Z",
+      "current_release_date": "2026-12-06T16:24:59Z",
       "generator": {
         "date": "2024-06-15T00:00:00Z",
         "engine": {
@@ -86,10 +86,20 @@
           "date": "2026-09-20T19:52:28Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T19:02:48Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T16:24:59Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -105,7 +115,7 @@
                   "name": "freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.aarch64",
                   "product_id": "freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~git.1463131968.4e66df7:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~git.1463131968.4e66df7:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp@2.0.0~git.1463131968.4e66df7-2.5?arch=aarch64\u0026upstream=freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.src.rpm"
                   }
                 }
@@ -117,7 +127,7 @@
                   "name": "freerdp-devel-0:2.0.0~git.1463131968.4e66df7-2.5.aarch64",
                   "product_id": "freerdp-devel-0:2.0.0~git.1463131968.4e66df7-2.5.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~git.1463131968.4e66df7:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~git.1463131968.4e66df7:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-devel@2.0.0~git.1463131968.4e66df7-2.5?arch=aarch64\u0026upstream=freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.src.rpm"
                   }
                 }
@@ -129,7 +139,7 @@
                   "name": "libfreerdp2-0:2.0.0~git.1463131968.4e66df7-2.5.aarch64",
                   "product_id": "libfreerdp2-0:2.0.0~git.1463131968.4e66df7-2.5.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~git.1463131968.4e66df7:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~git.1463131968.4e66df7:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libfreerdp2@2.0.0~git.1463131968.4e66df7-2.5?arch=aarch64\u0026upstream=freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.src.rpm"
                   }
                 }
@@ -147,7 +157,7 @@
                   "name": "freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.ppc64le",
                   "product_id": "freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~git.1463131968.4e66df7:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~git.1463131968.4e66df7:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp@2.0.0~git.1463131968.4e66df7-2.5?arch=ppc64le\u0026upstream=freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.src.rpm"
                   }
                 }
@@ -159,7 +169,7 @@
                   "name": "freerdp-devel-0:2.0.0~git.1463131968.4e66df7-2.5.ppc64le",
                   "product_id": "freerdp-devel-0:2.0.0~git.1463131968.4e66df7-2.5.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~git.1463131968.4e66df7:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~git.1463131968.4e66df7:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-devel@2.0.0~git.1463131968.4e66df7-2.5?arch=ppc64le\u0026upstream=freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.src.rpm"
                   }
                 }
@@ -171,7 +181,7 @@
                   "name": "libfreerdp2-0:2.0.0~git.1463131968.4e66df7-2.5.ppc64le",
                   "product_id": "libfreerdp2-0:2.0.0~git.1463131968.4e66df7-2.5.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~git.1463131968.4e66df7:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~git.1463131968.4e66df7:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libfreerdp2@2.0.0~git.1463131968.4e66df7-2.5?arch=ppc64le\u0026upstream=freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.src.rpm"
                   }
                 }
@@ -189,7 +199,7 @@
                   "name": "freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.s390x",
                   "product_id": "freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~git.1463131968.4e66df7:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~git.1463131968.4e66df7:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp@2.0.0~git.1463131968.4e66df7-2.5?arch=s390x\u0026upstream=freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.src.rpm"
                   }
                 }
@@ -201,7 +211,7 @@
                   "name": "freerdp-devel-0:2.0.0~git.1463131968.4e66df7-2.5.s390x",
                   "product_id": "freerdp-devel-0:2.0.0~git.1463131968.4e66df7-2.5.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~git.1463131968.4e66df7:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~git.1463131968.4e66df7:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-devel@2.0.0~git.1463131968.4e66df7-2.5?arch=s390x\u0026upstream=freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.src.rpm"
                   }
                 }
@@ -213,7 +223,7 @@
                   "name": "libfreerdp2-0:2.0.0~git.1463131968.4e66df7-2.5.s390x",
                   "product_id": "libfreerdp2-0:2.0.0~git.1463131968.4e66df7-2.5.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~git.1463131968.4e66df7:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~git.1463131968.4e66df7:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libfreerdp2@2.0.0~git.1463131968.4e66df7-2.5?arch=s390x\u0026upstream=freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.src.rpm"
                   }
                 }
@@ -231,7 +241,7 @@
                   "name": "freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.x86_64",
                   "product_id": "freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~git.1463131968.4e66df7:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~git.1463131968.4e66df7:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp@2.0.0~git.1463131968.4e66df7-2.5?arch=x86_64\u0026upstream=freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.src.rpm"
                   }
                 }
@@ -243,7 +253,7 @@
                   "name": "freerdp-devel-0:2.0.0~git.1463131968.4e66df7-2.5.x86_64",
                   "product_id": "freerdp-devel-0:2.0.0~git.1463131968.4e66df7-2.5.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~git.1463131968.4e66df7:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~git.1463131968.4e66df7:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/freerdp-devel@2.0.0~git.1463131968.4e66df7-2.5?arch=x86_64\u0026upstream=freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.src.rpm"
                   }
                 }
@@ -255,7 +265,7 @@
                   "name": "libfreerdp2-0:2.0.0~git.1463131968.4e66df7-2.5.x86_64",
                   "product_id": "libfreerdp2-0:2.0.0~git.1463131968.4e66df7-2.5.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0~git.1463131968.4e66df7:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:freerdp:freerdp:2.0.0\\~git.1463131968.4e66df7:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libfreerdp2@2.0.0~git.1463131968.4e66df7-2.5?arch=x86_64\u0026upstream=freerdp-0:2.0.0~git.1463131968.4e66df7-2.5.src.rpm"
                   }
                 }

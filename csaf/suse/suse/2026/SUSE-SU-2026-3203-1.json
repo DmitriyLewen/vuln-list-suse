@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_3203-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_3203-1.json"
       },
       {
         "category": "self",
@@ -196,7 +196,7 @@
     ],
     "title": "Security update for kubevirt",
     "tracking": {
-      "current_release_date": "2026-09-17T16:34:40Z",
+      "current_release_date": "2026-12-15T10:31:59Z",
       "generator": {
         "date": "2026-07-23T13:33:49Z",
         "engine": {
@@ -226,10 +226,30 @@
           "date": "2026-09-17T16:34:40Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:40:15Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T16:52:05Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-11T10:43:37Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:31:59Z",
+          "number": "8",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -624,7 +644,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               }
@@ -1375,6 +1395,11 @@
           "category": "external",
           "summary": "SUSE Bug 1266474 for CVE-2026-39821",
           "url": "https://bugzilla.suse.com/1266474"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294616 for CVE-2026-39821",
+          "url": "https://bugzilla.suse.com/1294616"
         }
       ],
       "remediations": [

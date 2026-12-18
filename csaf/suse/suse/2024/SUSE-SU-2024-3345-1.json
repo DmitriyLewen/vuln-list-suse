@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2024_3345-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2024/suse-su-2024_3345-1.json"
       },
       {
         "category": "self",
@@ -76,7 +76,7 @@
     ],
     "title": "Security update for python-azure-identity",
     "tracking": {
-      "current_release_date": "2026-09-20T17:00:20Z",
+      "current_release_date": "2026-12-17T10:01:43Z",
       "generator": {
         "date": "2024-09-19T15:11:27Z",
         "engine": {
@@ -96,10 +96,30 @@
           "date": "2026-09-20T17:00:20Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T16:19:52Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T09:24:07Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-13T09:00:39Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-17T10:01:43Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -115,7 +135,7 @@
                   "name": "python311-azure-identity-0:1.15.0-150400.11.6.1.noarch",
                   "product_id": "python311-azure-identity-0:1.15.0-150400.11.6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:microsoft:azure_identity_sdk:1.15.0:* :*:*:*:python:*:*",
+                    "cpe": "cpe:2.3:a:microsoft:azure_identity_sdk:1.15.0:*:*:*:*:python:*:*",
                     "purl": "pkg:rpm/suse/python311-azure-identity@1.15.0-150400.11.6.1?arch=noarch\u0026upstream=python-azure-identity-0:1.15.0-150400.11.6.1.src.rpm"
                   }
                 }
@@ -210,7 +230,7 @@
                   "name": "Open Enterprise Server 23.4",
                   "product_id": "Open Enterprise Server 23.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:23.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:23.4"
                   }
                 }
               },
@@ -221,7 +241,7 @@
                   "name": "Open Enterprise Server 24.4",
                   "product_id": "Open Enterprise Server 24.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:24.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:24.4"
                   }
                 }
               },

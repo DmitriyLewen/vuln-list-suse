@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_11163-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_11163-1.json"
       },
       {
         "category": "self",
@@ -61,7 +61,7 @@
     ],
     "title": "libxreaderdocument3-4.6.5-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-10-28T17:56:35Z",
+      "current_release_date": "2026-12-15T10:57:05Z",
       "generator": {
         "date": "2026-06-30T00:00:00Z",
         "engine": {
@@ -96,10 +96,20 @@
           "date": "2026-10-28T17:56:35Z",
           "number": "5",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:31:36Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:57:05Z",
+          "number": "7",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -1450,6 +1460,11 @@
           "category": "external",
           "summary": "SUSE Bug 1288381 for CVE-2026-46529",
           "url": "https://bugzilla.suse.com/1288381"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1295883 for CVE-2026-46529",
+          "url": "https://bugzilla.suse.com/1295883"
         }
       ],
       "remediations": [

@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2016_1966-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2016/suse-su-2016_1966-1.json"
       },
       {
         "category": "self",
@@ -81,7 +81,7 @@
     ],
     "title": "Security update for several openstack-components",
     "tracking": {
-      "current_release_date": "2026-09-20T12:15:29Z",
+      "current_release_date": "2026-12-06T08:38:10Z",
       "generator": {
         "date": "2016-08-05T09:25:13Z",
         "engine": {
@@ -101,10 +101,20 @@
           "date": "2026-09-20T12:15:29Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T11:53:30Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:38:10Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -120,7 +130,7 @@
                   "name": "openstack-designate-0:1.0.3~a0~dev10-6.1.noarch",
                   "product_id": "openstack-designate-0:1.0.3~a0~dev10-6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:designate:1.0.3~a0~dev10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:designate:1.0.3\\~a0\\~dev10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-designate@1.0.3~a0~dev10-6.1?arch=noarch\u0026upstream=openstack-designate-0:1.0.3~a0~dev10-6.1.src.rpm"
                   }
                 }
@@ -132,7 +142,7 @@
                   "name": "openstack-designate-agent-0:1.0.3~a0~dev10-6.1.noarch",
                   "product_id": "openstack-designate-agent-0:1.0.3~a0~dev10-6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:designate:1.0.3~a0~dev10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:designate:1.0.3\\~a0\\~dev10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-designate-agent@1.0.3~a0~dev10-6.1?arch=noarch\u0026upstream=openstack-designate-0:1.0.3~a0~dev10-6.1.src.rpm"
                   }
                 }
@@ -144,7 +154,7 @@
                   "name": "openstack-designate-api-0:1.0.3~a0~dev10-6.1.noarch",
                   "product_id": "openstack-designate-api-0:1.0.3~a0~dev10-6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:designate:1.0.3~a0~dev10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:designate:1.0.3\\~a0\\~dev10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-designate-api@1.0.3~a0~dev10-6.1?arch=noarch\u0026upstream=openstack-designate-0:1.0.3~a0~dev10-6.1.src.rpm"
                   }
                 }
@@ -156,7 +166,7 @@
                   "name": "openstack-designate-central-0:1.0.3~a0~dev10-6.1.noarch",
                   "product_id": "openstack-designate-central-0:1.0.3~a0~dev10-6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:designate:1.0.3~a0~dev10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:designate:1.0.3\\~a0\\~dev10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-designate-central@1.0.3~a0~dev10-6.1?arch=noarch\u0026upstream=openstack-designate-0:1.0.3~a0~dev10-6.1.src.rpm"
                   }
                 }
@@ -179,7 +189,7 @@
                   "name": "openstack-designate-sink-0:1.0.3~a0~dev10-6.1.noarch",
                   "product_id": "openstack-designate-sink-0:1.0.3~a0~dev10-6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:designate:1.0.3~a0~dev10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:designate:1.0.3\\~a0\\~dev10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-designate-sink@1.0.3~a0~dev10-6.1?arch=noarch\u0026upstream=openstack-designate-0:1.0.3~a0~dev10-6.1.src.rpm"
                   }
                 }
@@ -238,7 +248,7 @@
                   "name": "openstack-neutron-vpn-agent-0:7.0.5~a0~dev3-6.1.noarch",
                   "product_id": "openstack-neutron-vpn-agent-0:7.0.5~a0~dev3-6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:7.0.5~a0~dev3:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:7.0.5\\~a0\\~dev3:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-vpn-agent@7.0.5~a0~dev3-6.1?arch=noarch\u0026upstream=openstack-neutron-0:7.0.5~a0~dev3-6.1.src.rpm"
                   }
                 }
@@ -349,7 +359,7 @@
                   "name": "openstack-trove-0:4.0.1~a0~dev19-8.1.noarch",
                   "product_id": "openstack-trove-0:4.0.1~a0~dev19-8.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:trove:4.0.1~a0~dev19:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:trove:4.0.1\\~a0\\~dev19:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-trove@4.0.1~a0~dev19-8.1?arch=noarch\u0026upstream=openstack-trove-0:4.0.1~a0~dev19-8.1.src.rpm"
                   }
                 }
@@ -361,7 +371,7 @@
                   "name": "openstack-trove-api-0:4.0.1~a0~dev19-8.1.noarch",
                   "product_id": "openstack-trove-api-0:4.0.1~a0~dev19-8.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:trove:4.0.1~a0~dev19:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:trove:4.0.1\\~a0\\~dev19:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-trove-api@4.0.1~a0~dev19-8.1?arch=noarch\u0026upstream=openstack-trove-0:4.0.1~a0~dev19-8.1.src.rpm"
                   }
                 }
@@ -373,7 +383,7 @@
                   "name": "openstack-trove-conductor-0:4.0.1~a0~dev19-8.1.noarch",
                   "product_id": "openstack-trove-conductor-0:4.0.1~a0~dev19-8.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:trove:4.0.1~a0~dev19:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:trove:4.0.1\\~a0\\~dev19:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-trove-conductor@4.0.1~a0~dev19-8.1?arch=noarch\u0026upstream=openstack-trove-0:4.0.1~a0~dev19-8.1.src.rpm"
                   }
                 }
@@ -396,7 +406,7 @@
                   "name": "openstack-trove-guestagent-0:4.0.1~a0~dev19-8.1.noarch",
                   "product_id": "openstack-trove-guestagent-0:4.0.1~a0~dev19-8.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:trove:4.0.1~a0~dev19:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:trove:4.0.1\\~a0\\~dev19:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-trove-guestagent@4.0.1~a0~dev19-8.1?arch=noarch\u0026upstream=openstack-trove-0:4.0.1~a0~dev19-8.1.src.rpm"
                   }
                 }
@@ -408,7 +418,7 @@
                   "name": "openstack-trove-taskmanager-0:4.0.1~a0~dev19-8.1.noarch",
                   "product_id": "openstack-trove-taskmanager-0:4.0.1~a0~dev19-8.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:trove:4.0.1~a0~dev19:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:trove:4.0.1\\~a0\\~dev19:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-trove-taskmanager@4.0.1~a0~dev19-8.1?arch=noarch\u0026upstream=openstack-trove-0:4.0.1~a0~dev19-8.1.src.rpm"
                   }
                 }
@@ -420,7 +430,7 @@
                   "name": "python-designate-0:1.0.3~a0~dev10-6.1.noarch",
                   "product_id": "python-designate-0:1.0.3~a0~dev10-6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:designate:1.0.3~a0~dev10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:designate:1.0.3\\~a0\\~dev10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-designate@1.0.3~a0~dev10-6.1?arch=noarch\u0026upstream=openstack-designate-0:1.0.3~a0~dev10-6.1.src.rpm"
                   }
                 }
@@ -477,7 +487,7 @@
                   "name": "python-trove-0:4.0.1~a0~dev19-8.1.noarch",
                   "product_id": "python-trove-0:4.0.1~a0~dev19-8.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:trove:4.0.1~a0~dev19:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:trove:4.0.1\\~a0\\~dev19:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-trove@4.0.1~a0~dev19-8.1?arch=noarch\u0026upstream=openstack-trove-0:4.0.1~a0~dev19-8.1.src.rpm"
                   }
                 }

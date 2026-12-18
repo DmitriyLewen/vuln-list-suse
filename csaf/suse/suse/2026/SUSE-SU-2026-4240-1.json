@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_4240-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_4240-1.json"
       },
       {
         "category": "self",
@@ -106,7 +106,7 @@
     ],
     "title": "Security update for gvfs",
     "tracking": {
-      "current_release_date": "2026-09-17T18:37:19Z",
+      "current_release_date": "2026-12-15T10:41:55Z",
       "generator": {
         "date": "2026-09-17T11:48:40Z",
         "engine": {
@@ -126,10 +126,25 @@
           "date": "2026-09-17T18:37:19Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:56:19Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T17:00:25Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:41:55Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -638,7 +653,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               },

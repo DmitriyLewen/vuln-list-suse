@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_4139-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_4139-1.json"
       },
       {
         "category": "self",
@@ -406,7 +406,7 @@
     ],
     "title": "Security update for dovecot23",
     "tracking": {
-      "current_release_date": "2026-09-29T08:20:58Z",
+      "current_release_date": "2026-12-15T10:41:01Z",
       "generator": {
         "date": "2026-09-14T07:22:32Z",
         "engine": {
@@ -426,10 +426,30 @@
           "date": "2026-09-29T08:20:58Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:54:40Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T16:59:44Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-14T10:35:32Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:41:01Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -1048,7 +1068,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               },
@@ -1158,7 +1178,7 @@
                   "name": "Open Enterprise Server 23.4",
                   "product_id": "Open Enterprise Server 23.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:23.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:23.4"
                   }
                 }
               },
@@ -1169,7 +1189,7 @@
                   "name": "Open Enterprise Server 24.4",
                   "product_id": "Open Enterprise Server 24.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:24.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:24.4"
                   }
                 }
               },
@@ -33833,6 +33853,11 @@
           "category": "external",
           "summary": "SUSE Bug 1276802 for CVE-2026-33604",
           "url": "https://bugzilla.suse.com/1276802"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1279837 for CVE-2026-33604",
+          "url": "https://bugzilla.suse.com/1279837"
         }
       ],
       "remediations": [
@@ -57931,6 +57956,11 @@
           "category": "external",
           "summary": "SUSE Bug 1276817 for CVE-2026-42007",
           "url": "https://bugzilla.suse.com/1276817"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1279837 for CVE-2026-42007",
+          "url": "https://bugzilla.suse.com/1279837"
         }
       ],
       "remediations": [

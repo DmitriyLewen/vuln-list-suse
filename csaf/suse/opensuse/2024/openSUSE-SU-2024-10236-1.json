@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2024_10236-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2024/opensuse-su-2024_10236-1.json"
       },
       {
         "category": "self",
@@ -61,7 +61,7 @@
     ],
     "title": "libevent-2_0-5-2.0.22-2.7 on GA media",
     "tracking": {
-      "current_release_date": "2026-09-20T19:54:59Z",
+      "current_release_date": "2026-11-15T19:05:29Z",
       "generator": {
         "date": "2024-06-15T00:00:00Z",
         "engine": {
@@ -81,10 +81,20 @@
           "date": "2026-09-20T19:54:59Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-08T17:07:24Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T19:05:29Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -425,6 +435,11 @@
           "category": "external",
           "summary": "CVE-2014-6272",
           "url": "https://www.suse.com/security/cve/CVE-2014-6272"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1041410 for CVE-2014-6272",
+          "url": "https://bugzilla.suse.com/1041410"
         },
         {
           "category": "external",

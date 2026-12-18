@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_3330-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_3330-1.json"
       },
       {
         "category": "self",
@@ -136,7 +136,7 @@
     ],
     "title": "Security update for libssh",
     "tracking": {
-      "current_release_date": "2026-09-17T16:36:03Z",
+      "current_release_date": "2026-12-15T10:32:41Z",
       "generator": {
         "date": "2026-07-28T09:36:03Z",
         "engine": {
@@ -166,10 +166,35 @@
           "date": "2026-09-17T16:36:03Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:41:36Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-26T16:33:53Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T16:52:39Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-05T10:08:20Z",
+          "number": "8",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:32:41Z",
+          "number": "9",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -468,7 +493,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               },
@@ -2703,6 +2728,16 @@
           "category": "external",
           "summary": "SUSE Bug 1272167 for CVE-2026-59846",
           "url": "https://bugzilla.suse.com/1272167"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1284327 for CVE-2026-59846",
+          "url": "https://bugzilla.suse.com/1284327"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1291914 for CVE-2026-59846",
+          "url": "https://bugzilla.suse.com/1291914"
         }
       ],
       "remediations": [

@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2020_2065-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2020/suse-su-2020_2065-1.json"
       },
       {
         "category": "self",
@@ -76,7 +76,7 @@
     ],
     "title": "Security update for samba",
     "tracking": {
-      "current_release_date": "2026-09-20T13:35:27Z",
+      "current_release_date": "2026-12-06T08:43:17Z",
       "generator": {
         "date": "2020-07-29T09:09:34Z",
         "engine": {
@@ -96,10 +96,20 @@
           "date": "2026-09-20T13:35:27Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T13:29:27Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:43:17Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -115,7 +125,7 @@
                   "name": "ctdb-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "ctdb-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -127,7 +137,7 @@
                   "name": "ctdb-pcp-pmda-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "ctdb-pcp-pmda-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb-pcp-pmda@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -150,7 +160,7 @@
                   "name": "libdcerpc-binding0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libdcerpc-binding0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-binding0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -162,7 +172,7 @@
                   "name": "libdcerpc-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libdcerpc-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -174,7 +184,7 @@
                   "name": "libdcerpc-samr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libdcerpc-samr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-samr-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -186,7 +196,7 @@
                   "name": "libdcerpc-samr0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libdcerpc-samr0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-samr0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -198,7 +208,7 @@
                   "name": "libdcerpc0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libdcerpc0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -210,7 +220,7 @@
                   "name": "libndr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libndr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -222,7 +232,7 @@
                   "name": "libndr-krb5pac-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libndr-krb5pac-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-krb5pac-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -234,7 +244,7 @@
                   "name": "libndr-krb5pac0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libndr-krb5pac0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-krb5pac0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -246,7 +256,7 @@
                   "name": "libndr-nbt-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libndr-nbt-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-nbt-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -258,7 +268,7 @@
                   "name": "libndr-nbt0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libndr-nbt0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-nbt0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -270,7 +280,7 @@
                   "name": "libndr-standard-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libndr-standard-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-standard-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -282,7 +292,7 @@
                   "name": "libndr-standard0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libndr-standard0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-standard0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -294,7 +304,7 @@
                   "name": "libndr0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libndr0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -306,7 +316,7 @@
                   "name": "libnetapi-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libnetapi-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libnetapi-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -318,7 +328,7 @@
                   "name": "libnetapi0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libnetapi0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libnetapi0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -330,7 +340,7 @@
                   "name": "libsamba-credentials-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsamba-credentials-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-credentials-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -342,7 +352,7 @@
                   "name": "libsamba-credentials0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsamba-credentials0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-credentials0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -354,7 +364,7 @@
                   "name": "libsamba-errors-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsamba-errors-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-errors-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -366,7 +376,7 @@
                   "name": "libsamba-errors0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsamba-errors0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-errors0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -378,7 +388,7 @@
                   "name": "libsamba-hostconfig-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsamba-hostconfig-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-hostconfig-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -390,7 +400,7 @@
                   "name": "libsamba-hostconfig0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsamba-hostconfig0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-hostconfig0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -402,7 +412,7 @@
                   "name": "libsamba-passdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsamba-passdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-passdb-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -414,7 +424,7 @@
                   "name": "libsamba-passdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsamba-passdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-passdb0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -426,7 +436,7 @@
                   "name": "libsamba-policy-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsamba-policy-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -438,7 +448,7 @@
                   "name": "libsamba-policy0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsamba-policy0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -450,7 +460,7 @@
                   "name": "libsamba-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsamba-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-util-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -462,7 +472,7 @@
                   "name": "libsamba-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsamba-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-util0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -474,7 +484,7 @@
                   "name": "libsamdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsamdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamdb-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -486,7 +496,7 @@
                   "name": "libsamdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsamdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamdb0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -498,7 +508,7 @@
                   "name": "libsmbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsmbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbclient-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -510,7 +520,7 @@
                   "name": "libsmbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsmbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbclient0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -522,7 +532,7 @@
                   "name": "libsmbconf-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsmbconf-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbconf-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -534,7 +544,7 @@
                   "name": "libsmbconf0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsmbconf0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbconf0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -546,7 +556,7 @@
                   "name": "libsmbldap-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsmbldap-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbldap-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -558,7 +568,7 @@
                   "name": "libsmbldap2-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libsmbldap2-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbldap2@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -570,7 +580,7 @@
                   "name": "libtevent-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libtevent-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtevent-util-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -582,7 +592,7 @@
                   "name": "libtevent-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libtevent-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtevent-util0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -594,7 +604,7 @@
                   "name": "libwbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libwbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwbclient-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -606,7 +616,7 @@
                   "name": "libwbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "libwbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwbclient0@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -618,7 +628,7 @@
                   "name": "samba-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "samba-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -630,7 +640,7 @@
                   "name": "samba-ceph-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "samba-ceph-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ceph@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -642,7 +652,7 @@
                   "name": "samba-client-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "samba-client-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -654,7 +664,7 @@
                   "name": "samba-core-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "samba-core-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-core-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -666,7 +676,7 @@
                   "name": "samba-libs-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "samba-libs-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -678,7 +688,7 @@
                   "name": "samba-python-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "samba-python-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-python@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -690,7 +700,7 @@
                   "name": "samba-test-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "samba-test-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-test@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -702,7 +712,7 @@
                   "name": "samba-winbind-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_id": "samba-winbind-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -929,7 +939,7 @@
                   "name": "samba-client-64bit-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64_ilp32",
                   "product_id": "samba-client-64bit-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64_ilp32",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client-64bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64_ilp32\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -941,7 +951,7 @@
                   "name": "samba-libs-64bit-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64_ilp32",
                   "product_id": "samba-libs-64bit-0:4.7.11+git.240.76c9942a99f-4.43.1.aarch64_ilp32",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs-64bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=aarch64_ilp32\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -970,7 +980,7 @@
                   "name": "ctdb-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "ctdb-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -982,7 +992,7 @@
                   "name": "ctdb-pcp-pmda-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "ctdb-pcp-pmda-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb-pcp-pmda@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1005,7 +1015,7 @@
                   "name": "libdcerpc-binding0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libdcerpc-binding0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-binding0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1017,7 +1027,7 @@
                   "name": "libdcerpc-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libdcerpc-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1029,7 +1039,7 @@
                   "name": "libdcerpc-samr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libdcerpc-samr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-samr-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1041,7 +1051,7 @@
                   "name": "libdcerpc-samr0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libdcerpc-samr0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-samr0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1053,7 +1063,7 @@
                   "name": "libdcerpc0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libdcerpc0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1065,7 +1075,7 @@
                   "name": "libndr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libndr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1077,7 +1087,7 @@
                   "name": "libndr-krb5pac-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libndr-krb5pac-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-krb5pac-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1089,7 +1099,7 @@
                   "name": "libndr-krb5pac0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libndr-krb5pac0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-krb5pac0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1101,7 +1111,7 @@
                   "name": "libndr-nbt-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libndr-nbt-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-nbt-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1113,7 +1123,7 @@
                   "name": "libndr-nbt0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libndr-nbt0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-nbt0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1125,7 +1135,7 @@
                   "name": "libndr-standard-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libndr-standard-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-standard-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1137,7 +1147,7 @@
                   "name": "libndr-standard0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libndr-standard0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-standard0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1149,7 +1159,7 @@
                   "name": "libndr0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libndr0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1161,7 +1171,7 @@
                   "name": "libnetapi-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libnetapi-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libnetapi-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1173,7 +1183,7 @@
                   "name": "libnetapi0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libnetapi0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libnetapi0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1185,7 +1195,7 @@
                   "name": "libsamba-credentials-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsamba-credentials-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-credentials-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1197,7 +1207,7 @@
                   "name": "libsamba-credentials0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsamba-credentials0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-credentials0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1209,7 +1219,7 @@
                   "name": "libsamba-errors-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsamba-errors-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-errors-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1221,7 +1231,7 @@
                   "name": "libsamba-errors0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsamba-errors0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-errors0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1233,7 +1243,7 @@
                   "name": "libsamba-hostconfig-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsamba-hostconfig-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-hostconfig-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1245,7 +1255,7 @@
                   "name": "libsamba-hostconfig0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsamba-hostconfig0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-hostconfig0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1257,7 +1267,7 @@
                   "name": "libsamba-passdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsamba-passdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-passdb-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1269,7 +1279,7 @@
                   "name": "libsamba-passdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsamba-passdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-passdb0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1281,7 +1291,7 @@
                   "name": "libsamba-policy-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsamba-policy-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1293,7 +1303,7 @@
                   "name": "libsamba-policy0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsamba-policy0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1305,7 +1315,7 @@
                   "name": "libsamba-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsamba-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-util-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1317,7 +1327,7 @@
                   "name": "libsamba-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsamba-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-util0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1329,7 +1339,7 @@
                   "name": "libsamdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsamdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamdb-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1341,7 +1351,7 @@
                   "name": "libsamdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsamdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamdb0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1353,7 +1363,7 @@
                   "name": "libsmbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsmbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbclient-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1365,7 +1375,7 @@
                   "name": "libsmbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsmbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbclient0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1377,7 +1387,7 @@
                   "name": "libsmbconf-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsmbconf-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbconf-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1389,7 +1399,7 @@
                   "name": "libsmbconf0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsmbconf0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbconf0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1401,7 +1411,7 @@
                   "name": "libsmbldap-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsmbldap-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbldap-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1413,7 +1423,7 @@
                   "name": "libsmbldap2-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libsmbldap2-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbldap2@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1425,7 +1435,7 @@
                   "name": "libtevent-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libtevent-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtevent-util-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1437,7 +1447,7 @@
                   "name": "libtevent-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libtevent-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtevent-util0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1449,7 +1459,7 @@
                   "name": "libwbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libwbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwbclient-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1461,7 +1471,7 @@
                   "name": "libwbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "libwbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwbclient0@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1473,7 +1483,7 @@
                   "name": "samba-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "samba-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1485,7 +1495,7 @@
                   "name": "samba-client-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "samba-client-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1497,7 +1507,7 @@
                   "name": "samba-core-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "samba-core-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-core-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1509,7 +1519,7 @@
                   "name": "samba-libs-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "samba-libs-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1521,7 +1531,7 @@
                   "name": "samba-python-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "samba-python-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-python@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1533,7 +1543,7 @@
                   "name": "samba-test-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "samba-test-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-test@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1545,7 +1555,7 @@
                   "name": "samba-winbind-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_id": "samba-winbind-0:4.7.11+git.240.76c9942a99f-4.43.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind@4.7.11+git.240.76c9942a99f-4.43.1?arch=i586\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1563,7 +1573,7 @@
                   "name": "samba-doc-0:4.7.11+git.240.76c9942a99f-4.43.1.noarch",
                   "product_id": "samba-doc-0:4.7.11+git.240.76c9942a99f-4.43.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-doc@4.7.11+git.240.76c9942a99f-4.43.1?arch=noarch\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1581,7 +1591,7 @@
                   "name": "ctdb-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "ctdb-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1593,7 +1603,7 @@
                   "name": "ctdb-pcp-pmda-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "ctdb-pcp-pmda-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb-pcp-pmda@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1616,7 +1626,7 @@
                   "name": "libdcerpc-binding0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libdcerpc-binding0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-binding0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1628,7 +1638,7 @@
                   "name": "libdcerpc-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libdcerpc-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1640,7 +1650,7 @@
                   "name": "libdcerpc-samr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libdcerpc-samr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-samr-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1652,7 +1662,7 @@
                   "name": "libdcerpc-samr0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libdcerpc-samr0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-samr0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1664,7 +1674,7 @@
                   "name": "libdcerpc0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libdcerpc0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1676,7 +1686,7 @@
                   "name": "libndr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libndr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1688,7 +1698,7 @@
                   "name": "libndr-krb5pac-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libndr-krb5pac-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-krb5pac-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1700,7 +1710,7 @@
                   "name": "libndr-krb5pac0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libndr-krb5pac0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-krb5pac0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1712,7 +1722,7 @@
                   "name": "libndr-nbt-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libndr-nbt-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-nbt-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1724,7 +1734,7 @@
                   "name": "libndr-nbt0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libndr-nbt0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-nbt0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1736,7 +1746,7 @@
                   "name": "libndr-standard-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libndr-standard-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-standard-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1748,7 +1758,7 @@
                   "name": "libndr-standard0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libndr-standard0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-standard0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1760,7 +1770,7 @@
                   "name": "libndr0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libndr0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1772,7 +1782,7 @@
                   "name": "libnetapi-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libnetapi-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libnetapi-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1784,7 +1794,7 @@
                   "name": "libnetapi0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libnetapi0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libnetapi0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1796,7 +1806,7 @@
                   "name": "libsamba-credentials-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsamba-credentials-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-credentials-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1808,7 +1818,7 @@
                   "name": "libsamba-credentials0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsamba-credentials0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-credentials0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1820,7 +1830,7 @@
                   "name": "libsamba-errors-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsamba-errors-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-errors-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1832,7 +1842,7 @@
                   "name": "libsamba-errors0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsamba-errors0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-errors0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1844,7 +1854,7 @@
                   "name": "libsamba-hostconfig-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsamba-hostconfig-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-hostconfig-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1856,7 +1866,7 @@
                   "name": "libsamba-hostconfig0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsamba-hostconfig0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-hostconfig0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1868,7 +1878,7 @@
                   "name": "libsamba-passdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsamba-passdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-passdb-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1880,7 +1890,7 @@
                   "name": "libsamba-passdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsamba-passdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-passdb0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1892,7 +1902,7 @@
                   "name": "libsamba-policy-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsamba-policy-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1904,7 +1914,7 @@
                   "name": "libsamba-policy0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsamba-policy0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1916,7 +1926,7 @@
                   "name": "libsamba-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsamba-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-util-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1928,7 +1938,7 @@
                   "name": "libsamba-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsamba-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-util0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1940,7 +1950,7 @@
                   "name": "libsamdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsamdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamdb-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1952,7 +1962,7 @@
                   "name": "libsamdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsamdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamdb0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1964,7 +1974,7 @@
                   "name": "libsmbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsmbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbclient-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1976,7 +1986,7 @@
                   "name": "libsmbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsmbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbclient0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -1988,7 +1998,7 @@
                   "name": "libsmbconf-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsmbconf-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbconf-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2000,7 +2010,7 @@
                   "name": "libsmbconf0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsmbconf0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbconf0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2012,7 +2022,7 @@
                   "name": "libsmbldap-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsmbldap-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbldap-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2024,7 +2034,7 @@
                   "name": "libsmbldap2-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libsmbldap2-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbldap2@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2036,7 +2046,7 @@
                   "name": "libtevent-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libtevent-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtevent-util-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2048,7 +2058,7 @@
                   "name": "libtevent-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libtevent-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtevent-util0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2060,7 +2070,7 @@
                   "name": "libwbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libwbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwbclient-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2072,7 +2082,7 @@
                   "name": "libwbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "libwbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwbclient0@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2084,7 +2094,7 @@
                   "name": "samba-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "samba-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2096,7 +2106,7 @@
                   "name": "samba-client-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "samba-client-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2108,7 +2118,7 @@
                   "name": "samba-core-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "samba-core-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-core-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2120,7 +2130,7 @@
                   "name": "samba-libs-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "samba-libs-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2132,7 +2142,7 @@
                   "name": "samba-python-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "samba-python-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-python@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2144,7 +2154,7 @@
                   "name": "samba-test-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "samba-test-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-test@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2156,7 +2166,7 @@
                   "name": "samba-winbind-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_id": "samba-winbind-0:4.7.11+git.240.76c9942a99f-4.43.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind@4.7.11+git.240.76c9942a99f-4.43.1?arch=ppc64le\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2174,7 +2184,7 @@
                   "name": "ctdb-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "ctdb-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2186,7 +2196,7 @@
                   "name": "ctdb-pcp-pmda-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "ctdb-pcp-pmda-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb-pcp-pmda@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2209,7 +2219,7 @@
                   "name": "libdcerpc-binding0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libdcerpc-binding0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-binding0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2221,7 +2231,7 @@
                   "name": "libdcerpc-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libdcerpc-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2233,7 +2243,7 @@
                   "name": "libdcerpc-samr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libdcerpc-samr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-samr-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2245,7 +2255,7 @@
                   "name": "libdcerpc-samr0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libdcerpc-samr0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-samr0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2257,7 +2267,7 @@
                   "name": "libdcerpc0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libdcerpc0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2269,7 +2279,7 @@
                   "name": "libndr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libndr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2281,7 +2291,7 @@
                   "name": "libndr-krb5pac-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libndr-krb5pac-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-krb5pac-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2293,7 +2303,7 @@
                   "name": "libndr-krb5pac0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libndr-krb5pac0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-krb5pac0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2305,7 +2315,7 @@
                   "name": "libndr-nbt-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libndr-nbt-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-nbt-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2317,7 +2327,7 @@
                   "name": "libndr-nbt0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libndr-nbt0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-nbt0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2329,7 +2339,7 @@
                   "name": "libndr-standard-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libndr-standard-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-standard-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2341,7 +2351,7 @@
                   "name": "libndr-standard0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libndr-standard0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-standard0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2353,7 +2363,7 @@
                   "name": "libndr0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libndr0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2365,7 +2375,7 @@
                   "name": "libnetapi-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libnetapi-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libnetapi-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2377,7 +2387,7 @@
                   "name": "libnetapi0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libnetapi0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libnetapi0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2389,7 +2399,7 @@
                   "name": "libsamba-credentials-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsamba-credentials-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-credentials-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2401,7 +2411,7 @@
                   "name": "libsamba-credentials0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsamba-credentials0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-credentials0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2413,7 +2423,7 @@
                   "name": "libsamba-errors-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsamba-errors-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-errors-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2425,7 +2435,7 @@
                   "name": "libsamba-errors0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsamba-errors0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-errors0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2437,7 +2447,7 @@
                   "name": "libsamba-hostconfig-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsamba-hostconfig-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-hostconfig-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2449,7 +2459,7 @@
                   "name": "libsamba-hostconfig0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsamba-hostconfig0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-hostconfig0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2461,7 +2471,7 @@
                   "name": "libsamba-passdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsamba-passdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-passdb-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2473,7 +2483,7 @@
                   "name": "libsamba-passdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsamba-passdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-passdb0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2485,7 +2495,7 @@
                   "name": "libsamba-policy-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsamba-policy-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2497,7 +2507,7 @@
                   "name": "libsamba-policy0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsamba-policy0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2509,7 +2519,7 @@
                   "name": "libsamba-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsamba-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-util-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2521,7 +2531,7 @@
                   "name": "libsamba-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsamba-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-util0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2533,7 +2543,7 @@
                   "name": "libsamdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsamdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamdb-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2545,7 +2555,7 @@
                   "name": "libsamdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsamdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamdb0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2557,7 +2567,7 @@
                   "name": "libsmbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsmbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbclient-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2569,7 +2579,7 @@
                   "name": "libsmbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsmbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbclient0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2581,7 +2591,7 @@
                   "name": "libsmbconf-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsmbconf-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbconf-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2593,7 +2603,7 @@
                   "name": "libsmbconf0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsmbconf0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbconf0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2605,7 +2615,7 @@
                   "name": "libsmbldap-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsmbldap-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbldap-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2617,7 +2627,7 @@
                   "name": "libsmbldap2-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libsmbldap2-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbldap2@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2629,7 +2639,7 @@
                   "name": "libtevent-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libtevent-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtevent-util-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2641,7 +2651,7 @@
                   "name": "libtevent-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libtevent-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtevent-util0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2653,7 +2663,7 @@
                   "name": "libwbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libwbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwbclient-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2665,7 +2675,7 @@
                   "name": "libwbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "libwbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwbclient0@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2677,7 +2687,7 @@
                   "name": "samba-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "samba-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2689,7 +2699,7 @@
                   "name": "samba-client-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "samba-client-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2701,7 +2711,7 @@
                   "name": "samba-core-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "samba-core-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-core-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2713,7 +2723,7 @@
                   "name": "samba-libs-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "samba-libs-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2725,7 +2735,7 @@
                   "name": "samba-python-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "samba-python-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-python@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2737,7 +2747,7 @@
                   "name": "samba-test-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "samba-test-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-test@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2749,7 +2759,7 @@
                   "name": "samba-winbind-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_id": "samba-winbind-0:4.7.11+git.240.76c9942a99f-4.43.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind@4.7.11+git.240.76c9942a99f-4.43.1?arch=s390x\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2767,7 +2777,7 @@
                   "name": "ctdb-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "ctdb-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:ctdb_project:ctdb:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2779,7 +2789,7 @@
                   "name": "ctdb-pcp-pmda-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "ctdb-pcp-pmda-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ctdb-pcp-pmda@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2802,7 +2812,7 @@
                   "name": "libdcerpc-binding0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libdcerpc-binding0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-binding0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2814,7 +2824,7 @@
                   "name": "libdcerpc-binding0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libdcerpc-binding0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-binding0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2826,7 +2836,7 @@
                   "name": "libdcerpc-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libdcerpc-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2838,7 +2848,7 @@
                   "name": "libdcerpc-samr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libdcerpc-samr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-samr-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2850,7 +2860,7 @@
                   "name": "libdcerpc-samr0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libdcerpc-samr0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc-samr0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2873,7 +2883,7 @@
                   "name": "libdcerpc0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libdcerpc0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2885,7 +2895,7 @@
                   "name": "libdcerpc0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libdcerpc0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libdcerpc0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2897,7 +2907,7 @@
                   "name": "libndr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libndr-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2909,7 +2919,7 @@
                   "name": "libndr-krb5pac-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libndr-krb5pac-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-krb5pac-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2921,7 +2931,7 @@
                   "name": "libndr-krb5pac0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libndr-krb5pac0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-krb5pac0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2933,7 +2943,7 @@
                   "name": "libndr-krb5pac0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libndr-krb5pac0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-krb5pac0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2945,7 +2955,7 @@
                   "name": "libndr-nbt-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libndr-nbt-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-nbt-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2957,7 +2967,7 @@
                   "name": "libndr-nbt0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libndr-nbt0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-nbt0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2969,7 +2979,7 @@
                   "name": "libndr-nbt0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libndr-nbt0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-nbt0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2981,7 +2991,7 @@
                   "name": "libndr-standard-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libndr-standard-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-standard-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -2993,7 +3003,7 @@
                   "name": "libndr-standard0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libndr-standard0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-standard0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3005,7 +3015,7 @@
                   "name": "libndr-standard0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libndr-standard0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr-standard0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3017,7 +3027,7 @@
                   "name": "libndr0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libndr0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3029,7 +3039,7 @@
                   "name": "libndr0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libndr0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libndr0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3041,7 +3051,7 @@
                   "name": "libnetapi-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libnetapi-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libnetapi-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3053,7 +3063,7 @@
                   "name": "libnetapi0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libnetapi0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libnetapi0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3065,7 +3075,7 @@
                   "name": "libnetapi0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libnetapi0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libnetapi0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3077,7 +3087,7 @@
                   "name": "libsamba-credentials-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-credentials-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-credentials-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3089,7 +3099,7 @@
                   "name": "libsamba-credentials0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-credentials0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-credentials0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3101,7 +3111,7 @@
                   "name": "libsamba-credentials0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-credentials0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-credentials0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3113,7 +3123,7 @@
                   "name": "libsamba-errors-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-errors-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-errors-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3125,7 +3135,7 @@
                   "name": "libsamba-errors0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-errors0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-errors0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3137,7 +3147,7 @@
                   "name": "libsamba-errors0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-errors0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-errors0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3149,7 +3159,7 @@
                   "name": "libsamba-hostconfig-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-hostconfig-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-hostconfig-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3161,7 +3171,7 @@
                   "name": "libsamba-hostconfig0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-hostconfig0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-hostconfig0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3173,7 +3183,7 @@
                   "name": "libsamba-hostconfig0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-hostconfig0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-hostconfig0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3185,7 +3195,7 @@
                   "name": "libsamba-passdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-passdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-passdb-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3197,7 +3207,7 @@
                   "name": "libsamba-passdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-passdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-passdb0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3209,7 +3219,7 @@
                   "name": "libsamba-passdb0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-passdb0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-passdb0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3221,7 +3231,7 @@
                   "name": "libsamba-policy-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-policy-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3233,7 +3243,7 @@
                   "name": "libsamba-policy0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-policy0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-policy0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3245,7 +3255,7 @@
                   "name": "libsamba-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-util-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3257,7 +3267,7 @@
                   "name": "libsamba-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-util0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3269,7 +3279,7 @@
                   "name": "libsamba-util0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamba-util0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamba-util0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3281,7 +3291,7 @@
                   "name": "libsamdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamdb-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamdb-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3293,7 +3303,7 @@
                   "name": "libsamdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamdb0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamdb0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3305,7 +3315,7 @@
                   "name": "libsamdb0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsamdb0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsamdb0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3317,7 +3327,7 @@
                   "name": "libsmbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsmbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbclient-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3329,7 +3339,7 @@
                   "name": "libsmbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsmbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbclient0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3341,7 +3351,7 @@
                   "name": "libsmbclient0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsmbclient0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbclient0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3353,7 +3363,7 @@
                   "name": "libsmbconf-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsmbconf-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbconf-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3365,7 +3375,7 @@
                   "name": "libsmbconf0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsmbconf0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbconf0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3377,7 +3387,7 @@
                   "name": "libsmbconf0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsmbconf0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbconf0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3389,7 +3399,7 @@
                   "name": "libsmbldap-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsmbldap-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbldap-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3401,7 +3411,7 @@
                   "name": "libsmbldap2-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsmbldap2-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbldap2@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3413,7 +3423,7 @@
                   "name": "libsmbldap2-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libsmbldap2-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsmbldap2-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3425,7 +3435,7 @@
                   "name": "libtevent-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libtevent-util-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtevent-util-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3437,7 +3447,7 @@
                   "name": "libtevent-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libtevent-util0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtevent-util0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3449,7 +3459,7 @@
                   "name": "libtevent-util0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libtevent-util0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libtevent-util0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3461,7 +3471,7 @@
                   "name": "libwbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libwbclient-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwbclient-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3473,7 +3483,7 @@
                   "name": "libwbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libwbclient0-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwbclient0@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3485,7 +3495,7 @@
                   "name": "libwbclient0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "libwbclient0-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libwbclient0-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3497,7 +3507,7 @@
                   "name": "samba-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "samba-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3509,7 +3519,7 @@
                   "name": "samba-ceph-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "samba-ceph-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-ceph@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3521,7 +3531,7 @@
                   "name": "samba-client-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "samba-client-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3533,7 +3543,7 @@
                   "name": "samba-client-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "samba-client-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-client-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3545,7 +3555,7 @@
                   "name": "samba-core-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "samba-core-devel-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-core-devel@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3557,7 +3567,7 @@
                   "name": "samba-libs-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "samba-libs-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3569,7 +3579,7 @@
                   "name": "samba-libs-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "samba-libs-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-libs-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3581,7 +3591,7 @@
                   "name": "samba-python-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "samba-python-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-python@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3593,7 +3603,7 @@
                   "name": "samba-test-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "samba-test-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-test@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3605,7 +3615,7 @@
                   "name": "samba-winbind-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "samba-winbind-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }
@@ -3617,7 +3627,7 @@
                   "name": "samba-winbind-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_id": "samba-winbind-32bit-0:4.7.11+git.240.76c9942a99f-4.43.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:samba:samba:4.7.11+git.240.76c9942a99f:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:samba:samba:4.7.11\\+git.240.76c9942a99f:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/samba-winbind-32bit@4.7.11+git.240.76c9942a99f-4.43.1?arch=x86_64\u0026upstream=samba-0:4.7.11+git.240.76c9942a99f-4.43.1.src.rpm"
                   }
                 }

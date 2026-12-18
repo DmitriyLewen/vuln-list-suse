@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2023_2982-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2023/suse-su-2023_2982-1.json"
       },
       {
         "category": "self",
@@ -131,7 +131,7 @@
     ],
     "title": "Security update for libqt5-qtbase",
     "tracking": {
-      "current_release_date": "2026-09-20T15:13:13Z",
+      "current_release_date": "2026-12-17T09:49:23Z",
       "generator": {
         "date": "2023-07-26T08:00:21Z",
         "engine": {
@@ -151,10 +151,25 @@
           "date": "2026-09-20T15:13:13Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T15:21:09Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T09:06:59Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-17T09:49:23Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -170,7 +185,7 @@
                   "name": "libQt5Bootstrap-devel-static-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Bootstrap-devel-static-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Bootstrap-devel-static@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -182,7 +197,7 @@
                   "name": "libQt5Concurrent-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Concurrent-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Concurrent-devel@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -194,7 +209,7 @@
                   "name": "libQt5Concurrent5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Concurrent5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Concurrent5@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -206,7 +221,7 @@
                   "name": "libQt5Core-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Core-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Core-devel@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -218,7 +233,7 @@
                   "name": "libQt5Core5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Core5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Core5@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -230,7 +245,7 @@
                   "name": "libQt5DBus-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5DBus-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5DBus-devel@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -242,7 +257,7 @@
                   "name": "libQt5DBus5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5DBus5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5DBus5@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -254,7 +269,7 @@
                   "name": "libQt5Gui-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Gui-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Gui-devel@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -266,7 +281,7 @@
                   "name": "libQt5Gui5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Gui5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Gui5@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -278,7 +293,7 @@
                   "name": "libQt5KmsSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5KmsSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5KmsSupport-devel-static@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -290,7 +305,7 @@
                   "name": "libQt5Network-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Network-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Network-devel@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -302,7 +317,7 @@
                   "name": "libQt5Network5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Network5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Network5@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -314,7 +329,7 @@
                   "name": "libQt5OpenGL-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5OpenGL-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGL-devel@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -326,7 +341,7 @@
                   "name": "libQt5OpenGL5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5OpenGL5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGL5@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -338,7 +353,7 @@
                   "name": "libQt5OpenGLExtensions-devel-static-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5OpenGLExtensions-devel-static-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGLExtensions-devel-static@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -350,7 +365,7 @@
                   "name": "libQt5PlatformHeaders-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5PlatformHeaders-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PlatformHeaders-devel@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -362,7 +377,7 @@
                   "name": "libQt5PlatformSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5PlatformSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PlatformSupport-devel-static@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -374,7 +389,7 @@
                   "name": "libQt5PrintSupport-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5PrintSupport-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PrintSupport-devel@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -386,7 +401,7 @@
                   "name": "libQt5PrintSupport5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5PrintSupport5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PrintSupport5@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -398,7 +413,7 @@
                   "name": "libQt5Sql-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Sql-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql-devel@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -410,7 +425,7 @@
                   "name": "libQt5Sql5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Sql5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -422,7 +437,7 @@
                   "name": "libQt5Sql5-mysql-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Sql5-mysql-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-mysql@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -434,7 +449,7 @@
                   "name": "libQt5Sql5-postgresql-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Sql5-postgresql-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-postgresql@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -446,7 +461,7 @@
                   "name": "libQt5Sql5-sqlite-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Sql5-sqlite-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-sqlite@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -458,7 +473,7 @@
                   "name": "libQt5Sql5-unixODBC-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Sql5-unixODBC-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-unixODBC@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -470,7 +485,7 @@
                   "name": "libQt5Test-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Test-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Test-devel@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -482,7 +497,7 @@
                   "name": "libQt5Test5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Test5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Test5@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -494,7 +509,7 @@
                   "name": "libQt5Widgets-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Widgets-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Widgets-devel@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -506,7 +521,7 @@
                   "name": "libQt5Widgets5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Widgets5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Widgets5@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -518,7 +533,7 @@
                   "name": "libQt5Xml-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Xml-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Xml-devel@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -530,7 +545,7 @@
                   "name": "libQt5Xml5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libQt5Xml5-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Xml5@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -542,7 +557,7 @@
                   "name": "libqt5-qtbase-common-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libqt5-qtbase-common-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-common-devel@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -554,7 +569,7 @@
                   "name": "libqt5-qtbase-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libqt5-qtbase-devel-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-devel@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -566,7 +581,7 @@
                   "name": "libqt5-qtbase-examples-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libqt5-qtbase-examples-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-examples@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -578,7 +593,7 @@
                   "name": "libqt5-qtbase-platformtheme-gtk3-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libqt5-qtbase-platformtheme-gtk3-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-platformtheme-gtk3@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -590,7 +605,7 @@
                   "name": "libqt5-qtbase-platformtheme-xdgdesktopportal-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_id": "libqt5-qtbase-platformtheme-xdgdesktopportal-0:5.15.2+kde294-150400.6.6.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-platformtheme-xdgdesktopportal@5.15.2+kde294-150400.6.6.1?arch=aarch64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -944,7 +959,7 @@
                   "name": "libQt5Bootstrap-devel-static-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Bootstrap-devel-static-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Bootstrap-devel-static@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -956,7 +971,7 @@
                   "name": "libQt5Concurrent-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Concurrent-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Concurrent-devel@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -968,7 +983,7 @@
                   "name": "libQt5Concurrent5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Concurrent5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Concurrent5@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -980,7 +995,7 @@
                   "name": "libQt5Core-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Core-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Core-devel@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -992,7 +1007,7 @@
                   "name": "libQt5Core5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Core5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Core5@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1004,7 +1019,7 @@
                   "name": "libQt5DBus-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5DBus-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5DBus-devel@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1016,7 +1031,7 @@
                   "name": "libQt5DBus5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5DBus5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5DBus5@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1028,7 +1043,7 @@
                   "name": "libQt5Gui-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Gui-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Gui-devel@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1040,7 +1055,7 @@
                   "name": "libQt5Gui5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Gui5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Gui5@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1052,7 +1067,7 @@
                   "name": "libQt5KmsSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5KmsSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5KmsSupport-devel-static@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1064,7 +1079,7 @@
                   "name": "libQt5Network-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Network-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Network-devel@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1076,7 +1091,7 @@
                   "name": "libQt5Network5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Network5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Network5@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1088,7 +1103,7 @@
                   "name": "libQt5OpenGL-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5OpenGL-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGL-devel@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1100,7 +1115,7 @@
                   "name": "libQt5OpenGL5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5OpenGL5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGL5@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1112,7 +1127,7 @@
                   "name": "libQt5OpenGLExtensions-devel-static-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5OpenGLExtensions-devel-static-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGLExtensions-devel-static@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1124,7 +1139,7 @@
                   "name": "libQt5PlatformHeaders-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5PlatformHeaders-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PlatformHeaders-devel@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1136,7 +1151,7 @@
                   "name": "libQt5PlatformSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5PlatformSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PlatformSupport-devel-static@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1148,7 +1163,7 @@
                   "name": "libQt5PrintSupport-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5PrintSupport-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PrintSupport-devel@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1160,7 +1175,7 @@
                   "name": "libQt5PrintSupport5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5PrintSupport5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PrintSupport5@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1172,7 +1187,7 @@
                   "name": "libQt5Sql-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Sql-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql-devel@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1184,7 +1199,7 @@
                   "name": "libQt5Sql5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Sql5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1196,7 +1211,7 @@
                   "name": "libQt5Sql5-mysql-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Sql5-mysql-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-mysql@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1208,7 +1223,7 @@
                   "name": "libQt5Sql5-postgresql-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Sql5-postgresql-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-postgresql@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1220,7 +1235,7 @@
                   "name": "libQt5Sql5-sqlite-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Sql5-sqlite-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-sqlite@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1232,7 +1247,7 @@
                   "name": "libQt5Sql5-unixODBC-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Sql5-unixODBC-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-unixODBC@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1244,7 +1259,7 @@
                   "name": "libQt5Test-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Test-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Test-devel@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1256,7 +1271,7 @@
                   "name": "libQt5Test5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Test5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Test5@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1268,7 +1283,7 @@
                   "name": "libQt5Widgets-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Widgets-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Widgets-devel@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1280,7 +1295,7 @@
                   "name": "libQt5Widgets5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Widgets5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Widgets5@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1292,7 +1307,7 @@
                   "name": "libQt5Xml-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Xml-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Xml-devel@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1304,7 +1319,7 @@
                   "name": "libQt5Xml5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libQt5Xml5-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Xml5@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1316,7 +1331,7 @@
                   "name": "libqt5-qtbase-common-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libqt5-qtbase-common-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-common-devel@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1328,7 +1343,7 @@
                   "name": "libqt5-qtbase-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libqt5-qtbase-devel-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-devel@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1340,7 +1355,7 @@
                   "name": "libqt5-qtbase-examples-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libqt5-qtbase-examples-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-examples@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1352,7 +1367,7 @@
                   "name": "libqt5-qtbase-platformtheme-gtk3-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libqt5-qtbase-platformtheme-gtk3-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-platformtheme-gtk3@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1364,7 +1379,7 @@
                   "name": "libqt5-qtbase-platformtheme-xdgdesktopportal-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_id": "libqt5-qtbase-platformtheme-xdgdesktopportal-0:5.15.2+kde294-150400.6.6.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-platformtheme-xdgdesktopportal@5.15.2+kde294-150400.6.6.1?arch=i586\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1382,7 +1397,7 @@
                   "name": "libQt5Core-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_id": "libQt5Core-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Core-private-headers-devel@5.15.2+kde294-150400.6.6.1?arch=noarch\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1394,7 +1409,7 @@
                   "name": "libQt5DBus-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_id": "libQt5DBus-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5DBus-private-headers-devel@5.15.2+kde294-150400.6.6.1?arch=noarch\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1406,7 +1421,7 @@
                   "name": "libQt5Gui-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_id": "libQt5Gui-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Gui-private-headers-devel@5.15.2+kde294-150400.6.6.1?arch=noarch\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1418,7 +1433,7 @@
                   "name": "libQt5KmsSupport-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_id": "libQt5KmsSupport-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5KmsSupport-private-headers-devel@5.15.2+kde294-150400.6.6.1?arch=noarch\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1430,7 +1445,7 @@
                   "name": "libQt5Network-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_id": "libQt5Network-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Network-private-headers-devel@5.15.2+kde294-150400.6.6.1?arch=noarch\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1442,7 +1457,7 @@
                   "name": "libQt5OpenGL-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_id": "libQt5OpenGL-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGL-private-headers-devel@5.15.2+kde294-150400.6.6.1?arch=noarch\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1454,7 +1469,7 @@
                   "name": "libQt5PlatformSupport-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_id": "libQt5PlatformSupport-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PlatformSupport-private-headers-devel@5.15.2+kde294-150400.6.6.1?arch=noarch\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1466,7 +1481,7 @@
                   "name": "libQt5PrintSupport-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_id": "libQt5PrintSupport-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PrintSupport-private-headers-devel@5.15.2+kde294-150400.6.6.1?arch=noarch\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1478,7 +1493,7 @@
                   "name": "libQt5Sql-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_id": "libQt5Sql-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql-private-headers-devel@5.15.2+kde294-150400.6.6.1?arch=noarch\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1490,7 +1505,7 @@
                   "name": "libQt5Test-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_id": "libQt5Test-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Test-private-headers-devel@5.15.2+kde294-150400.6.6.1?arch=noarch\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1502,7 +1517,7 @@
                   "name": "libQt5Widgets-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_id": "libQt5Widgets-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Widgets-private-headers-devel@5.15.2+kde294-150400.6.6.1?arch=noarch\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1514,7 +1529,7 @@
                   "name": "libqt5-qtbase-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_id": "libqt5-qtbase-private-headers-devel-0:5.15.2+kde294-150400.6.6.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-private-headers-devel@5.15.2+kde294-150400.6.6.1?arch=noarch\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1532,7 +1547,7 @@
                   "name": "libQt5Bootstrap-devel-static-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Bootstrap-devel-static-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Bootstrap-devel-static@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1544,7 +1559,7 @@
                   "name": "libQt5Concurrent-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Concurrent-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Concurrent-devel@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1556,7 +1571,7 @@
                   "name": "libQt5Concurrent5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Concurrent5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Concurrent5@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1568,7 +1583,7 @@
                   "name": "libQt5Core-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Core-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Core-devel@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1580,7 +1595,7 @@
                   "name": "libQt5Core5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Core5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Core5@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1592,7 +1607,7 @@
                   "name": "libQt5DBus-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5DBus-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5DBus-devel@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1604,7 +1619,7 @@
                   "name": "libQt5DBus5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5DBus5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5DBus5@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1616,7 +1631,7 @@
                   "name": "libQt5Gui-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Gui-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Gui-devel@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1628,7 +1643,7 @@
                   "name": "libQt5Gui5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Gui5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Gui5@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1640,7 +1655,7 @@
                   "name": "libQt5KmsSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5KmsSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5KmsSupport-devel-static@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1652,7 +1667,7 @@
                   "name": "libQt5Network-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Network-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Network-devel@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1664,7 +1679,7 @@
                   "name": "libQt5Network5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Network5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Network5@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1676,7 +1691,7 @@
                   "name": "libQt5OpenGL-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5OpenGL-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGL-devel@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1688,7 +1703,7 @@
                   "name": "libQt5OpenGL5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5OpenGL5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGL5@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1700,7 +1715,7 @@
                   "name": "libQt5OpenGLExtensions-devel-static-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5OpenGLExtensions-devel-static-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGLExtensions-devel-static@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1712,7 +1727,7 @@
                   "name": "libQt5PlatformHeaders-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5PlatformHeaders-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PlatformHeaders-devel@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1724,7 +1739,7 @@
                   "name": "libQt5PlatformSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5PlatformSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PlatformSupport-devel-static@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1736,7 +1751,7 @@
                   "name": "libQt5PrintSupport-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5PrintSupport-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PrintSupport-devel@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1748,7 +1763,7 @@
                   "name": "libQt5PrintSupport5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5PrintSupport5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PrintSupport5@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1760,7 +1775,7 @@
                   "name": "libQt5Sql-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Sql-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql-devel@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1772,7 +1787,7 @@
                   "name": "libQt5Sql5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Sql5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1784,7 +1799,7 @@
                   "name": "libQt5Sql5-mysql-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Sql5-mysql-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-mysql@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1796,7 +1811,7 @@
                   "name": "libQt5Sql5-postgresql-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Sql5-postgresql-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-postgresql@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1808,7 +1823,7 @@
                   "name": "libQt5Sql5-sqlite-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Sql5-sqlite-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-sqlite@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1820,7 +1835,7 @@
                   "name": "libQt5Sql5-unixODBC-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Sql5-unixODBC-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-unixODBC@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1832,7 +1847,7 @@
                   "name": "libQt5Test-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Test-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Test-devel@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1844,7 +1859,7 @@
                   "name": "libQt5Test5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Test5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Test5@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1856,7 +1871,7 @@
                   "name": "libQt5Widgets-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Widgets-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Widgets-devel@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1868,7 +1883,7 @@
                   "name": "libQt5Widgets5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Widgets5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Widgets5@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1880,7 +1895,7 @@
                   "name": "libQt5Xml-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Xml-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Xml-devel@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1892,7 +1907,7 @@
                   "name": "libQt5Xml5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libQt5Xml5-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Xml5@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1904,7 +1919,7 @@
                   "name": "libqt5-qtbase-common-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libqt5-qtbase-common-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-common-devel@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1916,7 +1931,7 @@
                   "name": "libqt5-qtbase-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libqt5-qtbase-devel-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-devel@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1928,7 +1943,7 @@
                   "name": "libqt5-qtbase-examples-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libqt5-qtbase-examples-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-examples@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1940,7 +1955,7 @@
                   "name": "libqt5-qtbase-platformtheme-gtk3-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libqt5-qtbase-platformtheme-gtk3-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-platformtheme-gtk3@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1952,7 +1967,7 @@
                   "name": "libqt5-qtbase-platformtheme-xdgdesktopportal-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_id": "libqt5-qtbase-platformtheme-xdgdesktopportal-0:5.15.2+kde294-150400.6.6.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-platformtheme-xdgdesktopportal@5.15.2+kde294-150400.6.6.1?arch=ppc64le\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1970,7 +1985,7 @@
                   "name": "libQt5Bootstrap-devel-static-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Bootstrap-devel-static-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Bootstrap-devel-static@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1982,7 +1997,7 @@
                   "name": "libQt5Concurrent-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Concurrent-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Concurrent-devel@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -1994,7 +2009,7 @@
                   "name": "libQt5Concurrent5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Concurrent5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Concurrent5@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2006,7 +2021,7 @@
                   "name": "libQt5Core-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Core-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Core-devel@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2018,7 +2033,7 @@
                   "name": "libQt5Core5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Core5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Core5@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2030,7 +2045,7 @@
                   "name": "libQt5DBus-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5DBus-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5DBus-devel@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2042,7 +2057,7 @@
                   "name": "libQt5DBus5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5DBus5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5DBus5@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2054,7 +2069,7 @@
                   "name": "libQt5Gui-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Gui-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Gui-devel@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2066,7 +2081,7 @@
                   "name": "libQt5Gui5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Gui5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Gui5@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2078,7 +2093,7 @@
                   "name": "libQt5KmsSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5KmsSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5KmsSupport-devel-static@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2090,7 +2105,7 @@
                   "name": "libQt5Network-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Network-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Network-devel@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2102,7 +2117,7 @@
                   "name": "libQt5Network5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Network5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Network5@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2114,7 +2129,7 @@
                   "name": "libQt5OpenGL-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5OpenGL-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGL-devel@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2126,7 +2141,7 @@
                   "name": "libQt5OpenGL5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5OpenGL5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGL5@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2138,7 +2153,7 @@
                   "name": "libQt5OpenGLExtensions-devel-static-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5OpenGLExtensions-devel-static-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGLExtensions-devel-static@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2150,7 +2165,7 @@
                   "name": "libQt5PlatformHeaders-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5PlatformHeaders-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PlatformHeaders-devel@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2162,7 +2177,7 @@
                   "name": "libQt5PlatformSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5PlatformSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PlatformSupport-devel-static@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2174,7 +2189,7 @@
                   "name": "libQt5PrintSupport-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5PrintSupport-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PrintSupport-devel@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2186,7 +2201,7 @@
                   "name": "libQt5PrintSupport5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5PrintSupport5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PrintSupport5@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2198,7 +2213,7 @@
                   "name": "libQt5Sql-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Sql-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql-devel@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2210,7 +2225,7 @@
                   "name": "libQt5Sql5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Sql5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2222,7 +2237,7 @@
                   "name": "libQt5Sql5-mysql-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Sql5-mysql-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-mysql@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2234,7 +2249,7 @@
                   "name": "libQt5Sql5-postgresql-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Sql5-postgresql-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-postgresql@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2246,7 +2261,7 @@
                   "name": "libQt5Sql5-sqlite-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Sql5-sqlite-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-sqlite@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2258,7 +2273,7 @@
                   "name": "libQt5Sql5-unixODBC-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Sql5-unixODBC-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-unixODBC@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2270,7 +2285,7 @@
                   "name": "libQt5Test-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Test-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Test-devel@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2282,7 +2297,7 @@
                   "name": "libQt5Test5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Test5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Test5@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2294,7 +2309,7 @@
                   "name": "libQt5Widgets-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Widgets-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Widgets-devel@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2306,7 +2321,7 @@
                   "name": "libQt5Widgets5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Widgets5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Widgets5@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2318,7 +2333,7 @@
                   "name": "libQt5Xml-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Xml-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Xml-devel@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2330,7 +2345,7 @@
                   "name": "libQt5Xml5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libQt5Xml5-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Xml5@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2342,7 +2357,7 @@
                   "name": "libqt5-qtbase-common-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libqt5-qtbase-common-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-common-devel@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2354,7 +2369,7 @@
                   "name": "libqt5-qtbase-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libqt5-qtbase-devel-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-devel@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2366,7 +2381,7 @@
                   "name": "libqt5-qtbase-examples-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libqt5-qtbase-examples-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-examples@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2378,7 +2393,7 @@
                   "name": "libqt5-qtbase-platformtheme-gtk3-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libqt5-qtbase-platformtheme-gtk3-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-platformtheme-gtk3@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2390,7 +2405,7 @@
                   "name": "libqt5-qtbase-platformtheme-xdgdesktopportal-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_id": "libqt5-qtbase-platformtheme-xdgdesktopportal-0:5.15.2+kde294-150400.6.6.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-platformtheme-xdgdesktopportal@5.15.2+kde294-150400.6.6.1?arch=s390x\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2408,7 +2423,7 @@
                   "name": "libQt5Bootstrap-devel-static-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Bootstrap-devel-static-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Bootstrap-devel-static@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2420,7 +2435,7 @@
                   "name": "libQt5Bootstrap-devel-static-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Bootstrap-devel-static-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Bootstrap-devel-static-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2432,7 +2447,7 @@
                   "name": "libQt5Concurrent-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Concurrent-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Concurrent-devel@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2444,7 +2459,7 @@
                   "name": "libQt5Concurrent-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Concurrent-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Concurrent-devel-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2456,7 +2471,7 @@
                   "name": "libQt5Concurrent5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Concurrent5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Concurrent5@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2468,7 +2483,7 @@
                   "name": "libQt5Concurrent5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Concurrent5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Concurrent5-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2480,7 +2495,7 @@
                   "name": "libQt5Core-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Core-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Core-devel@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2492,7 +2507,7 @@
                   "name": "libQt5Core-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Core-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Core-devel-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2504,7 +2519,7 @@
                   "name": "libQt5Core5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Core5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Core5@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2516,7 +2531,7 @@
                   "name": "libQt5Core5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Core5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Core5-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2528,7 +2543,7 @@
                   "name": "libQt5DBus-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5DBus-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5DBus-devel@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2540,7 +2555,7 @@
                   "name": "libQt5DBus-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5DBus-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5DBus-devel-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2552,7 +2567,7 @@
                   "name": "libQt5DBus5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5DBus5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5DBus5@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2564,7 +2579,7 @@
                   "name": "libQt5DBus5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5DBus5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5DBus5-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2576,7 +2591,7 @@
                   "name": "libQt5Gui-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Gui-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Gui-devel@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2588,7 +2603,7 @@
                   "name": "libQt5Gui-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Gui-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Gui-devel-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2600,7 +2615,7 @@
                   "name": "libQt5Gui5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Gui5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Gui5@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2612,7 +2627,7 @@
                   "name": "libQt5Gui5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Gui5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Gui5-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2624,7 +2639,7 @@
                   "name": "libQt5KmsSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5KmsSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5KmsSupport-devel-static@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2636,7 +2651,7 @@
                   "name": "libQt5Network-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Network-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Network-devel@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2648,7 +2663,7 @@
                   "name": "libQt5Network-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Network-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Network-devel-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2660,7 +2675,7 @@
                   "name": "libQt5Network5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Network5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Network5@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2672,7 +2687,7 @@
                   "name": "libQt5Network5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Network5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Network5-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2684,7 +2699,7 @@
                   "name": "libQt5OpenGL-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5OpenGL-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGL-devel@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2696,7 +2711,7 @@
                   "name": "libQt5OpenGL-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5OpenGL-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGL-devel-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2708,7 +2723,7 @@
                   "name": "libQt5OpenGL5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5OpenGL5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGL5@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2720,7 +2735,7 @@
                   "name": "libQt5OpenGL5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5OpenGL5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGL5-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2732,7 +2747,7 @@
                   "name": "libQt5OpenGLExtensions-devel-static-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5OpenGLExtensions-devel-static-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGLExtensions-devel-static@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2744,7 +2759,7 @@
                   "name": "libQt5OpenGLExtensions-devel-static-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5OpenGLExtensions-devel-static-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5OpenGLExtensions-devel-static-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2756,7 +2771,7 @@
                   "name": "libQt5PlatformHeaders-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5PlatformHeaders-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PlatformHeaders-devel@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2768,7 +2783,7 @@
                   "name": "libQt5PlatformSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5PlatformSupport-devel-static-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PlatformSupport-devel-static@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2780,7 +2795,7 @@
                   "name": "libQt5PlatformSupport-devel-static-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5PlatformSupport-devel-static-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PlatformSupport-devel-static-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2792,7 +2807,7 @@
                   "name": "libQt5PrintSupport-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5PrintSupport-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PrintSupport-devel@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2804,7 +2819,7 @@
                   "name": "libQt5PrintSupport-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5PrintSupport-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PrintSupport-devel-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2816,7 +2831,7 @@
                   "name": "libQt5PrintSupport5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5PrintSupport5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PrintSupport5@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2828,7 +2843,7 @@
                   "name": "libQt5PrintSupport5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5PrintSupport5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5PrintSupport5-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2840,7 +2855,7 @@
                   "name": "libQt5Sql-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Sql-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql-devel@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2852,7 +2867,7 @@
                   "name": "libQt5Sql-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Sql-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql-devel-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2864,7 +2879,7 @@
                   "name": "libQt5Sql5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Sql5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2876,7 +2891,7 @@
                   "name": "libQt5Sql5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Sql5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2888,7 +2903,7 @@
                   "name": "libQt5Sql5-mysql-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Sql5-mysql-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-mysql@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2900,7 +2915,7 @@
                   "name": "libQt5Sql5-mysql-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Sql5-mysql-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-mysql-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2912,7 +2927,7 @@
                   "name": "libQt5Sql5-postgresql-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Sql5-postgresql-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-postgresql@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2924,7 +2939,7 @@
                   "name": "libQt5Sql5-postgresql-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Sql5-postgresql-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-postgresql-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2936,7 +2951,7 @@
                   "name": "libQt5Sql5-sqlite-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Sql5-sqlite-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-sqlite@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2948,7 +2963,7 @@
                   "name": "libQt5Sql5-sqlite-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Sql5-sqlite-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-sqlite-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2960,7 +2975,7 @@
                   "name": "libQt5Sql5-unixODBC-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Sql5-unixODBC-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-unixODBC@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2972,7 +2987,7 @@
                   "name": "libQt5Sql5-unixODBC-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Sql5-unixODBC-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Sql5-unixODBC-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2984,7 +2999,7 @@
                   "name": "libQt5Test-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Test-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Test-devel@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -2996,7 +3011,7 @@
                   "name": "libQt5Test-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Test-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Test-devel-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3008,7 +3023,7 @@
                   "name": "libQt5Test5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Test5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Test5@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3020,7 +3035,7 @@
                   "name": "libQt5Test5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Test5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Test5-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3032,7 +3047,7 @@
                   "name": "libQt5Widgets-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Widgets-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Widgets-devel@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3044,7 +3059,7 @@
                   "name": "libQt5Widgets-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Widgets-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Widgets-devel-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3056,7 +3071,7 @@
                   "name": "libQt5Widgets5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Widgets5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Widgets5@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3068,7 +3083,7 @@
                   "name": "libQt5Widgets5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Widgets5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Widgets5-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3080,7 +3095,7 @@
                   "name": "libQt5Xml-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Xml-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Xml-devel@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3092,7 +3107,7 @@
                   "name": "libQt5Xml-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Xml-devel-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Xml-devel-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3104,7 +3119,7 @@
                   "name": "libQt5Xml5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Xml5-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Xml5@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3116,7 +3131,7 @@
                   "name": "libQt5Xml5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libQt5Xml5-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libQt5Xml5-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3128,7 +3143,7 @@
                   "name": "libqt5-qtbase-common-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libqt5-qtbase-common-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-common-devel@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3140,7 +3155,7 @@
                   "name": "libqt5-qtbase-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libqt5-qtbase-devel-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-devel@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3152,7 +3167,7 @@
                   "name": "libqt5-qtbase-examples-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libqt5-qtbase-examples-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-examples@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3164,7 +3179,7 @@
                   "name": "libqt5-qtbase-examples-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libqt5-qtbase-examples-32bit-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-examples-32bit@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3176,7 +3191,7 @@
                   "name": "libqt5-qtbase-platformtheme-gtk3-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libqt5-qtbase-platformtheme-gtk3-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-platformtheme-gtk3@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3188,7 +3203,7 @@
                   "name": "libqt5-qtbase-platformtheme-xdgdesktopportal-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_id": "libqt5-qtbase-platformtheme-xdgdesktopportal-0:5.15.2+kde294-150400.6.6.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:qt:qt:5.15.2+kde294:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:qt:qt:5.15.2\\+kde294:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libqt5-qtbase-platformtheme-xdgdesktopportal@5.15.2+kde294-150400.6.6.1?arch=x86_64\u0026upstream=libqt5-qtbase-0:5.15.2+kde294-150400.6.6.1.src.rpm"
                   }
                 }
@@ -3294,7 +3309,7 @@
                   "name": "Open Enterprise Server 23.4",
                   "product_id": "Open Enterprise Server 23.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:23.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:23.4"
                   }
                 }
               },
@@ -3305,7 +3320,7 @@
                   "name": "Open Enterprise Server 24.4",
                   "product_id": "Open Enterprise Server 24.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:24.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:24.4"
                   }
                 }
               },

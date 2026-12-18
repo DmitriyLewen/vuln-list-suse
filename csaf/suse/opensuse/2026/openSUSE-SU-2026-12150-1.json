@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_12150-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12150-1.json"
       },
       {
         "category": "self",
@@ -171,7 +171,7 @@
     ],
     "title": "curl-8.23.0-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-10-31T17:18:05Z",
+      "current_release_date": "2026-12-09T20:00:00Z",
       "generator": {
         "date": "2026-10-16T00:00:00Z",
         "engine": {
@@ -206,10 +206,25 @@
           "date": "2026-10-31T17:18:05Z",
           "number": "5",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:51:48Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-13T19:20:40Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-09T20:00:00Z",
+          "number": "8",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -3391,6 +3406,11 @@
           "category": "external",
           "summary": "SUSE Bug 1285018 for CVE-2026-92386",
           "url": "https://bugzilla.suse.com/1285018"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294320 for CVE-2026-92386",
+          "url": "https://bugzilla.suse.com/1294320"
         }
       ],
       "remediations": [
@@ -4735,6 +4755,11 @@
           "category": "external",
           "summary": "SUSE Bug 1285010 for CVE-2026-94266",
           "url": "https://bugzilla.suse.com/1285010"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1289483 for CVE-2026-94266",
+          "url": "https://bugzilla.suse.com/1289483"
         }
       ],
       "remediations": [

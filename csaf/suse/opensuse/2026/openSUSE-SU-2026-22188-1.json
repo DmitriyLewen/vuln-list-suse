@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_22188-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22188-1.json"
       },
       {
         "category": "self",
@@ -136,7 +136,7 @@
     ],
     "title": "Security update for python-pypdf",
     "tracking": {
-      "current_release_date": "2026-11-03T21:54:24Z",
+      "current_release_date": "2026-11-10T16:05:02Z",
       "generator": {
         "date": "2026-10-26T15:02:57Z",
         "engine": {
@@ -161,10 +161,25 @@
           "date": "2026-11-03T21:54:24Z",
           "number": "3",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-06T11:28:06Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-06T18:15:15Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T16:05:02Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -374,6 +389,19 @@
           ]
         }
       ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 3.3,
+            "baseSeverity": "LOW",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
+            "version": "3.1"
+          },
+          "products": [
+            "openSUSE Leap 16.0:python313-pypdf-0:6.19.0-bp160.2.1.noarch"
+          ]
+        }
+      ],
       "threats": [
         {
           "category": "impact",
@@ -420,6 +448,19 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "openSUSE Leap 16.0:python313-pypdf-0:6.19.0-bp160.2.1.noarch"
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 3.3,
+            "baseSeverity": "LOW",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
+            "version": "3.1"
+          },
+          "products": [
             "openSUSE Leap 16.0:python313-pypdf-0:6.19.0-bp160.2.1.noarch"
           ]
         }
@@ -474,6 +515,19 @@
           ]
         }
       ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 3.3,
+            "baseSeverity": "LOW",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
+            "version": "3.1"
+          },
+          "products": [
+            "openSUSE Leap 16.0:python313-pypdf-0:6.19.0-bp160.2.1.noarch"
+          ]
+        }
+      ],
       "threats": [
         {
           "category": "impact",
@@ -520,6 +574,19 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "openSUSE Leap 16.0:python313-pypdf-0:6.19.0-bp160.2.1.noarch"
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 4.3,
+            "baseSeverity": "MEDIUM",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
+            "version": "3.1"
+          },
+          "products": [
             "openSUSE Leap 16.0:python313-pypdf-0:6.19.0-bp160.2.1.noarch"
           ]
         }

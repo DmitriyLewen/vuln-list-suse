@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_2886-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_2886-1.json"
       },
       {
         "category": "self",
@@ -76,7 +76,7 @@
     ],
     "title": "Security update for libslirp",
     "tracking": {
-      "current_release_date": "2026-09-17T16:29:59Z",
+      "current_release_date": "2026-12-02T09:53:38Z",
       "generator": {
         "date": "2026-07-13T10:09:11Z",
         "engine": {
@@ -106,10 +106,20 @@
           "date": "2026-09-17T16:29:59Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:35:49Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T09:53:38Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -125,7 +135,7 @@
                   "name": "libslirp-devel-0:4.7.0+44-150300.18.1.aarch64",
                   "product_id": "libslirp-devel-0:4.7.0+44-150300.18.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0+44:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0\\+44:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libslirp-devel@4.7.0+44-150300.18.1?arch=aarch64\u0026upstream=libslirp-0:4.7.0+44-150300.18.1.src.rpm"
                   }
                 }
@@ -137,7 +147,7 @@
                   "name": "libslirp0-0:4.7.0+44-150300.18.1.aarch64",
                   "product_id": "libslirp0-0:4.7.0+44-150300.18.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0+44:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0\\+44:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libslirp0@4.7.0+44-150300.18.1?arch=aarch64\u0026upstream=libslirp-0:4.7.0+44-150300.18.1.src.rpm"
                   }
                 }
@@ -155,7 +165,7 @@
                   "name": "libslirp-devel-0:4.7.0+44-150300.18.1.i586",
                   "product_id": "libslirp-devel-0:4.7.0+44-150300.18.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0+44:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0\\+44:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libslirp-devel@4.7.0+44-150300.18.1?arch=i586\u0026upstream=libslirp-0:4.7.0+44-150300.18.1.src.rpm"
                   }
                 }
@@ -167,7 +177,7 @@
                   "name": "libslirp0-0:4.7.0+44-150300.18.1.i586",
                   "product_id": "libslirp0-0:4.7.0+44-150300.18.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0+44:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0\\+44:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libslirp0@4.7.0+44-150300.18.1?arch=i586\u0026upstream=libslirp-0:4.7.0+44-150300.18.1.src.rpm"
                   }
                 }
@@ -185,7 +195,7 @@
                   "name": "libslirp-devel-0:4.7.0+44-150300.18.1.ppc64le",
                   "product_id": "libslirp-devel-0:4.7.0+44-150300.18.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0+44:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0\\+44:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libslirp-devel@4.7.0+44-150300.18.1?arch=ppc64le\u0026upstream=libslirp-0:4.7.0+44-150300.18.1.src.rpm"
                   }
                 }
@@ -197,7 +207,7 @@
                   "name": "libslirp0-0:4.7.0+44-150300.18.1.ppc64le",
                   "product_id": "libslirp0-0:4.7.0+44-150300.18.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0+44:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0\\+44:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libslirp0@4.7.0+44-150300.18.1?arch=ppc64le\u0026upstream=libslirp-0:4.7.0+44-150300.18.1.src.rpm"
                   }
                 }
@@ -215,7 +225,7 @@
                   "name": "libslirp-devel-0:4.7.0+44-150300.18.1.s390x",
                   "product_id": "libslirp-devel-0:4.7.0+44-150300.18.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0+44:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0\\+44:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libslirp-devel@4.7.0+44-150300.18.1?arch=s390x\u0026upstream=libslirp-0:4.7.0+44-150300.18.1.src.rpm"
                   }
                 }
@@ -227,7 +237,7 @@
                   "name": "libslirp0-0:4.7.0+44-150300.18.1.s390x",
                   "product_id": "libslirp0-0:4.7.0+44-150300.18.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0+44:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0\\+44:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libslirp0@4.7.0+44-150300.18.1?arch=s390x\u0026upstream=libslirp-0:4.7.0+44-150300.18.1.src.rpm"
                   }
                 }
@@ -245,7 +255,7 @@
                   "name": "libslirp-devel-0:4.7.0+44-150300.18.1.x86_64",
                   "product_id": "libslirp-devel-0:4.7.0+44-150300.18.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0+44:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0\\+44:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libslirp-devel@4.7.0+44-150300.18.1?arch=x86_64\u0026upstream=libslirp-0:4.7.0+44-150300.18.1.src.rpm"
                   }
                 }
@@ -257,7 +267,7 @@
                   "name": "libslirp0-0:4.7.0+44-150300.18.1.x86_64",
                   "product_id": "libslirp0-0:4.7.0+44-150300.18.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0+44:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:libslirp_project:libslirp:4.7.0\\+44:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libslirp0@4.7.0+44-150300.18.1?arch=x86_64\u0026upstream=libslirp-0:4.7.0+44-150300.18.1.src.rpm"
                   }
                 }

@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_0018-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_0018-1.json"
       },
       {
         "category": "self",
@@ -96,7 +96,7 @@
     ],
     "title": "Security update for glib2",
     "tracking": {
-      "current_release_date": "2026-09-17T14:42:00Z",
+      "current_release_date": "2026-12-15T10:08:15Z",
       "generator": {
         "date": "2026-01-05T10:52:26Z",
         "engine": {
@@ -126,10 +126,30 @@
           "date": "2026-09-17T14:42:00Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-05T18:32:08Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-09T12:59:57Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T16:30:39Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:08:15Z",
+          "number": "8",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -1016,7 +1036,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               },
@@ -4236,6 +4256,11 @@
           "category": "external",
           "summary": "SUSE Bug 1254297 for CVE-2025-13601",
           "url": "https://bugzilla.suse.com/1254297"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1255693 for CVE-2025-13601",
+          "url": "https://bugzilla.suse.com/1255693"
         }
       ],
       "remediations": [

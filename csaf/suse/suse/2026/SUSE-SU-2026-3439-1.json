@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_3439-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_3439-1.json"
       },
       {
         "category": "self",
@@ -86,7 +86,7 @@
     ],
     "title": "Security update for google-guest-agent",
     "tracking": {
-      "current_release_date": "2026-09-17T16:37:37Z",
+      "current_release_date": "2026-12-11T10:43:59Z",
       "generator": {
         "date": "2026-07-31T18:33:39Z",
         "engine": {
@@ -121,10 +121,20 @@
           "date": "2026-09-17T16:37:37Z",
           "number": "5",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:43:26Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-11T10:43:59Z",
+          "number": "7",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -872,6 +882,11 @@
           "category": "external",
           "summary": "SUSE Bug 1266474 for CVE-2026-39821",
           "url": "https://bugzilla.suse.com/1266474"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294616 for CVE-2026-39821",
+          "url": "https://bugzilla.suse.com/1294616"
         }
       ],
       "remediations": [
@@ -1081,6 +1096,11 @@
           "category": "external",
           "summary": "SUSE Bug 1280553 for CVE-2026-56852",
           "url": "https://bugzilla.suse.com/1280553"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294616 for CVE-2026-56852",
+          "url": "https://bugzilla.suse.com/1294616"
         }
       ],
       "remediations": [

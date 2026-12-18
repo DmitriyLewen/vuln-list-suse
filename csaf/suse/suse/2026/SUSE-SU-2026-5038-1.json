@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_5038-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_5038-1.json"
       },
       {
         "category": "self",
@@ -356,7 +356,7 @@
     ],
     "title": "Security update for python-Pillow",
     "tracking": {
-      "current_release_date": "2026-11-03T21:51:06Z",
+      "current_release_date": "2026-11-10T14:06:30Z",
       "generator": {
         "date": "2026-11-02T16:22:03Z",
         "engine": {
@@ -376,10 +376,20 @@
           "date": "2026-11-03T21:51:06Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-06T11:24:45Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:06:30Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -2049,7 +2059,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "unknown",
+          "text": "Pillow is a Python imaging library. In versions 2.3.0 through 12.3.0, EPS rendering does not validate the scaled image dimensions before invoking Ghostscript. Applications that process untrusted EPS or PostScript files using an application-selected scale greater than one can incur excessive Ghostscript CPU and temporary disk consumption. In versions with decompression-bomb protection, the scaled output is checked only after Ghostscript has completed rendering, allowing resource consumption beyond the configured pixel limit. The amplification depends on the scale selected by the application, not an attacker-controlled scale value. This issue is fixed in version 13.0.0.",
           "title": "CVE description"
         }
       ],
@@ -2265,7 +2275,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "unknown",
+          "text": "Pillow is a Python imaging library. In versions through 12.3.0, the libtiff TIFF encoder can pass arguments to   TIFFSetField()   that do not match libtiff's definition of the corresponding tag. When an application saves attacker-controlled image metadata through this encoder, crafted tag values can cause invalid memory reads, copying process memory into the encoded output or crashing the process. Applications that return the encoded output to an attacker can disclose that memory. The issue is reachable when re-saving compressed TIFF images and through certain conversions that preserve EXIF metadata into compressed TIFF output. This vulnerability is fixed in version 13.0.0.",
           "title": "CVE description"
         }
       ],

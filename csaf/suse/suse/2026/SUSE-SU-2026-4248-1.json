@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_4248-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_4248-1.json"
       },
       {
         "category": "self",
@@ -451,7 +451,7 @@
     ],
     "title": "Security update for nodejs18",
     "tracking": {
-      "current_release_date": "2026-09-18T09:16:52Z",
+      "current_release_date": "2026-12-14T10:35:35Z",
       "generator": {
         "date": "2026-09-17T15:59:50Z",
         "engine": {
@@ -471,10 +471,25 @@
           "date": "2026-09-18T09:16:52Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:56:26Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-13T11:03:01Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-14T10:35:35Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -7158,6 +7173,11 @@
           "category": "external",
           "summary": "SUSE Bug 1272945 for CVE-2026-48934",
           "url": "https://bugzilla.suse.com/1272945"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1295639 for CVE-2026-48934",
+          "url": "https://bugzilla.suse.com/1295639"
         }
       ],
       "remediations": [
@@ -7614,6 +7634,11 @@
           "category": "external",
           "summary": "SUSE Bug 1268555 for CVE-2026-48937",
           "url": "https://bugzilla.suse.com/1268555"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1290149 for CVE-2026-48937",
+          "url": "https://bugzilla.suse.com/1290149"
         }
       ],
       "remediations": [
@@ -8526,6 +8551,11 @@
           "category": "external",
           "summary": "SUSE Bug 1272945 for CVE-2026-58040",
           "url": "https://bugzilla.suse.com/1272945"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1295638 for CVE-2026-58040",
+          "url": "https://bugzilla.suse.com/1295638"
         }
       ],
       "remediations": [

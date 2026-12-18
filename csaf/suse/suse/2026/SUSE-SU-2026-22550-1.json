@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_22550-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_22550-1.json"
       },
       {
         "category": "self",
@@ -106,7 +106,7 @@
     ],
     "title": "Security update for qemu",
     "tracking": {
-      "current_release_date": "2026-10-15T17:09:07Z",
+      "current_release_date": "2026-12-15T10:23:33Z",
       "generator": {
         "date": "2026-07-07T17:18:22Z",
         "engine": {
@@ -146,10 +146,25 @@
           "date": "2026-10-15T17:09:07Z",
           "number": "6",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-09T14:33:47Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-12T09:55:43Z",
+          "number": "8",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:23:33Z",
+          "number": "9",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -1966,7 +1981,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "unknown",
+          "text": "A flaw was found in QEMU's virtio-gpu device. The calc_image_hostmem() function computes image buffer size using 32-bit integer arithmetic that can overflow when a guest provides large width and height values. This overflow leads to an undersized buffer allocation and potential out-of-bounds memory access and denial of service (DoS) when image data is processed.",
           "title": "CVE description"
         }
       ],
@@ -2275,7 +2290,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "unknown",
+          "text": "A use-after-free was found in QEMU's virtio-9p (VirtFS) implementation. The v9fs_co_readdir_many function dispatches directory reading to a worker thread without holding the rename lock, allowing a concurrent rename operation to free and reassign the path buffer while the worker is still using it. A malicious guest could exploit this flaw to cause a denial of service or potentially disclose host filesystem metadata.",
           "title": "CVE description"
         }
       ],

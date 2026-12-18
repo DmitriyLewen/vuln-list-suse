@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2023_3824-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2023/suse-su-2023_3824-1.json"
       },
       {
         "category": "self",
@@ -81,7 +81,7 @@
     ],
     "title": "Security update for python310",
     "tracking": {
-      "current_release_date": "2026-09-20T15:23:11Z",
+      "current_release_date": "2026-12-17T09:51:52Z",
       "generator": {
         "date": "2023-09-27T16:44:58Z",
         "engine": {
@@ -101,10 +101,25 @@
           "date": "2026-09-20T15:23:11Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T15:30:22Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T09:10:20Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-17T09:51:52Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -1033,7 +1048,7 @@
                   "name": "Open Enterprise Server 23.4",
                   "product_id": "Open Enterprise Server 23.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:23.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:23.4"
                   }
                 }
               },
@@ -1044,7 +1059,7 @@
                   "name": "Open Enterprise Server 24.4",
                   "product_id": "Open Enterprise Server 24.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:24.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:24.4"
                   }
                 }
               },

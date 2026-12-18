@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_12153-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12153-1.json"
       },
       {
         "category": "self",
@@ -91,7 +91,7 @@
     ],
     "title": "hawk2-2.7.2+git.1792148770.648dcddb-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-10-21T11:52:46Z",
+      "current_release_date": "2026-12-02T09:58:32Z",
       "generator": {
         "date": "2026-10-16T00:00:00Z",
         "engine": {
@@ -116,10 +116,20 @@
           "date": "2026-10-21T11:52:46Z",
           "number": "3",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:51:52Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T09:58:32Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -135,7 +145,7 @@
                   "name": "hawk2-0:2.7.2+git.1792148770.648dcddb-1.1.aarch64",
                   "product_id": "hawk2-0:2.7.2+git.1792148770.648dcddb-1.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:hawk:2.7.2+git.1792148770.648dcddb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:hawk:2.7.2\\+git.1792148770.648dcddb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/hawk2@2.7.2+git.1792148770.648dcddb-1.1?arch=aarch64\u0026upstream=hawk2-0:2.7.2+git.1792148770.648dcddb-1.1.src.rpm"
                   }
                 }
@@ -153,7 +163,7 @@
                   "name": "hawk2-0:2.7.2+git.1792148770.648dcddb-1.1.ppc64le",
                   "product_id": "hawk2-0:2.7.2+git.1792148770.648dcddb-1.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:hawk:2.7.2+git.1792148770.648dcddb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:hawk:2.7.2\\+git.1792148770.648dcddb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/hawk2@2.7.2+git.1792148770.648dcddb-1.1?arch=ppc64le\u0026upstream=hawk2-0:2.7.2+git.1792148770.648dcddb-1.1.src.rpm"
                   }
                 }
@@ -171,7 +181,7 @@
                   "name": "hawk2-0:2.7.2+git.1792148770.648dcddb-1.1.s390x",
                   "product_id": "hawk2-0:2.7.2+git.1792148770.648dcddb-1.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:hawk:2.7.2+git.1792148770.648dcddb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:hawk:2.7.2\\+git.1792148770.648dcddb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/hawk2@2.7.2+git.1792148770.648dcddb-1.1?arch=s390x\u0026upstream=hawk2-0:2.7.2+git.1792148770.648dcddb-1.1.src.rpm"
                   }
                 }
@@ -189,7 +199,7 @@
                   "name": "hawk2-0:2.7.2+git.1792148770.648dcddb-1.1.x86_64",
                   "product_id": "hawk2-0:2.7.2+git.1792148770.648dcddb-1.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:hawk:2.7.2+git.1792148770.648dcddb:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:hawk:2.7.2\\+git.1792148770.648dcddb:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/hawk2@2.7.2+git.1792148770.648dcddb-1.1?arch=x86_64\u0026upstream=hawk2-0:2.7.2+git.1792148770.648dcddb-1.1.src.rpm"
                   }
                 }

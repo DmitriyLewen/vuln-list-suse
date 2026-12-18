@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_12245-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12245-1.json"
       },
       {
         "category": "self",
@@ -166,7 +166,7 @@
     ],
     "title": "libmariadbd-devel-12.3.2-3.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-10-24T08:49:39Z",
+      "current_release_date": "2026-12-10T17:29:03Z",
       "generator": {
         "date": "2026-10-23T00:00:00Z",
         "engine": {
@@ -186,10 +186,25 @@
           "date": "2026-10-24T08:49:39Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-06T11:26:43Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:53:53Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-10T17:29:03Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -1097,7 +1112,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "unknown",
+          "text": "MariaDB server is a community developed fork of MySQL server. From 10.11.1 until 10.11.19, 11.4.13, 11.8.9, 12.3.3, and 13.0.2, ALTER TABLE ... CONVERT ... PARTITION does not apply filename encoding to user-specified partition names before using them in filesystem path construction. An authenticated database user can use a partition name requiring filename escaping to make the conversion operate on table files the user is not authorized to access, allowing unauthorized table reads or modifications. This issue is fixed in versions 10.11.19, 11.4.13, 11.8.9, 12.3.3, and 13.0.2.",
           "title": "CVE description"
         }
       ],
@@ -1155,6 +1170,11 @@
           "category": "external",
           "summary": "SUSE Bug 1286682 for CVE-2026-102523",
           "url": "https://bugzilla.suse.com/1286682"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294595 for CVE-2026-102523",
+          "url": "https://bugzilla.suse.com/1294595"
         }
       ],
       "remediations": [

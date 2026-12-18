@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_1361-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_1361-1.json"
       },
       {
         "category": "self",
@@ -141,7 +141,7 @@
     ],
     "title": "Security update for himmelblau",
     "tracking": {
-      "current_release_date": "2026-09-17T14:58:08Z",
+      "current_release_date": "2026-12-15T10:17:55Z",
       "generator": {
         "date": "2026-04-15T14:14:00Z",
         "engine": {
@@ -171,10 +171,30 @@
           "date": "2026-09-17T14:58:08Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-09T13:34:17Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T09:49:48Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T16:38:58Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:17:55Z",
+          "number": "8",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -190,7 +210,7 @@
                   "name": "himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.aarch64",
                   "product_id": "himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9+git0.a9fd29b:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9\\+git0.a9fd29b:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/himmelblau@2.3.9+git0.a9fd29b-150700.3.15.1?arch=aarch64\u0026upstream=himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.src.rpm"
                   }
                 }
@@ -202,7 +222,7 @@
                   "name": "himmelblau-sso-0:2.3.9+git0.a9fd29b-150700.3.15.1.aarch64",
                   "product_id": "himmelblau-sso-0:2.3.9+git0.a9fd29b-150700.3.15.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9+git0.a9fd29b:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9\\+git0.a9fd29b:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/himmelblau-sso@2.3.9+git0.a9fd29b-150700.3.15.1?arch=aarch64\u0026upstream=himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.src.rpm"
                   }
                 }
@@ -214,7 +234,7 @@
                   "name": "libnss_himmelblau2-0:2.3.9+git0.a9fd29b-150700.3.15.1.aarch64",
                   "product_id": "libnss_himmelblau2-0:2.3.9+git0.a9fd29b-150700.3.15.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9+git0.a9fd29b:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9\\+git0.a9fd29b:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libnss_himmelblau2@2.3.9+git0.a9fd29b-150700.3.15.1?arch=aarch64\u0026upstream=himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.src.rpm"
                   }
                 }
@@ -226,7 +246,7 @@
                   "name": "pam-himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.aarch64",
                   "product_id": "pam-himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9+git0.a9fd29b:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9\\+git0.a9fd29b:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pam-himmelblau@2.3.9+git0.a9fd29b-150700.3.15.1?arch=aarch64\u0026upstream=himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.src.rpm"
                   }
                 }
@@ -244,7 +264,7 @@
                   "name": "himmelblau-qr-greeter-0:2.3.9+git0.a9fd29b-150700.3.15.1.noarch",
                   "product_id": "himmelblau-qr-greeter-0:2.3.9+git0.a9fd29b-150700.3.15.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9+git0.a9fd29b:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9\\+git0.a9fd29b:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/himmelblau-qr-greeter@2.3.9+git0.a9fd29b-150700.3.15.1?arch=noarch\u0026upstream=himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.src.rpm"
                   }
                 }
@@ -256,7 +276,7 @@
                   "name": "himmelblau-sshd-config-0:2.3.9+git0.a9fd29b-150700.3.15.1.noarch",
                   "product_id": "himmelblau-sshd-config-0:2.3.9+git0.a9fd29b-150700.3.15.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9+git0.a9fd29b:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9\\+git0.a9fd29b:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/himmelblau-sshd-config@2.3.9+git0.a9fd29b-150700.3.15.1?arch=noarch\u0026upstream=himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.src.rpm"
                   }
                 }
@@ -274,7 +294,7 @@
                   "name": "himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.x86_64",
                   "product_id": "himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9+git0.a9fd29b:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9\\+git0.a9fd29b:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/himmelblau@2.3.9+git0.a9fd29b-150700.3.15.1?arch=x86_64\u0026upstream=himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.src.rpm"
                   }
                 }
@@ -286,7 +306,7 @@
                   "name": "himmelblau-sso-0:2.3.9+git0.a9fd29b-150700.3.15.1.x86_64",
                   "product_id": "himmelblau-sso-0:2.3.9+git0.a9fd29b-150700.3.15.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9+git0.a9fd29b:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9\\+git0.a9fd29b:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/himmelblau-sso@2.3.9+git0.a9fd29b-150700.3.15.1?arch=x86_64\u0026upstream=himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.src.rpm"
                   }
                 }
@@ -298,7 +318,7 @@
                   "name": "libnss_himmelblau2-0:2.3.9+git0.a9fd29b-150700.3.15.1.x86_64",
                   "product_id": "libnss_himmelblau2-0:2.3.9+git0.a9fd29b-150700.3.15.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9+git0.a9fd29b:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9\\+git0.a9fd29b:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libnss_himmelblau2@2.3.9+git0.a9fd29b-150700.3.15.1?arch=x86_64\u0026upstream=himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.src.rpm"
                   }
                 }
@@ -310,7 +330,7 @@
                   "name": "pam-himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.x86_64",
                   "product_id": "pam-himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9+git0.a9fd29b:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:himmelblau-idm:himmelblau:2.3.9\\+git0.a9fd29b:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pam-himmelblau@2.3.9+git0.a9fd29b-150700.3.15.1?arch=x86_64\u0026upstream=himmelblau-0:2.3.9+git0.a9fd29b-150700.3.15.1.src.rpm"
                   }
                 }
@@ -372,7 +392,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               }

@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_12107-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12107-1.json"
       },
       {
         "category": "self",
@@ -66,7 +66,7 @@
     ],
     "title": "amazon-ecs-init-1.108.0-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-10-13T09:48:39Z",
+      "current_release_date": "2026-12-15T10:58:15Z",
       "generator": {
         "date": "2026-10-12T00:00:00Z",
         "engine": {
@@ -86,10 +86,25 @@
           "date": "2026-10-13T09:48:39Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:50:51Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-11T10:50:20Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:58:15Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -269,6 +284,16 @@
           "category": "external",
           "summary": "SUSE Bug 1280617 for CVE-2026-84445",
           "url": "https://bugzilla.suse.com/1280617"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294616 for CVE-2026-84445",
+          "url": "https://bugzilla.suse.com/1294616"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294619 for CVE-2026-84445",
+          "url": "https://bugzilla.suse.com/1294619"
         }
       ],
       "remediations": [

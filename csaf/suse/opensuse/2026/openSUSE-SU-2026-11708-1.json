@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_11708-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_11708-1.json"
       },
       {
         "category": "self",
@@ -61,7 +61,7 @@
     ],
     "title": "perl-Net-DNS-1.570.0-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-09-17T17:23:16Z",
+      "current_release_date": "2026-12-10T09:59:41Z",
       "generator": {
         "date": "2026-09-07T00:00:00Z",
         "engine": {
@@ -91,10 +91,25 @@
           "date": "2026-09-17T17:23:16Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-06T18:14:25Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:42:15Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-10T09:59:41Z",
+          "number": "7",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -264,6 +279,11 @@
           "category": "external",
           "summary": "SUSE Bug 1278084 for CVE-2026-81928",
           "url": "https://bugzilla.suse.com/1278084"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294374 for CVE-2026-81928",
+          "url": "https://bugzilla.suse.com/1294374"
         }
       ],
       "remediations": [
@@ -281,9 +301,9 @@
       "scores": [
         {
           "cvss_v3": {
-            "baseScore": 5.3,
-            "baseSeverity": "MEDIUM",
-            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
             "version": "3.1"
           },
           "products": [
@@ -298,7 +318,7 @@
         {
           "category": "impact",
           "date": "2026-09-07T00:00:00Z",
-          "details": "moderate"
+          "details": "important"
         }
       ],
       "title": "CVE-2026-81928"

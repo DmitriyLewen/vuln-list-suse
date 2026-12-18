@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_23168-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_23168-1.json"
       },
       {
         "category": "self",
@@ -136,7 +136,7 @@
     ],
     "title": "Security update for libssh",
     "tracking": {
-      "current_release_date": "2026-09-17T16:12:08Z",
+      "current_release_date": "2026-12-05T10:07:22Z",
       "generator": {
         "date": "2026-08-06T11:46:39Z",
         "engine": {
@@ -166,10 +166,25 @@
           "date": "2026-09-17T16:12:08Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-09T14:48:40Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-26T16:32:54Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-05T10:07:22Z",
+          "number": "7",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -683,6 +698,16 @@
           "category": "external",
           "summary": "SUSE Bug 1272167 for CVE-2026-59846",
           "url": "https://bugzilla.suse.com/1272167"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1284327 for CVE-2026-59846",
+          "url": "https://bugzilla.suse.com/1284327"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1291914 for CVE-2026-59846",
+          "url": "https://bugzilla.suse.com/1291914"
         }
       ],
       "remediations": [

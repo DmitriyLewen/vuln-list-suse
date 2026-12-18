@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_3718-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_3718-1.json"
       },
       {
         "category": "self",
@@ -266,7 +266,7 @@
     ],
     "title": "Security update for grafana",
     "tracking": {
-      "current_release_date": "2026-09-17T16:42:17Z",
+      "current_release_date": "2026-12-11T10:44:21Z",
       "generator": {
         "date": "2026-08-24T09:23:40Z",
         "engine": {
@@ -306,10 +306,25 @@
           "date": "2026-09-17T16:42:17Z",
           "number": "6",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T13:48:07Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-04T09:56:29Z",
+          "number": "8",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-11T10:44:21Z",
+          "number": "9",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -1131,6 +1146,11 @@
           "category": "external",
           "summary": "SUSE Bug 1265287 for CVE-2026-28380",
           "url": "https://bugzilla.suse.com/1265287"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1293193 for CVE-2026-28380",
+          "url": "https://bugzilla.suse.com/1293193"
         }
       ],
       "remediations": [
@@ -1707,6 +1727,11 @@
           "category": "external",
           "summary": "SUSE Bug 1266474 for CVE-2026-39821",
           "url": "https://bugzilla.suse.com/1266474"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294616 for CVE-2026-39821",
+          "url": "https://bugzilla.suse.com/1294616"
         }
       ],
       "remediations": [

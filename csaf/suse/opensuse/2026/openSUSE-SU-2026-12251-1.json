@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_12251-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12251-1.json"
       },
       {
         "category": "self",
@@ -86,7 +86,7 @@
     ],
     "title": "python313-Pillow-13.0.0-2.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-10-24T08:49:49Z",
+      "current_release_date": "2026-11-10T14:53:59Z",
       "generator": {
         "date": "2026-10-23T00:00:00Z",
         "engine": {
@@ -106,10 +106,20 @@
           "date": "2026-10-24T08:49:49Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-06T11:26:45Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:53:59Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -505,7 +515,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "unknown",
+          "text": "Pillow is a Python imaging library. In versions through 12.3.0, the libtiff TIFF encoder can pass arguments to   TIFFSetField()   that do not match libtiff's definition of the corresponding tag. When an application saves attacker-controlled image metadata through this encoder, crafted tag values can cause invalid memory reads, copying process memory into the encoded output or crashing the process. Applications that return the encoded output to an attacker can disclose that memory. The issue is reachable when re-saving compressed TIFF images and through certain conversions that preserve EXIF metadata into compressed TIFF output. This vulnerability is fixed in version 13.0.0.",
           "title": "CVE description"
         }
       ],

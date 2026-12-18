@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2020_3089-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2020/suse-su-2020_3089-1.json"
       },
       {
         "category": "self",
@@ -91,7 +91,7 @@
     ],
     "title": "Security update for pacemaker",
     "tracking": {
-      "current_release_date": "2026-09-20T13:41:28Z",
+      "current_release_date": "2026-12-06T08:44:09Z",
       "generator": {
         "date": "2020-10-29T13:15:52Z",
         "engine": {
@@ -111,10 +111,20 @@
           "date": "2026-09-20T13:41:28Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T13:36:52Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:44:09Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -130,7 +140,7 @@
                   "name": "libpacemaker-devel-0:1.1.19+20181105.ccd6b5b10-3.22.1.aarch64",
                   "product_id": "libpacemaker-devel-0:1.1.19+20181105.ccd6b5b10-3.22.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libpacemaker-devel@1.1.19+20181105.ccd6b5b10-3.22.1?arch=aarch64\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -142,7 +152,7 @@
                   "name": "libpacemaker3-0:1.1.19+20181105.ccd6b5b10-3.22.1.aarch64",
                   "product_id": "libpacemaker3-0:1.1.19+20181105.ccd6b5b10-3.22.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libpacemaker3@1.1.19+20181105.ccd6b5b10-3.22.1?arch=aarch64\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -154,7 +164,7 @@
                   "name": "pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.aarch64",
                   "product_id": "pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker@1.1.19+20181105.ccd6b5b10-3.22.1?arch=aarch64\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -166,7 +176,7 @@
                   "name": "pacemaker-cli-0:1.1.19+20181105.ccd6b5b10-3.22.1.aarch64",
                   "product_id": "pacemaker-cli-0:1.1.19+20181105.ccd6b5b10-3.22.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-cli@1.1.19+20181105.ccd6b5b10-3.22.1?arch=aarch64\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -178,7 +188,7 @@
                   "name": "pacemaker-cts-0:1.1.19+20181105.ccd6b5b10-3.22.1.aarch64",
                   "product_id": "pacemaker-cts-0:1.1.19+20181105.ccd6b5b10-3.22.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-cts@1.1.19+20181105.ccd6b5b10-3.22.1?arch=aarch64\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -190,7 +200,7 @@
                   "name": "pacemaker-remote-0:1.1.19+20181105.ccd6b5b10-3.22.1.aarch64",
                   "product_id": "pacemaker-remote-0:1.1.19+20181105.ccd6b5b10-3.22.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-remote@1.1.19+20181105.ccd6b5b10-3.22.1?arch=aarch64\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -208,7 +218,7 @@
                   "name": "libpacemaker-devel-0:1.1.19+20181105.ccd6b5b10-3.22.1.i586",
                   "product_id": "libpacemaker-devel-0:1.1.19+20181105.ccd6b5b10-3.22.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libpacemaker-devel@1.1.19+20181105.ccd6b5b10-3.22.1?arch=i586\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -220,7 +230,7 @@
                   "name": "libpacemaker3-0:1.1.19+20181105.ccd6b5b10-3.22.1.i586",
                   "product_id": "libpacemaker3-0:1.1.19+20181105.ccd6b5b10-3.22.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libpacemaker3@1.1.19+20181105.ccd6b5b10-3.22.1?arch=i586\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -232,7 +242,7 @@
                   "name": "pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.i586",
                   "product_id": "pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker@1.1.19+20181105.ccd6b5b10-3.22.1?arch=i586\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -244,7 +254,7 @@
                   "name": "pacemaker-cli-0:1.1.19+20181105.ccd6b5b10-3.22.1.i586",
                   "product_id": "pacemaker-cli-0:1.1.19+20181105.ccd6b5b10-3.22.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-cli@1.1.19+20181105.ccd6b5b10-3.22.1?arch=i586\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -256,7 +266,7 @@
                   "name": "pacemaker-cts-0:1.1.19+20181105.ccd6b5b10-3.22.1.i586",
                   "product_id": "pacemaker-cts-0:1.1.19+20181105.ccd6b5b10-3.22.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-cts@1.1.19+20181105.ccd6b5b10-3.22.1?arch=i586\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -268,7 +278,7 @@
                   "name": "pacemaker-remote-0:1.1.19+20181105.ccd6b5b10-3.22.1.i586",
                   "product_id": "pacemaker-remote-0:1.1.19+20181105.ccd6b5b10-3.22.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-remote@1.1.19+20181105.ccd6b5b10-3.22.1?arch=i586\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -286,7 +296,7 @@
                   "name": "libpacemaker-devel-0:1.1.19+20181105.ccd6b5b10-3.22.1.ppc64le",
                   "product_id": "libpacemaker-devel-0:1.1.19+20181105.ccd6b5b10-3.22.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libpacemaker-devel@1.1.19+20181105.ccd6b5b10-3.22.1?arch=ppc64le\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -298,7 +308,7 @@
                   "name": "libpacemaker3-0:1.1.19+20181105.ccd6b5b10-3.22.1.ppc64le",
                   "product_id": "libpacemaker3-0:1.1.19+20181105.ccd6b5b10-3.22.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libpacemaker3@1.1.19+20181105.ccd6b5b10-3.22.1?arch=ppc64le\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -310,7 +320,7 @@
                   "name": "pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.ppc64le",
                   "product_id": "pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker@1.1.19+20181105.ccd6b5b10-3.22.1?arch=ppc64le\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -322,7 +332,7 @@
                   "name": "pacemaker-cli-0:1.1.19+20181105.ccd6b5b10-3.22.1.ppc64le",
                   "product_id": "pacemaker-cli-0:1.1.19+20181105.ccd6b5b10-3.22.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-cli@1.1.19+20181105.ccd6b5b10-3.22.1?arch=ppc64le\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -334,7 +344,7 @@
                   "name": "pacemaker-cts-0:1.1.19+20181105.ccd6b5b10-3.22.1.ppc64le",
                   "product_id": "pacemaker-cts-0:1.1.19+20181105.ccd6b5b10-3.22.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-cts@1.1.19+20181105.ccd6b5b10-3.22.1?arch=ppc64le\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -346,7 +356,7 @@
                   "name": "pacemaker-remote-0:1.1.19+20181105.ccd6b5b10-3.22.1.ppc64le",
                   "product_id": "pacemaker-remote-0:1.1.19+20181105.ccd6b5b10-3.22.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-remote@1.1.19+20181105.ccd6b5b10-3.22.1?arch=ppc64le\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -364,7 +374,7 @@
                   "name": "libpacemaker-devel-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390",
                   "product_id": "libpacemaker-devel-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libpacemaker-devel@1.1.19+20181105.ccd6b5b10-3.22.1?arch=s390\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -376,7 +386,7 @@
                   "name": "libpacemaker3-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390",
                   "product_id": "libpacemaker3-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libpacemaker3@1.1.19+20181105.ccd6b5b10-3.22.1?arch=s390\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -388,7 +398,7 @@
                   "name": "pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390",
                   "product_id": "pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker@1.1.19+20181105.ccd6b5b10-3.22.1?arch=s390\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -400,7 +410,7 @@
                   "name": "pacemaker-cli-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390",
                   "product_id": "pacemaker-cli-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-cli@1.1.19+20181105.ccd6b5b10-3.22.1?arch=s390\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -412,7 +422,7 @@
                   "name": "pacemaker-cts-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390",
                   "product_id": "pacemaker-cts-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-cts@1.1.19+20181105.ccd6b5b10-3.22.1?arch=s390\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -424,7 +434,7 @@
                   "name": "pacemaker-remote-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390",
                   "product_id": "pacemaker-remote-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-remote@1.1.19+20181105.ccd6b5b10-3.22.1?arch=s390\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -442,7 +452,7 @@
                   "name": "libpacemaker-devel-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390x",
                   "product_id": "libpacemaker-devel-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libpacemaker-devel@1.1.19+20181105.ccd6b5b10-3.22.1?arch=s390x\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -454,7 +464,7 @@
                   "name": "libpacemaker3-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390x",
                   "product_id": "libpacemaker3-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libpacemaker3@1.1.19+20181105.ccd6b5b10-3.22.1?arch=s390x\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -466,7 +476,7 @@
                   "name": "pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390x",
                   "product_id": "pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker@1.1.19+20181105.ccd6b5b10-3.22.1?arch=s390x\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -478,7 +488,7 @@
                   "name": "pacemaker-cli-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390x",
                   "product_id": "pacemaker-cli-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-cli@1.1.19+20181105.ccd6b5b10-3.22.1?arch=s390x\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -490,7 +500,7 @@
                   "name": "pacemaker-cts-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390x",
                   "product_id": "pacemaker-cts-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-cts@1.1.19+20181105.ccd6b5b10-3.22.1?arch=s390x\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -502,7 +512,7 @@
                   "name": "pacemaker-remote-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390x",
                   "product_id": "pacemaker-remote-0:1.1.19+20181105.ccd6b5b10-3.22.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-remote@1.1.19+20181105.ccd6b5b10-3.22.1?arch=s390x\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -520,7 +530,7 @@
                   "name": "libpacemaker-devel-0:1.1.19+20181105.ccd6b5b10-3.22.1.x86_64",
                   "product_id": "libpacemaker-devel-0:1.1.19+20181105.ccd6b5b10-3.22.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libpacemaker-devel@1.1.19+20181105.ccd6b5b10-3.22.1?arch=x86_64\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -532,7 +542,7 @@
                   "name": "libpacemaker3-0:1.1.19+20181105.ccd6b5b10-3.22.1.x86_64",
                   "product_id": "libpacemaker3-0:1.1.19+20181105.ccd6b5b10-3.22.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libpacemaker3@1.1.19+20181105.ccd6b5b10-3.22.1?arch=x86_64\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -544,7 +554,7 @@
                   "name": "pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.x86_64",
                   "product_id": "pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker@1.1.19+20181105.ccd6b5b10-3.22.1?arch=x86_64\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -556,7 +566,7 @@
                   "name": "pacemaker-cli-0:1.1.19+20181105.ccd6b5b10-3.22.1.x86_64",
                   "product_id": "pacemaker-cli-0:1.1.19+20181105.ccd6b5b10-3.22.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-cli@1.1.19+20181105.ccd6b5b10-3.22.1?arch=x86_64\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -568,7 +578,7 @@
                   "name": "pacemaker-cts-0:1.1.19+20181105.ccd6b5b10-3.22.1.x86_64",
                   "product_id": "pacemaker-cts-0:1.1.19+20181105.ccd6b5b10-3.22.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-cts@1.1.19+20181105.ccd6b5b10-3.22.1?arch=x86_64\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }
@@ -580,7 +590,7 @@
                   "name": "pacemaker-remote-0:1.1.19+20181105.ccd6b5b10-3.22.1.x86_64",
                   "product_id": "pacemaker-remote-0:1.1.19+20181105.ccd6b5b10-3.22.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19+20181105.ccd6b5b10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:pacemaker:1.1.19\\+20181105.ccd6b5b10:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/pacemaker-remote@1.1.19+20181105.ccd6b5b10-3.22.1?arch=x86_64\u0026upstream=pacemaker-0:1.1.19+20181105.ccd6b5b10-3.22.1.src.rpm"
                   }
                 }

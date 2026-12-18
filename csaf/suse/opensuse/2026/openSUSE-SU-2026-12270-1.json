@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_12270-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12270-1.json"
       },
       {
         "category": "self",
@@ -76,7 +76,7 @@
     ],
     "title": "flannel-0.28.10-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-10-27T13:13:51Z",
+      "current_release_date": "2026-12-11T10:50:43Z",
       "generator": {
         "date": "2026-10-26T00:00:00Z",
         "engine": {
@@ -96,10 +96,20 @@
           "date": "2026-10-27T13:13:51Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:54:24Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-11T10:50:43Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -610,6 +620,11 @@
           "category": "external",
           "summary": "SUSE Bug 1280553 for CVE-2026-56852",
           "url": "https://bugzilla.suse.com/1280553"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294616 for CVE-2026-56852",
+          "url": "https://bugzilla.suse.com/1294616"
         }
       ],
       "remediations": [

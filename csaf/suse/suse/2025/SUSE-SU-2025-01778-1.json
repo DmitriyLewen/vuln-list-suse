@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2025_01778-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2025/suse-su-2025_01778-1.json"
       },
       {
         "category": "self",
@@ -86,7 +86,7 @@
     ],
     "title": "Security update for open-vm-tools",
     "tracking": {
-      "current_release_date": "2026-09-20T17:22:03Z",
+      "current_release_date": "2026-11-22T09:56:01Z",
       "generator": {
         "date": "2025-05-30T13:05:19Z",
         "engine": {
@@ -106,10 +106,20 @@
           "date": "2026-09-20T17:22:03Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T16:37:01Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-22T09:56:01Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -614,6 +624,11 @@
           "category": "external",
           "summary": "SUSE Bug 1243106 for CVE-2025-22247",
           "url": "https://bugzilla.suse.com/1243106"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1291191 for CVE-2025-22247",
+          "url": "https://bugzilla.suse.com/1291191"
         }
       ],
       "remediations": [

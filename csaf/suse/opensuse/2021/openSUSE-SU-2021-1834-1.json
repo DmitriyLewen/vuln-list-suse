@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2021_1834-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2021/opensuse-su-2021_1834-1.json"
       },
       {
         "category": "self",
@@ -96,7 +96,7 @@
     ],
     "title": "Security update for ceph",
     "tracking": {
-      "current_release_date": "2026-09-20T19:32:03Z",
+      "current_release_date": "2026-12-06T16:23:48Z",
       "generator": {
         "date": "2021-07-10T19:13:08Z",
         "engine": {
@@ -116,10 +116,20 @@
           "date": "2026-09-20T19:32:03Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T18:40:10Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T16:23:48Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -135,7 +145,7 @@
                   "name": "ceph-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "ceph-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -147,7 +157,7 @@
                   "name": "ceph-base-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "ceph-base-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-base@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -159,7 +169,7 @@
                   "name": "ceph-common-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "ceph-common-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-common@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -171,7 +181,7 @@
                   "name": "ceph-fuse-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "ceph-fuse-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-fuse@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -183,7 +193,7 @@
                   "name": "ceph-immutable-object-cache-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "ceph-immutable-object-cache-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-immutable-object-cache@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -195,7 +205,7 @@
                   "name": "ceph-mds-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "ceph-mds-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mds@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -207,7 +217,7 @@
                   "name": "ceph-mgr-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "ceph-mgr-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mgr@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -219,7 +229,7 @@
                   "name": "ceph-mon-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "ceph-mon-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mon@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -231,7 +241,7 @@
                   "name": "ceph-osd-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "ceph-osd-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-osd@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -243,7 +253,7 @@
                   "name": "ceph-radosgw-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "ceph-radosgw-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-radosgw@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -255,7 +265,7 @@
                   "name": "cephfs-shell-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "cephfs-shell-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cephfs-shell@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -267,7 +277,7 @@
                   "name": "libcephfs-devel-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "libcephfs-devel-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcephfs-devel@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -279,7 +289,7 @@
                   "name": "libcephfs2-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "libcephfs2-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcephfs2@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -291,7 +301,7 @@
                   "name": "librados-devel-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "librados-devel-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librados-devel@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -303,7 +313,7 @@
                   "name": "librados2-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "librados2-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librados2@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -315,7 +325,7 @@
                   "name": "libradospp-devel-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "libradospp-devel-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libradospp-devel@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -327,7 +337,7 @@
                   "name": "librbd-devel-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "librbd-devel-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librbd-devel@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -339,7 +349,7 @@
                   "name": "librbd1-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "librbd1-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librbd1@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -351,7 +361,7 @@
                   "name": "librgw-devel-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "librgw-devel-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librgw-devel@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -363,7 +373,7 @@
                   "name": "librgw2-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "librgw2-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librgw2@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -375,7 +385,7 @@
                   "name": "python3-ceph-argparse-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "python3-ceph-argparse-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-ceph-argparse@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -387,7 +397,7 @@
                   "name": "python3-ceph-common-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "python3-ceph-common-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-ceph-common@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -399,7 +409,7 @@
                   "name": "python3-cephfs-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "python3-cephfs-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-cephfs@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -411,7 +421,7 @@
                   "name": "python3-rados-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "python3-rados-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-rados@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -423,7 +433,7 @@
                   "name": "python3-rbd-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "python3-rbd-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-rbd@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -435,7 +445,7 @@
                   "name": "python3-rgw-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "python3-rgw-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-rgw@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -447,7 +457,7 @@
                   "name": "rados-objclass-devel-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "rados-objclass-devel-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rados-objclass-devel@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -459,7 +469,7 @@
                   "name": "rbd-fuse-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "rbd-fuse-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-fuse@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -471,7 +481,7 @@
                   "name": "rbd-mirror-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "rbd-mirror-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-mirror@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -483,7 +493,7 @@
                   "name": "rbd-nbd-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_id": "rbd-nbd-0:15.2.12.83+g528da226523-3.25.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-nbd@15.2.12.83+g528da226523-3.25.1?arch=aarch64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -501,7 +511,7 @@
                   "name": "ceph-grafana-dashboards-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_id": "ceph-grafana-dashboards-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-grafana-dashboards@15.2.12.83+g528da226523-3.25.1?arch=noarch\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -513,7 +523,7 @@
                   "name": "ceph-mgr-cephadm-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_id": "ceph-mgr-cephadm-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mgr-cephadm@15.2.12.83+g528da226523-3.25.1?arch=noarch\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -525,7 +535,7 @@
                   "name": "ceph-mgr-dashboard-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_id": "ceph-mgr-dashboard-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mgr-dashboard@15.2.12.83+g528da226523-3.25.1?arch=noarch\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -548,7 +558,7 @@
                   "name": "ceph-mgr-diskprediction-local-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_id": "ceph-mgr-diskprediction-local-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mgr-diskprediction-local@15.2.12.83+g528da226523-3.25.1?arch=noarch\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -560,7 +570,7 @@
                   "name": "ceph-mgr-k8sevents-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_id": "ceph-mgr-k8sevents-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mgr-k8sevents@15.2.12.83+g528da226523-3.25.1?arch=noarch\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -572,7 +582,7 @@
                   "name": "ceph-mgr-modules-core-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_id": "ceph-mgr-modules-core-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mgr-modules-core@15.2.12.83+g528da226523-3.25.1?arch=noarch\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -584,7 +594,7 @@
                   "name": "ceph-mgr-rook-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_id": "ceph-mgr-rook-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mgr-rook@15.2.12.83+g528da226523-3.25.1?arch=noarch\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -596,7 +606,7 @@
                   "name": "ceph-prometheus-alerts-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_id": "ceph-prometheus-alerts-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-prometheus-alerts@15.2.12.83+g528da226523-3.25.1?arch=noarch\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -608,7 +618,7 @@
                   "name": "cephadm-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_id": "cephadm-0:15.2.12.83+g528da226523-3.25.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cephadm@15.2.12.83+g528da226523-3.25.1?arch=noarch\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -626,7 +636,7 @@
                   "name": "ceph-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "ceph-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -638,7 +648,7 @@
                   "name": "ceph-base-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "ceph-base-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-base@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -650,7 +660,7 @@
                   "name": "ceph-common-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "ceph-common-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-common@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -662,7 +672,7 @@
                   "name": "ceph-fuse-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "ceph-fuse-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-fuse@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -674,7 +684,7 @@
                   "name": "ceph-immutable-object-cache-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "ceph-immutable-object-cache-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-immutable-object-cache@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -686,7 +696,7 @@
                   "name": "ceph-mds-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "ceph-mds-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mds@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -698,7 +708,7 @@
                   "name": "ceph-mgr-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "ceph-mgr-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mgr@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -710,7 +720,7 @@
                   "name": "ceph-mon-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "ceph-mon-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mon@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -722,7 +732,7 @@
                   "name": "ceph-osd-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "ceph-osd-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-osd@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -734,7 +744,7 @@
                   "name": "ceph-radosgw-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "ceph-radosgw-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-radosgw@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -746,7 +756,7 @@
                   "name": "cephfs-shell-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "cephfs-shell-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cephfs-shell@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -758,7 +768,7 @@
                   "name": "libcephfs-devel-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "libcephfs-devel-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcephfs-devel@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -770,7 +780,7 @@
                   "name": "libcephfs2-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "libcephfs2-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcephfs2@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -782,7 +792,7 @@
                   "name": "librados-devel-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "librados-devel-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librados-devel@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -794,7 +804,7 @@
                   "name": "librados2-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "librados2-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librados2@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -806,7 +816,7 @@
                   "name": "libradospp-devel-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "libradospp-devel-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libradospp-devel@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -818,7 +828,7 @@
                   "name": "librbd-devel-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "librbd-devel-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librbd-devel@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -830,7 +840,7 @@
                   "name": "librbd1-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "librbd1-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librbd1@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -842,7 +852,7 @@
                   "name": "librgw-devel-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "librgw-devel-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librgw-devel@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -854,7 +864,7 @@
                   "name": "librgw2-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "librgw2-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librgw2@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -866,7 +876,7 @@
                   "name": "python3-ceph-argparse-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "python3-ceph-argparse-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-ceph-argparse@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -878,7 +888,7 @@
                   "name": "python3-ceph-common-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "python3-ceph-common-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-ceph-common@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -890,7 +900,7 @@
                   "name": "python3-cephfs-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "python3-cephfs-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-cephfs@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -902,7 +912,7 @@
                   "name": "python3-rados-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "python3-rados-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-rados@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -914,7 +924,7 @@
                   "name": "python3-rbd-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "python3-rbd-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-rbd@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -926,7 +936,7 @@
                   "name": "python3-rgw-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "python3-rgw-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-rgw@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -938,7 +948,7 @@
                   "name": "rados-objclass-devel-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "rados-objclass-devel-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rados-objclass-devel@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -950,7 +960,7 @@
                   "name": "rbd-fuse-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "rbd-fuse-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-fuse@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -962,7 +972,7 @@
                   "name": "rbd-mirror-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "rbd-mirror-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-mirror@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -974,7 +984,7 @@
                   "name": "rbd-nbd-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_id": "rbd-nbd-0:15.2.12.83+g528da226523-3.25.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-nbd@15.2.12.83+g528da226523-3.25.1?arch=ppc64le\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -992,7 +1002,7 @@
                   "name": "ceph-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "ceph-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1004,7 +1014,7 @@
                   "name": "ceph-base-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "ceph-base-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-base@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1016,7 +1026,7 @@
                   "name": "ceph-common-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "ceph-common-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-common@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1028,7 +1038,7 @@
                   "name": "ceph-fuse-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "ceph-fuse-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-fuse@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1040,7 +1050,7 @@
                   "name": "ceph-immutable-object-cache-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "ceph-immutable-object-cache-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-immutable-object-cache@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1052,7 +1062,7 @@
                   "name": "ceph-mds-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "ceph-mds-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mds@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1064,7 +1074,7 @@
                   "name": "ceph-mgr-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "ceph-mgr-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mgr@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1076,7 +1086,7 @@
                   "name": "ceph-mon-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "ceph-mon-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mon@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1088,7 +1098,7 @@
                   "name": "ceph-osd-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "ceph-osd-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-osd@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1100,7 +1110,7 @@
                   "name": "ceph-radosgw-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "ceph-radosgw-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-radosgw@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1112,7 +1122,7 @@
                   "name": "cephfs-shell-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "cephfs-shell-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cephfs-shell@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1124,7 +1134,7 @@
                   "name": "libcephfs-devel-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "libcephfs-devel-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcephfs-devel@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1136,7 +1146,7 @@
                   "name": "libcephfs2-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "libcephfs2-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcephfs2@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1148,7 +1158,7 @@
                   "name": "librados-devel-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "librados-devel-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librados-devel@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1160,7 +1170,7 @@
                   "name": "librados2-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "librados2-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librados2@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1172,7 +1182,7 @@
                   "name": "libradospp-devel-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "libradospp-devel-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libradospp-devel@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1184,7 +1194,7 @@
                   "name": "librbd-devel-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "librbd-devel-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librbd-devel@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1196,7 +1206,7 @@
                   "name": "librbd1-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "librbd1-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librbd1@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1208,7 +1218,7 @@
                   "name": "librgw-devel-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "librgw-devel-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librgw-devel@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1220,7 +1230,7 @@
                   "name": "librgw2-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "librgw2-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librgw2@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1232,7 +1242,7 @@
                   "name": "python3-ceph-argparse-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "python3-ceph-argparse-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-ceph-argparse@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1244,7 +1254,7 @@
                   "name": "python3-ceph-common-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "python3-ceph-common-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-ceph-common@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1256,7 +1266,7 @@
                   "name": "python3-cephfs-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "python3-cephfs-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-cephfs@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1268,7 +1278,7 @@
                   "name": "python3-rados-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "python3-rados-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-rados@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1280,7 +1290,7 @@
                   "name": "python3-rbd-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "python3-rbd-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-rbd@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1292,7 +1302,7 @@
                   "name": "python3-rgw-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "python3-rgw-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-rgw@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1304,7 +1314,7 @@
                   "name": "rados-objclass-devel-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "rados-objclass-devel-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rados-objclass-devel@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1316,7 +1326,7 @@
                   "name": "rbd-fuse-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "rbd-fuse-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-fuse@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1328,7 +1338,7 @@
                   "name": "rbd-mirror-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "rbd-mirror-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-mirror@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1340,7 +1350,7 @@
                   "name": "rbd-nbd-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_id": "rbd-nbd-0:15.2.12.83+g528da226523-3.25.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-nbd@15.2.12.83+g528da226523-3.25.1?arch=s390x\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1358,7 +1368,7 @@
                   "name": "ceph-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "ceph-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1370,7 +1380,7 @@
                   "name": "ceph-base-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "ceph-base-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-base@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1382,7 +1392,7 @@
                   "name": "ceph-common-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "ceph-common-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-common@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1394,7 +1404,7 @@
                   "name": "ceph-fuse-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "ceph-fuse-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-fuse@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1406,7 +1416,7 @@
                   "name": "ceph-immutable-object-cache-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "ceph-immutable-object-cache-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-immutable-object-cache@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1418,7 +1428,7 @@
                   "name": "ceph-mds-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "ceph-mds-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mds@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1430,7 +1440,7 @@
                   "name": "ceph-mgr-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "ceph-mgr-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mgr@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1442,7 +1452,7 @@
                   "name": "ceph-mon-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "ceph-mon-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-mon@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1454,7 +1464,7 @@
                   "name": "ceph-osd-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "ceph-osd-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-osd@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1466,7 +1476,7 @@
                   "name": "ceph-radosgw-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "ceph-radosgw-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/ceph-radosgw@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1489,7 +1499,7 @@
                   "name": "cephfs-shell-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "cephfs-shell-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/cephfs-shell@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1501,7 +1511,7 @@
                   "name": "libcephfs-devel-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "libcephfs-devel-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcephfs-devel@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1513,7 +1523,7 @@
                   "name": "libcephfs2-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "libcephfs2-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libcephfs2@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1525,7 +1535,7 @@
                   "name": "librados-devel-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "librados-devel-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librados-devel@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1537,7 +1547,7 @@
                   "name": "librados2-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "librados2-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librados2@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1549,7 +1559,7 @@
                   "name": "libradospp-devel-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "libradospp-devel-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libradospp-devel@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1561,7 +1571,7 @@
                   "name": "librbd-devel-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "librbd-devel-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librbd-devel@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1573,7 +1583,7 @@
                   "name": "librbd1-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "librbd1-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librbd1@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1585,7 +1595,7 @@
                   "name": "librgw-devel-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "librgw-devel-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librgw-devel@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1597,7 +1607,7 @@
                   "name": "librgw2-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "librgw2-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/librgw2@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1609,7 +1619,7 @@
                   "name": "python3-ceph-argparse-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "python3-ceph-argparse-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-ceph-argparse@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1621,7 +1631,7 @@
                   "name": "python3-ceph-common-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "python3-ceph-common-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-ceph-common@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1633,7 +1643,7 @@
                   "name": "python3-cephfs-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "python3-cephfs-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-cephfs@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1645,7 +1655,7 @@
                   "name": "python3-rados-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "python3-rados-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-rados@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1657,7 +1667,7 @@
                   "name": "python3-rbd-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "python3-rbd-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-rbd@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1669,7 +1679,7 @@
                   "name": "python3-rgw-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "python3-rgw-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python3-rgw@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1681,7 +1691,7 @@
                   "name": "rados-objclass-devel-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "rados-objclass-devel-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rados-objclass-devel@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1693,7 +1703,7 @@
                   "name": "rbd-fuse-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "rbd-fuse-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-fuse@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1705,7 +1715,7 @@
                   "name": "rbd-mirror-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "rbd-mirror-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-mirror@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }
@@ -1717,7 +1727,7 @@
                   "name": "rbd-nbd-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_id": "rbd-nbd-0:15.2.12.83+g528da226523-3.25.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83+g528da226523:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:linuxfoundation:ceph:15.2.12.83\\+g528da226523:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/rbd-nbd@15.2.12.83+g528da226523-3.25.1?arch=x86_64\u0026upstream=ceph-0:15.2.12.83+g528da226523-3.25.1.src.rpm"
                   }
                 }

@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_22117-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_22117-1.json"
       },
       {
         "category": "self",
@@ -686,7 +686,7 @@
     ],
     "title": "Security update for the Linux Kernel",
     "tracking": {
-      "current_release_date": "2026-10-16T16:06:09Z",
+      "current_release_date": "2026-11-11T11:57:15Z",
       "generator": {
         "date": "2026-06-15T11:00:59Z",
         "engine": {
@@ -726,10 +726,20 @@
           "date": "2026-10-16T16:06:09Z",
           "number": "6",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-09T14:25:38Z",
+          "number": "7",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-11T11:57:15Z",
+          "number": "8",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -4544,6 +4554,11 @@
           "category": "external",
           "summary": "SUSE Bug 1266851 for CVE-2026-45886",
           "url": "https://bugzilla.suse.com/1266851"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1290006 for CVE-2026-45886",
+          "url": "https://bugzilla.suse.com/1290006"
         }
       ],
       "remediations": [

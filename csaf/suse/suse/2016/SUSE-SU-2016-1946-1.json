@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2016_1946-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2016/suse-su-2016_1946-1.json"
       },
       {
         "category": "self",
@@ -76,7 +76,7 @@
     ],
     "title": "Security update for hawk2",
     "tracking": {
-      "current_release_date": "2026-09-20T12:15:26Z",
+      "current_release_date": "2026-12-06T08:38:09Z",
       "generator": {
         "date": "2016-08-03T13:26:11Z",
         "engine": {
@@ -96,10 +96,20 @@
           "date": "2026-09-20T12:15:26Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T11:53:26Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:38:09Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -115,7 +125,7 @@
                   "name": "hawk2-0:1.0.1+git.1456406635.49e230d-12.1.s390x",
                   "product_id": "hawk2-0:1.0.1+git.1456406635.49e230d-12.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:hawk:1.0.1+git.1456406635.49e230d:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:hawk:1.0.1\\+git.1456406635.49e230d:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/hawk2@1.0.1+git.1456406635.49e230d-12.1?arch=s390x\u0026upstream=hawk2-0:1.0.1+git.1456406635.49e230d-12.1.src.rpm"
                   }
                 }
@@ -133,7 +143,7 @@
                   "name": "hawk2-0:1.0.1+git.1456406635.49e230d-12.1.x86_64",
                   "product_id": "hawk2-0:1.0.1+git.1456406635.49e230d-12.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:clusterlabs:hawk:1.0.1+git.1456406635.49e230d:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:clusterlabs:hawk:1.0.1\\+git.1456406635.49e230d:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/hawk2@1.0.1+git.1456406635.49e230d-12.1?arch=x86_64\u0026upstream=hawk2-0:1.0.1+git.1456406635.49e230d-12.1.src.rpm"
                   }
                 }

@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2018_1743-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2018/suse-su-2018_1743-1.json"
       },
       {
         "category": "self",
@@ -76,7 +76,7 @@
     ],
     "title": "Security update for dwr",
     "tracking": {
-      "current_release_date": "2026-09-20T12:48:32Z",
+      "current_release_date": "2026-12-06T08:39:17Z",
       "generator": {
         "date": "2018-06-19T13:46:41Z",
         "engine": {
@@ -96,10 +96,20 @@
           "date": "2026-09-20T12:48:32Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T12:33:41Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:39:17Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -115,7 +125,7 @@
                   "name": "dwr-0:3.0rc2+svn4059-0.12.3.10.noarch",
                   "product_id": "dwr-0:3.0rc2+svn4059-0.12.3.10.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:directwebremoting:direct_web_remoting:3.0rc2+svn4059:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:directwebremoting:direct_web_remoting:3.0rc2\\+svn4059:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/dwr@3.0rc2+svn4059-0.12.3.10?arch=noarch\u0026upstream=dwr-0:3.0rc2+svn4059-0.12.3.10.src.rpm"
                   }
                 }

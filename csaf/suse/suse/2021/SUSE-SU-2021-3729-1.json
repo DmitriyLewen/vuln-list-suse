@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2021_3729-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2021/suse-su-2021_3729-1.json"
       },
       {
         "category": "self",
@@ -111,7 +111,7 @@
     ],
     "title": "Security update for ardana-ansible, ardana-monasca, crowbar-openstack, influxdb, kibana, openstack-cinder, openstack-ec2-api, openstack-heat-gbp, openstack-heat-templates, openstack-horizon-plugin-gbp-ui, openstack-keystone, openstack-neutron-gbp, openstack-nova, python-eventlet, rubygem-redcarpet, rubygem-puma",
     "tracking": {
-      "current_release_date": "2026-09-20T14:09:10Z",
+      "current_release_date": "2026-12-06T08:47:19Z",
       "generator": {
         "date": "2021-11-19T12:39:54Z",
         "engine": {
@@ -131,10 +131,20 @@
           "date": "2026-09-20T14:09:10Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T14:08:38Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:47:19Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -270,7 +280,7 @@
                   "name": "crowbar-openstack-0:6.0+git.1630614261.26948f746-3.37.2.noarch",
                   "product_id": "crowbar-openstack-0:6.0+git.1630614261.26948f746-3.37.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:crowbar-openstack_project:crowbar-openstack:6.0+git.1630614261.26948f746:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:crowbar-openstack_project:crowbar-openstack:6.0\\+git.1630614261.26948f746:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/crowbar-openstack@6.0+git.1630614261.26948f746-3.37.2?arch=noarch\u0026upstream=crowbar-openstack-0:6.0+git.1630614261.26948f746-3.37.2.src.rpm"
                   }
                 }
@@ -282,7 +292,7 @@
                   "name": "openstack-cinder-0:13.0.10~dev23-3.31.2.noarch",
                   "product_id": "openstack-cinder-0:13.0.10~dev23-3.31.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:cinder:13.0.10~dev23:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:cinder:13.0.10\\~dev23:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-cinder@13.0.10~dev23-3.31.2?arch=noarch\u0026upstream=openstack-cinder-0:13.0.10~dev23-3.31.2.src.rpm"
                   }
                 }
@@ -294,7 +304,7 @@
                   "name": "openstack-cinder-api-0:13.0.10~dev23-3.31.2.noarch",
                   "product_id": "openstack-cinder-api-0:13.0.10~dev23-3.31.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:cinder:13.0.10~dev23:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:cinder:13.0.10\\~dev23:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-cinder-api@13.0.10~dev23-3.31.2?arch=noarch\u0026upstream=openstack-cinder-0:13.0.10~dev23-3.31.2.src.rpm"
                   }
                 }
@@ -306,7 +316,7 @@
                   "name": "openstack-cinder-backup-0:13.0.10~dev23-3.31.2.noarch",
                   "product_id": "openstack-cinder-backup-0:13.0.10~dev23-3.31.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:cinder:13.0.10~dev23:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:cinder:13.0.10\\~dev23:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-cinder-backup@13.0.10~dev23-3.31.2?arch=noarch\u0026upstream=openstack-cinder-0:13.0.10~dev23-3.31.2.src.rpm"
                   }
                 }
@@ -318,7 +328,7 @@
                   "name": "openstack-cinder-scheduler-0:13.0.10~dev23-3.31.2.noarch",
                   "product_id": "openstack-cinder-scheduler-0:13.0.10~dev23-3.31.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:cinder:13.0.10~dev23:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:cinder:13.0.10\\~dev23:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-cinder-scheduler@13.0.10~dev23-3.31.2?arch=noarch\u0026upstream=openstack-cinder-0:13.0.10~dev23-3.31.2.src.rpm"
                   }
                 }
@@ -341,7 +351,7 @@
                   "name": "openstack-cinder-volume-0:13.0.10~dev23-3.31.2.noarch",
                   "product_id": "openstack-cinder-volume-0:13.0.10~dev23-3.31.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:cinder:13.0.10~dev23:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:cinder:13.0.10\\~dev23:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-cinder-volume@13.0.10~dev23-3.31.2?arch=noarch\u0026upstream=openstack-cinder-0:13.0.10~dev23-3.31.2.src.rpm"
                   }
                 }
@@ -463,7 +473,7 @@
                   "name": "openstack-keystone-0:14.2.1~dev7-3.25.2.noarch",
                   "product_id": "openstack-keystone-0:14.2.1~dev7-3.25.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:keystone:14.2.1~dev7:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:keystone:14.2.1\\~dev7:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-keystone@14.2.1~dev7-3.25.2?arch=noarch\u0026upstream=openstack-keystone-0:14.2.1~dev7-3.25.2.src.rpm"
                   }
                 }
@@ -508,7 +518,7 @@
                   "name": "openstack-nova-0:18.3.1~dev91-3.40.1.noarch",
                   "product_id": "openstack-nova-0:18.3.1~dev91-3.40.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1~dev91:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1\\~dev91:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova@18.3.1~dev91-3.40.1?arch=noarch\u0026upstream=openstack-nova-0:18.3.1~dev91-3.40.1.src.rpm"
                   }
                 }
@@ -520,7 +530,7 @@
                   "name": "openstack-nova-api-0:18.3.1~dev91-3.40.1.noarch",
                   "product_id": "openstack-nova-api-0:18.3.1~dev91-3.40.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1~dev91:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1\\~dev91:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-api@18.3.1~dev91-3.40.1?arch=noarch\u0026upstream=openstack-nova-0:18.3.1~dev91-3.40.1.src.rpm"
                   }
                 }
@@ -532,7 +542,7 @@
                   "name": "openstack-nova-cells-0:18.3.1~dev91-3.40.1.noarch",
                   "product_id": "openstack-nova-cells-0:18.3.1~dev91-3.40.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1~dev91:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1\\~dev91:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-cells@18.3.1~dev91-3.40.1?arch=noarch\u0026upstream=openstack-nova-0:18.3.1~dev91-3.40.1.src.rpm"
                   }
                 }
@@ -544,7 +554,7 @@
                   "name": "openstack-nova-compute-0:18.3.1~dev91-3.40.1.noarch",
                   "product_id": "openstack-nova-compute-0:18.3.1~dev91-3.40.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1~dev91:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1\\~dev91:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-compute@18.3.1~dev91-3.40.1?arch=noarch\u0026upstream=openstack-nova-0:18.3.1~dev91-3.40.1.src.rpm"
                   }
                 }
@@ -556,7 +566,7 @@
                   "name": "openstack-nova-conductor-0:18.3.1~dev91-3.40.1.noarch",
                   "product_id": "openstack-nova-conductor-0:18.3.1~dev91-3.40.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1~dev91:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1\\~dev91:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-conductor@18.3.1~dev91-3.40.1?arch=noarch\u0026upstream=openstack-nova-0:18.3.1~dev91-3.40.1.src.rpm"
                   }
                 }
@@ -568,7 +578,7 @@
                   "name": "openstack-nova-console-0:18.3.1~dev91-3.40.1.noarch",
                   "product_id": "openstack-nova-console-0:18.3.1~dev91-3.40.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1~dev91:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1\\~dev91:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-console@18.3.1~dev91-3.40.1?arch=noarch\u0026upstream=openstack-nova-0:18.3.1~dev91-3.40.1.src.rpm"
                   }
                 }
@@ -580,7 +590,7 @@
                   "name": "openstack-nova-consoleauth-0:18.3.1~dev91-3.40.1.noarch",
                   "product_id": "openstack-nova-consoleauth-0:18.3.1~dev91-3.40.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1~dev91:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1\\~dev91:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-consoleauth@18.3.1~dev91-3.40.1?arch=noarch\u0026upstream=openstack-nova-0:18.3.1~dev91-3.40.1.src.rpm"
                   }
                 }
@@ -603,7 +613,7 @@
                   "name": "openstack-nova-novncproxy-0:18.3.1~dev91-3.40.1.noarch",
                   "product_id": "openstack-nova-novncproxy-0:18.3.1~dev91-3.40.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1~dev91:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1\\~dev91:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-novncproxy@18.3.1~dev91-3.40.1?arch=noarch\u0026upstream=openstack-nova-0:18.3.1~dev91-3.40.1.src.rpm"
                   }
                 }
@@ -615,7 +625,7 @@
                   "name": "openstack-nova-placement-api-0:18.3.1~dev91-3.40.1.noarch",
                   "product_id": "openstack-nova-placement-api-0:18.3.1~dev91-3.40.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1~dev91:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1\\~dev91:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-placement-api@18.3.1~dev91-3.40.1?arch=noarch\u0026upstream=openstack-nova-0:18.3.1~dev91-3.40.1.src.rpm"
                   }
                 }
@@ -627,7 +637,7 @@
                   "name": "openstack-nova-scheduler-0:18.3.1~dev91-3.40.1.noarch",
                   "product_id": "openstack-nova-scheduler-0:18.3.1~dev91-3.40.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1~dev91:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1\\~dev91:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-scheduler@18.3.1~dev91-3.40.1?arch=noarch\u0026upstream=openstack-nova-0:18.3.1~dev91-3.40.1.src.rpm"
                   }
                 }
@@ -639,7 +649,7 @@
                   "name": "openstack-nova-serialproxy-0:18.3.1~dev91-3.40.1.noarch",
                   "product_id": "openstack-nova-serialproxy-0:18.3.1~dev91-3.40.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1~dev91:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1\\~dev91:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-serialproxy@18.3.1~dev91-3.40.1?arch=noarch\u0026upstream=openstack-nova-0:18.3.1~dev91-3.40.1.src.rpm"
                   }
                 }
@@ -662,7 +672,7 @@
                   "name": "openstack-nova-vncproxy-0:18.3.1~dev91-3.40.1.noarch",
                   "product_id": "openstack-nova-vncproxy-0:18.3.1~dev91-3.40.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1~dev91:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1\\~dev91:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-vncproxy@18.3.1~dev91-3.40.1?arch=noarch\u0026upstream=openstack-nova-0:18.3.1~dev91-3.40.1.src.rpm"
                   }
                 }
@@ -674,7 +684,7 @@
                   "name": "python-cinder-0:13.0.10~dev23-3.31.2.noarch",
                   "product_id": "python-cinder-0:13.0.10~dev23-3.31.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:cinder:13.0.10~dev23:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:cinder:13.0.10\\~dev23:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-cinder@13.0.10~dev23-3.31.2?arch=noarch\u0026upstream=openstack-cinder-0:13.0.10~dev23-3.31.2.src.rpm"
                   }
                 }
@@ -742,7 +752,7 @@
                   "name": "python-keystone-0:14.2.1~dev7-3.25.2.noarch",
                   "product_id": "python-keystone-0:14.2.1~dev7-3.25.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:keystone:14.2.1~dev7:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:keystone:14.2.1\\~dev7:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-keystone@14.2.1~dev7-3.25.2?arch=noarch\u0026upstream=openstack-keystone-0:14.2.1~dev7-3.25.2.src.rpm"
                   }
                 }
@@ -765,7 +775,7 @@
                   "name": "python-nova-0:18.3.1~dev91-3.40.1.noarch",
                   "product_id": "python-nova-0:18.3.1~dev91-3.40.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1~dev91:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.3.1\\~dev91:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-nova@18.3.1~dev91-3.40.1?arch=noarch\u0026upstream=openstack-nova-0:18.3.1~dev91-3.40.1.src.rpm"
                   }
                 }

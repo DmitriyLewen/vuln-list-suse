@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_12074-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12074-1.json"
       },
       {
         "category": "self",
@@ -2001,7 +2001,7 @@
     ],
     "title": "kernel-devel-7.2.9-1.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-11-04T21:56:42Z",
+      "current_release_date": "2026-12-14T17:21:50Z",
       "generator": {
         "date": "2026-10-07T00:00:00Z",
         "engine": {
@@ -2071,10 +2071,35 @@
           "date": "2026-11-04T21:56:42Z",
           "number": "12",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:50:10Z",
+          "number": "13",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-26T10:29:32Z",
+          "number": "14",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-01T09:35:31Z",
+          "number": "15",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-08T16:57:41Z",
+          "number": "16",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-14T17:21:50Z",
+          "number": "17",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "12"
+      "version": "17"
     }
   },
   "product_tree": {
@@ -6518,6 +6543,11 @@
           "category": "external",
           "summary": "SUSE Bug 1283833 for CVE-2026-97529",
           "url": "https://bugzilla.suse.com/1283833"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1293472 for CVE-2026-97529",
+          "url": "https://bugzilla.suse.com/1293472"
         }
       ],
       "remediations": [
@@ -8438,7 +8468,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "In the Linux kernel, the following vulnerability has been resolved:\n\nxfs: fix exchange-range reflink flag clearing issue with INO1_WRITTEN\n\nWhen exchanging two full-file ranges, xmi_can_exchange_reflink_flags()\ncan move the reflink inode flag from the file that currently has it to\nthe other file, as long as exactly one side is marked.  This assumes\nthat the file contents, and therefore all shared extents, are exchanged.\n\nThat assumption is not true when XFS_EXCHMAPS_INO1_WRITTEN is set.\nxfs_exchmaps_can_skip_mapping() can skip hole and unwritten mappings\nfrom file1, so an exchange can complete without moving every mapping\nthat the earlier flag-swap decision accounted for.  In that case the\npost-operation cleanup can clear the reflink flag from an inode that\nstill owns shared written extents.  Later writes then take the\nnon-reflink write path and may update blocks that should still have\nbeen protected by CoW, which shows up as data corruption between\nreflink-related files.\n\nFix this by disabling the reflink flag exchange whenever\nXFS_EXCHMAPS_INO1_WRITTEN is requested.  The contents exchange can still\nproceed; the conservative outcome is that both inodes keep the reflink\nflag.  The regular reflink flag cleanup path can drop the extra flag\nlater once the inode no longer has shared extents.",
+          "text": "This CVE ID has been rejected or withdrawn by its CVE Numbering Authority.",
           "title": "CVE description"
         }
       ],
@@ -22204,7 +22234,7 @@
       "notes": [
         {
           "category": "general",
-          "text": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: target: iscsi: Fix hang for aborted WRITE_PENDING commands\n\nWhen a LUN_RESET aborts a WRITE command that is in the\nTRANSPORT_WRITE_PENDING state, the target core sets CMD_T_ABORTED and\nwaits for the frontend to finish processing.\n\nIf the initiator subsequently sends the remaining dataout PDUs,\n__iscsit_check_dataout_hdr() catches the payload, stops the dataout\ntimer if the sequence is final and finally dumps the data.  However, the\niSCSI target doesn't trigger the completion process for these aborted\ncommands. Because of this, the abort path hangs indefinitely in\ntarget_put_cmd_and_wait(), leading to a deadlocked target worker thread.\n\nFix this by explicitly calling target_complete_cmd() when the final\ndataout PDU is received for an aborted WRITE command.\ntarget_complete_cmd() detects the CMD_T_ABORTED flag and cleanly routes\nthe command into target_abort_work, allowing the abort completion to\nsuccessfully unblock.",
+          "text": "This CVE ID has been rejected or withdrawn by its CVE Numbering Authority.",
           "title": "CVE description"
         }
       ],
@@ -34619,9 +34649,9 @@
       "scores": [
         {
           "cvss_v3": {
-            "baseScore": 7,
-            "baseSeverity": "HIGH",
-            "vectorString": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 5.9,
+            "baseSeverity": "MEDIUM",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
             "version": "3.1"
           },
           "products": [
@@ -34648,7 +34678,7 @@
         {
           "category": "impact",
           "date": "2026-10-07T00:00:00Z",
-          "details": "important"
+          "details": "moderate"
         }
       ],
       "title": "CVE-2026-98068"
@@ -34732,9 +34762,9 @@
       "scores": [
         {
           "cvss_v3": {
-            "baseScore": 7,
-            "baseSeverity": "HIGH",
-            "vectorString": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 4.7,
+            "baseSeverity": "MEDIUM",
+            "vectorString": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
             "version": "3.1"
           },
           "products": [
@@ -34761,7 +34791,7 @@
         {
           "category": "impact",
           "date": "2026-10-07T00:00:00Z",
-          "details": "important"
+          "details": "moderate"
         }
       ],
       "title": "CVE-2026-98069"

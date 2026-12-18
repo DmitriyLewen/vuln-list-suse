@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2019_3068-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2019/suse-su-2019_3068-1.json"
       },
       {
         "category": "self",
@@ -156,7 +156,7 @@
     ],
     "title": "Security update for ardana-db, ardana-keystone, ardana-neutron, ardana-nova, crowbar-core, crowbar-openstack, crowbar-ui, openstack-barbican, openstack-heat-templates, openstack-keystone, openstack-neutron, openstack-neutron-gbp, openstack-neutron-lbaas, openstack-nova, openstack-octavia, openstack-sahara, python-psutil, release-notes-suse-openstack-cloud",
     "tracking": {
-      "current_release_date": "2026-09-20T13:21:47Z",
+      "current_release_date": "2026-12-06T08:41:50Z",
       "generator": {
         "date": "2019-11-26T11:21:25Z",
         "engine": {
@@ -176,10 +176,20 @@
           "date": "2026-09-20T13:21:47Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T13:12:32Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:41:50Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -302,7 +312,7 @@
                   "name": "crowbar-openstack-0:6.0+git.1573754820.dd036ef77-3.16.1.noarch",
                   "product_id": "crowbar-openstack-0:6.0+git.1573754820.dd036ef77-3.16.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:crowbar-openstack_project:crowbar-openstack:6.0+git.1573754820.dd036ef77:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:crowbar-openstack_project:crowbar-openstack:6.0\\+git.1573754820.dd036ef77:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/crowbar-openstack@6.0+git.1573754820.dd036ef77-3.16.1?arch=noarch\u0026upstream=crowbar-openstack-0:6.0+git.1573754820.dd036ef77-3.16.1.src.rpm"
                   }
                 }
@@ -402,7 +412,7 @@
                   "name": "openstack-keystone-0:14.1.1~dev28-3.16.1.noarch",
                   "product_id": "openstack-keystone-0:14.1.1~dev28-3.16.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:keystone:14.1.1~dev28:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:keystone:14.1.1\\~dev28:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-keystone@14.1.1~dev28-3.16.1?arch=noarch\u0026upstream=openstack-keystone-0:14.1.1~dev28-3.16.1.src.rpm"
                   }
                 }
@@ -425,7 +435,7 @@
                   "name": "openstack-neutron-0:13.0.6~dev8-3.16.2.noarch",
                   "product_id": "openstack-neutron-0:13.0.6~dev8-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6~dev8:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6\\~dev8:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron@13.0.6~dev8-3.16.2?arch=noarch\u0026upstream=openstack-neutron-0:13.0.6~dev8-3.16.2.src.rpm"
                   }
                 }
@@ -437,7 +447,7 @@
                   "name": "openstack-neutron-dhcp-agent-0:13.0.6~dev8-3.16.2.noarch",
                   "product_id": "openstack-neutron-dhcp-agent-0:13.0.6~dev8-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6~dev8:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6\\~dev8:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-dhcp-agent@13.0.6~dev8-3.16.2?arch=noarch\u0026upstream=openstack-neutron-0:13.0.6~dev8-3.16.2.src.rpm"
                   }
                 }
@@ -471,7 +481,7 @@
                   "name": "openstack-neutron-ha-tool-0:13.0.6~dev8-3.16.2.noarch",
                   "product_id": "openstack-neutron-ha-tool-0:13.0.6~dev8-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6~dev8:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6\\~dev8:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-ha-tool@13.0.6~dev8-3.16.2?arch=noarch\u0026upstream=openstack-neutron-0:13.0.6~dev8-3.16.2.src.rpm"
                   }
                 }
@@ -483,7 +493,7 @@
                   "name": "openstack-neutron-l3-agent-0:13.0.6~dev8-3.16.2.noarch",
                   "product_id": "openstack-neutron-l3-agent-0:13.0.6~dev8-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6~dev8:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6\\~dev8:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-l3-agent@13.0.6~dev8-3.16.2?arch=noarch\u0026upstream=openstack-neutron-0:13.0.6~dev8-3.16.2.src.rpm"
                   }
                 }
@@ -506,7 +516,7 @@
                   "name": "openstack-neutron-lbaas-agent-0:13.0.1~dev16-3.13.1.noarch",
                   "product_id": "openstack-neutron-lbaas-agent-0:13.0.1~dev16-3.13.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.1~dev16:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.1\\~dev16:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-lbaas-agent@13.0.1~dev16-3.13.1?arch=noarch\u0026upstream=openstack-neutron-0:13.0.1~dev16-3.13.1.src.rpm"
                   }
                 }
@@ -518,7 +528,7 @@
                   "name": "openstack-neutron-linuxbridge-agent-0:13.0.6~dev8-3.16.2.noarch",
                   "product_id": "openstack-neutron-linuxbridge-agent-0:13.0.6~dev8-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6~dev8:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6\\~dev8:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-linuxbridge-agent@13.0.6~dev8-3.16.2?arch=noarch\u0026upstream=openstack-neutron-0:13.0.6~dev8-3.16.2.src.rpm"
                   }
                 }
@@ -530,7 +540,7 @@
                   "name": "openstack-neutron-macvtap-agent-0:13.0.6~dev8-3.16.2.noarch",
                   "product_id": "openstack-neutron-macvtap-agent-0:13.0.6~dev8-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6~dev8:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6\\~dev8:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-macvtap-agent@13.0.6~dev8-3.16.2?arch=noarch\u0026upstream=openstack-neutron-0:13.0.6~dev8-3.16.2.src.rpm"
                   }
                 }
@@ -542,7 +552,7 @@
                   "name": "openstack-neutron-metadata-agent-0:13.0.6~dev8-3.16.2.noarch",
                   "product_id": "openstack-neutron-metadata-agent-0:13.0.6~dev8-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6~dev8:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6\\~dev8:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-metadata-agent@13.0.6~dev8-3.16.2?arch=noarch\u0026upstream=openstack-neutron-0:13.0.6~dev8-3.16.2.src.rpm"
                   }
                 }
@@ -554,7 +564,7 @@
                   "name": "openstack-neutron-metering-agent-0:13.0.6~dev8-3.16.2.noarch",
                   "product_id": "openstack-neutron-metering-agent-0:13.0.6~dev8-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6~dev8:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6\\~dev8:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-metering-agent@13.0.6~dev8-3.16.2?arch=noarch\u0026upstream=openstack-neutron-0:13.0.6~dev8-3.16.2.src.rpm"
                   }
                 }
@@ -566,7 +576,7 @@
                   "name": "openstack-neutron-openvswitch-agent-0:13.0.6~dev8-3.16.2.noarch",
                   "product_id": "openstack-neutron-openvswitch-agent-0:13.0.6~dev8-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6~dev8:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6\\~dev8:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-openvswitch-agent@13.0.6~dev8-3.16.2?arch=noarch\u0026upstream=openstack-neutron-0:13.0.6~dev8-3.16.2.src.rpm"
                   }
                 }
@@ -578,7 +588,7 @@
                   "name": "openstack-neutron-server-0:13.0.6~dev8-3.16.2.noarch",
                   "product_id": "openstack-neutron-server-0:13.0.6~dev8-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6~dev8:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6\\~dev8:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-neutron-server@13.0.6~dev8-3.16.2?arch=noarch\u0026upstream=openstack-neutron-0:13.0.6~dev8-3.16.2.src.rpm"
                   }
                 }
@@ -601,7 +611,7 @@
                   "name": "openstack-nova-0:18.2.4~dev22-3.16.2.noarch",
                   "product_id": "openstack-nova-0:18.2.4~dev22-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4~dev22:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4\\~dev22:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova@18.2.4~dev22-3.16.2?arch=noarch\u0026upstream=openstack-nova-0:18.2.4~dev22-3.16.2.src.rpm"
                   }
                 }
@@ -613,7 +623,7 @@
                   "name": "openstack-nova-api-0:18.2.4~dev22-3.16.2.noarch",
                   "product_id": "openstack-nova-api-0:18.2.4~dev22-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4~dev22:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4\\~dev22:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-api@18.2.4~dev22-3.16.2?arch=noarch\u0026upstream=openstack-nova-0:18.2.4~dev22-3.16.2.src.rpm"
                   }
                 }
@@ -625,7 +635,7 @@
                   "name": "openstack-nova-cells-0:18.2.4~dev22-3.16.2.noarch",
                   "product_id": "openstack-nova-cells-0:18.2.4~dev22-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4~dev22:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4\\~dev22:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-cells@18.2.4~dev22-3.16.2?arch=noarch\u0026upstream=openstack-nova-0:18.2.4~dev22-3.16.2.src.rpm"
                   }
                 }
@@ -637,7 +647,7 @@
                   "name": "openstack-nova-compute-0:18.2.4~dev22-3.16.2.noarch",
                   "product_id": "openstack-nova-compute-0:18.2.4~dev22-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4~dev22:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4\\~dev22:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-compute@18.2.4~dev22-3.16.2?arch=noarch\u0026upstream=openstack-nova-0:18.2.4~dev22-3.16.2.src.rpm"
                   }
                 }
@@ -649,7 +659,7 @@
                   "name": "openstack-nova-conductor-0:18.2.4~dev22-3.16.2.noarch",
                   "product_id": "openstack-nova-conductor-0:18.2.4~dev22-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4~dev22:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4\\~dev22:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-conductor@18.2.4~dev22-3.16.2?arch=noarch\u0026upstream=openstack-nova-0:18.2.4~dev22-3.16.2.src.rpm"
                   }
                 }
@@ -661,7 +671,7 @@
                   "name": "openstack-nova-console-0:18.2.4~dev22-3.16.2.noarch",
                   "product_id": "openstack-nova-console-0:18.2.4~dev22-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4~dev22:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4\\~dev22:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-console@18.2.4~dev22-3.16.2?arch=noarch\u0026upstream=openstack-nova-0:18.2.4~dev22-3.16.2.src.rpm"
                   }
                 }
@@ -673,7 +683,7 @@
                   "name": "openstack-nova-consoleauth-0:18.2.4~dev22-3.16.2.noarch",
                   "product_id": "openstack-nova-consoleauth-0:18.2.4~dev22-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4~dev22:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4\\~dev22:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-consoleauth@18.2.4~dev22-3.16.2?arch=noarch\u0026upstream=openstack-nova-0:18.2.4~dev22-3.16.2.src.rpm"
                   }
                 }
@@ -696,7 +706,7 @@
                   "name": "openstack-nova-novncproxy-0:18.2.4~dev22-3.16.2.noarch",
                   "product_id": "openstack-nova-novncproxy-0:18.2.4~dev22-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4~dev22:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4\\~dev22:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-novncproxy@18.2.4~dev22-3.16.2?arch=noarch\u0026upstream=openstack-nova-0:18.2.4~dev22-3.16.2.src.rpm"
                   }
                 }
@@ -708,7 +718,7 @@
                   "name": "openstack-nova-placement-api-0:18.2.4~dev22-3.16.2.noarch",
                   "product_id": "openstack-nova-placement-api-0:18.2.4~dev22-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4~dev22:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4\\~dev22:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-placement-api@18.2.4~dev22-3.16.2?arch=noarch\u0026upstream=openstack-nova-0:18.2.4~dev22-3.16.2.src.rpm"
                   }
                 }
@@ -720,7 +730,7 @@
                   "name": "openstack-nova-scheduler-0:18.2.4~dev22-3.16.2.noarch",
                   "product_id": "openstack-nova-scheduler-0:18.2.4~dev22-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4~dev22:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4\\~dev22:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-scheduler@18.2.4~dev22-3.16.2?arch=noarch\u0026upstream=openstack-nova-0:18.2.4~dev22-3.16.2.src.rpm"
                   }
                 }
@@ -732,7 +742,7 @@
                   "name": "openstack-nova-serialproxy-0:18.2.4~dev22-3.16.2.noarch",
                   "product_id": "openstack-nova-serialproxy-0:18.2.4~dev22-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4~dev22:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4\\~dev22:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-serialproxy@18.2.4~dev22-3.16.2?arch=noarch\u0026upstream=openstack-nova-0:18.2.4~dev22-3.16.2.src.rpm"
                   }
                 }
@@ -755,7 +765,7 @@
                   "name": "openstack-nova-vncproxy-0:18.2.4~dev22-3.16.2.noarch",
                   "product_id": "openstack-nova-vncproxy-0:18.2.4~dev22-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4~dev22:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4\\~dev22:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-nova-vncproxy@18.2.4~dev22-3.16.2?arch=noarch\u0026upstream=openstack-nova-0:18.2.4~dev22-3.16.2.src.rpm"
                   }
                 }
@@ -767,7 +777,7 @@
                   "name": "openstack-octavia-0:3.2.1~dev3-3.16.1.noarch",
                   "product_id": "openstack-octavia-0:3.2.1~dev3-3.16.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:octavia:3.2.1~dev3:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:octavia:3.2.1\\~dev3:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-octavia@3.2.1~dev3-3.16.1?arch=noarch\u0026upstream=openstack-octavia-0:3.2.1~dev3-3.16.1.src.rpm"
                   }
                 }
@@ -779,7 +789,7 @@
                   "name": "openstack-octavia-amphora-agent-0:3.2.1~dev3-3.16.1.noarch",
                   "product_id": "openstack-octavia-amphora-agent-0:3.2.1~dev3-3.16.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:octavia:3.2.1~dev3:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:octavia:3.2.1\\~dev3:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-octavia-amphora-agent@3.2.1~dev3-3.16.1?arch=noarch\u0026upstream=openstack-octavia-0:3.2.1~dev3-3.16.1.src.rpm"
                   }
                 }
@@ -791,7 +801,7 @@
                   "name": "openstack-octavia-api-0:3.2.1~dev3-3.16.1.noarch",
                   "product_id": "openstack-octavia-api-0:3.2.1~dev3-3.16.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:octavia:3.2.1~dev3:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:octavia:3.2.1\\~dev3:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-octavia-api@3.2.1~dev3-3.16.1?arch=noarch\u0026upstream=openstack-octavia-0:3.2.1~dev3-3.16.1.src.rpm"
                   }
                 }
@@ -803,7 +813,7 @@
                   "name": "openstack-octavia-health-manager-0:3.2.1~dev3-3.16.1.noarch",
                   "product_id": "openstack-octavia-health-manager-0:3.2.1~dev3-3.16.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:octavia:3.2.1~dev3:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:octavia:3.2.1\\~dev3:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-octavia-health-manager@3.2.1~dev3-3.16.1?arch=noarch\u0026upstream=openstack-octavia-0:3.2.1~dev3-3.16.1.src.rpm"
                   }
                 }
@@ -815,7 +825,7 @@
                   "name": "openstack-octavia-housekeeping-0:3.2.1~dev3-3.16.1.noarch",
                   "product_id": "openstack-octavia-housekeeping-0:3.2.1~dev3-3.16.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:octavia:3.2.1~dev3:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:octavia:3.2.1\\~dev3:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-octavia-housekeeping@3.2.1~dev3-3.16.1?arch=noarch\u0026upstream=openstack-octavia-0:3.2.1~dev3-3.16.1.src.rpm"
                   }
                 }
@@ -849,7 +859,7 @@
                   "name": "openstack-octavia-worker-0:3.2.1~dev3-3.16.1.noarch",
                   "product_id": "openstack-octavia-worker-0:3.2.1~dev3-3.16.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:octavia:3.2.1~dev3:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:octavia:3.2.1\\~dev3:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/openstack-octavia-worker@3.2.1~dev3-3.16.1?arch=noarch\u0026upstream=openstack-octavia-0:3.2.1~dev3-3.16.1.src.rpm"
                   }
                 }
@@ -916,7 +926,7 @@
                   "name": "python-keystone-0:14.1.1~dev28-3.16.1.noarch",
                   "product_id": "python-keystone-0:14.1.1~dev28-3.16.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:keystone:14.1.1~dev28:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:keystone:14.1.1\\~dev28:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-keystone@14.1.1~dev28-3.16.1?arch=noarch\u0026upstream=openstack-keystone-0:14.1.1~dev28-3.16.1.src.rpm"
                   }
                 }
@@ -928,7 +938,7 @@
                   "name": "python-neutron-0:13.0.6~dev8-3.16.2.noarch",
                   "product_id": "python-neutron-0:13.0.6~dev8-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6~dev8:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:neutron:13.0.6\\~dev8:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-neutron@13.0.6~dev8-3.16.2?arch=noarch\u0026upstream=openstack-neutron-0:13.0.6~dev8-3.16.2.src.rpm"
                   }
                 }
@@ -962,7 +972,7 @@
                   "name": "python-nova-0:18.2.4~dev22-3.16.2.noarch",
                   "product_id": "python-nova-0:18.2.4~dev22-3.16.2.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4~dev22:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:nova:18.2.4\\~dev22:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-nova@18.2.4~dev22-3.16.2?arch=noarch\u0026upstream=openstack-nova-0:18.2.4~dev22-3.16.2.src.rpm"
                   }
                 }
@@ -974,7 +984,7 @@
                   "name": "python-octavia-0:3.2.1~dev3-3.16.1.noarch",
                   "product_id": "python-octavia-0:3.2.1~dev3-3.16.1.noarch",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:openstack:octavia:3.2.1~dev3:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:openstack:octavia:3.2.1\\~dev3:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/python-octavia@3.2.1~dev3-3.16.1?arch=noarch\u0026upstream=openstack-octavia-0:3.2.1~dev3-3.16.1.src.rpm"
                   }
                 }

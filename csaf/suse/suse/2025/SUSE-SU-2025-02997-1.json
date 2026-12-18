@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2025_02997-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2025/suse-su-2025_02997-1.json"
       },
       {
         "category": "self",
@@ -2946,7 +2946,7 @@
     ],
     "title": "Security update for the Linux Kernel",
     "tracking": {
-      "current_release_date": "2026-10-18T10:20:58Z",
+      "current_release_date": "2026-12-17T10:10:03Z",
       "generator": {
         "date": "2025-08-27T12:04:21Z",
         "engine": {
@@ -2971,10 +2971,25 @@
           "date": "2026-10-18T10:20:58Z",
           "number": "3",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T16:53:57Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T09:37:30Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-17T10:10:03Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -4453,7 +4468,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               },
@@ -7195,6 +7210,11 @@
           "category": "external",
           "summary": "SUSE Bug 1238896 for CVE-2024-36350",
           "url": "https://bugzilla.suse.com/1238896"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1290020 for CVE-2024-36350",
+          "url": "https://bugzilla.suse.com/1290020"
         }
       ],
       "remediations": [
@@ -7615,6 +7635,11 @@
           "category": "external",
           "summary": "SUSE Bug 1238896 for CVE-2024-36357",
           "url": "https://bugzilla.suse.com/1238896"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1290020 for CVE-2024-36357",
+          "url": "https://bugzilla.suse.com/1290020"
         }
       ],
       "remediations": [

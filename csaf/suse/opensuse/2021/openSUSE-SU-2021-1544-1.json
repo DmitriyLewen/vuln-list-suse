@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2021_1544-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2021/opensuse-su-2021_1544-1.json"
       },
       {
         "category": "self",
@@ -86,7 +86,7 @@
     ],
     "title": "Security update for aaa_base",
     "tracking": {
-      "current_release_date": "2026-09-20T19:30:58Z",
+      "current_release_date": "2026-12-06T16:23:46Z",
       "generator": {
         "date": "2021-12-06T15:06:44Z",
         "engine": {
@@ -106,10 +106,20 @@
           "date": "2026-09-20T19:30:58Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T18:38:54Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T16:23:46Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -125,7 +135,7 @@
                   "name": "aaa_base-0:84.87+git20180409.04c9dae-lp152.14.10.1.i586",
                   "product_id": "aaa_base-0:84.87+git20180409.04c9dae-lp152.14.10.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87+git20180409.04c9dae:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87\\+git20180409.04c9dae:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/aaa_base@84.87+git20180409.04c9dae-lp152.14.10.1?arch=i586\u0026upstream=aaa_base-0:84.87+git20180409.04c9dae-lp152.14.10.1.src.rpm"
                   }
                 }
@@ -137,7 +147,7 @@
                   "name": "aaa_base-extras-0:84.87+git20180409.04c9dae-lp152.14.10.1.i586",
                   "product_id": "aaa_base-extras-0:84.87+git20180409.04c9dae-lp152.14.10.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87+git20180409.04c9dae:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87\\+git20180409.04c9dae:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/aaa_base-extras@84.87+git20180409.04c9dae-lp152.14.10.1?arch=i586\u0026upstream=aaa_base-0:84.87+git20180409.04c9dae-lp152.14.10.1.src.rpm"
                   }
                 }
@@ -149,7 +159,7 @@
                   "name": "aaa_base-malloccheck-0:84.87+git20180409.04c9dae-lp152.14.10.1.i586",
                   "product_id": "aaa_base-malloccheck-0:84.87+git20180409.04c9dae-lp152.14.10.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87+git20180409.04c9dae:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87\\+git20180409.04c9dae:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/aaa_base-malloccheck@84.87+git20180409.04c9dae-lp152.14.10.1?arch=i586\u0026upstream=aaa_base-0:84.87+git20180409.04c9dae-lp152.14.10.1.src.rpm"
                   }
                 }
@@ -161,7 +171,7 @@
                   "name": "aaa_base-wsl-0:84.87+git20180409.04c9dae-lp152.14.10.1.i586",
                   "product_id": "aaa_base-wsl-0:84.87+git20180409.04c9dae-lp152.14.10.1.i586",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87+git20180409.04c9dae:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87\\+git20180409.04c9dae:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/aaa_base-wsl@84.87+git20180409.04c9dae-lp152.14.10.1?arch=i586\u0026upstream=aaa_base-0:84.87+git20180409.04c9dae-lp152.14.10.1.src.rpm"
                   }
                 }
@@ -179,7 +189,7 @@
                   "name": "aaa_base-0:84.87+git20180409.04c9dae-lp152.14.10.1.x86_64",
                   "product_id": "aaa_base-0:84.87+git20180409.04c9dae-lp152.14.10.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87+git20180409.04c9dae:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87\\+git20180409.04c9dae:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/aaa_base@84.87+git20180409.04c9dae-lp152.14.10.1?arch=x86_64\u0026upstream=aaa_base-0:84.87+git20180409.04c9dae-lp152.14.10.1.src.rpm"
                   }
                 }
@@ -191,7 +201,7 @@
                   "name": "aaa_base-extras-0:84.87+git20180409.04c9dae-lp152.14.10.1.x86_64",
                   "product_id": "aaa_base-extras-0:84.87+git20180409.04c9dae-lp152.14.10.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87+git20180409.04c9dae:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87\\+git20180409.04c9dae:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/aaa_base-extras@84.87+git20180409.04c9dae-lp152.14.10.1?arch=x86_64\u0026upstream=aaa_base-0:84.87+git20180409.04c9dae-lp152.14.10.1.src.rpm"
                   }
                 }
@@ -203,7 +213,7 @@
                   "name": "aaa_base-malloccheck-0:84.87+git20180409.04c9dae-lp152.14.10.1.x86_64",
                   "product_id": "aaa_base-malloccheck-0:84.87+git20180409.04c9dae-lp152.14.10.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87+git20180409.04c9dae:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87\\+git20180409.04c9dae:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/aaa_base-malloccheck@84.87+git20180409.04c9dae-lp152.14.10.1?arch=x86_64\u0026upstream=aaa_base-0:84.87+git20180409.04c9dae-lp152.14.10.1.src.rpm"
                   }
                 }
@@ -215,7 +225,7 @@
                   "name": "aaa_base-wsl-0:84.87+git20180409.04c9dae-lp152.14.10.1.x86_64",
                   "product_id": "aaa_base-wsl-0:84.87+git20180409.04c9dae-lp152.14.10.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87+git20180409.04c9dae:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:a:suse:aaa_base:84.87\\+git20180409.04c9dae:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/aaa_base-wsl@84.87+git20180409.04c9dae-lp152.14.10.1?arch=x86_64\u0026upstream=aaa_base-0:84.87+git20180409.04c9dae-lp152.14.10.1.src.rpm"
                   }
                 }

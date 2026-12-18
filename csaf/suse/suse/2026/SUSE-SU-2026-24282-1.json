@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_24282-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_24282-1.json"
       },
       {
         "category": "self",
@@ -261,7 +261,7 @@
     ],
     "title": "Security update for helm",
     "tracking": {
-      "current_release_date": "2026-10-26T19:19:20Z",
+      "current_release_date": "2026-12-11T10:42:09Z",
       "generator": {
         "date": "2026-10-19T09:48:48Z",
         "engine": {
@@ -281,16 +281,49 @@
           "date": "2026-10-26T19:19:20Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T12:42:24Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-24T09:45:30Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-11T10:42:09Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "5"
     }
   },
   "product_tree": {
     "branches": [
       {
         "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "helm-0:4.3.0-slfo.1.1_1.1.aarch64",
+                "product": {
+                  "name": "helm-0:4.3.0-slfo.1.1_1.1.aarch64",
+                  "product_id": "helm-0:4.3.0-slfo.1.1_1.1.aarch64",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:helm:helm:4.3.0:*:*:*:*:*:*:*",
+                    "purl": "pkg:rpm/suse/helm@4.3.0-slfo.1.1_1.1?arch=aarch64\u0026upstream=helm-0:4.3.0-slfo.1.1_1.1.src.rpm"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "aarch64"
+          },
           {
             "branches": [
               {
@@ -389,6 +422,15 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "helm-0:4.3.0-slfo.1.1_1.1.aarch64 as component of SUSE Linux Micro 6.1",
+          "product_id": "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64"
+        },
+        "product_reference": "helm-0:4.3.0-slfo.1.1_1.1.aarch64",
+        "relates_to_product_reference": "SUSE Linux Micro 6.1"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "helm-0:4.3.0-slfo.1.1_1.1.ppc64le as component of SUSE Linux Micro 6.1",
           "product_id": "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le"
         },
@@ -442,6 +484,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -470,6 +513,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -486,6 +530,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -519,6 +564,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -542,6 +588,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -558,6 +605,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -591,6 +639,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -614,6 +663,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -630,6 +680,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -663,6 +714,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -686,6 +738,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -702,6 +755,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -735,6 +789,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -758,6 +813,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -774,6 +830,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -807,6 +864,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -830,6 +888,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -846,6 +905,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -879,6 +939,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -902,6 +963,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -918,6 +980,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -951,6 +1014,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -974,6 +1038,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -990,6 +1055,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1023,6 +1089,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1046,6 +1113,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1062,6 +1130,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1095,6 +1164,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1116,6 +1186,11 @@
           "category": "external",
           "summary": "SUSE Bug 1280553 for CVE-2026-56852",
           "url": "https://bugzilla.suse.com/1280553"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1294616 for CVE-2026-56852",
+          "url": "https://bugzilla.suse.com/1294616"
         }
       ],
       "remediations": [
@@ -1123,6 +1198,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1139,6 +1215,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1172,6 +1249,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1200,6 +1278,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1216,6 +1295,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1249,6 +1329,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1277,6 +1358,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1293,6 +1375,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1326,6 +1409,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1349,6 +1433,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1365,6 +1450,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1398,6 +1484,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1421,6 +1508,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1437,6 +1525,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1470,6 +1559,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1493,6 +1583,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1509,6 +1600,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1542,6 +1634,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1570,6 +1663,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1586,6 +1680,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1619,6 +1714,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1642,6 +1738,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1658,6 +1755,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1691,6 +1789,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1714,6 +1813,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1730,6 +1830,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1763,6 +1864,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1786,6 +1888,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1802,6 +1905,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1835,6 +1939,7 @@
       ],
       "product_status": {
         "recommended": [
+          "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
           "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1858,6 +1963,7 @@
           "category": "vendor_fix",
           "details": "To install this SUSE Security Update use the SUSE recommended installation methods like YaST online_update or \"zypper patch\".\n",
           "product_ids": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",
@@ -1874,6 +1980,7 @@
             "version": "3.1"
           },
           "products": [
+            "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.aarch64",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.ppc64le",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.s390x",
             "SUSE Linux Micro 6.1:helm-0:4.3.0-slfo.1.1_1.1.x86_64",

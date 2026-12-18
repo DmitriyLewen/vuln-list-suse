@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_2482-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_2482-1.json"
       },
       {
         "category": "self",
@@ -1171,7 +1171,7 @@
     ],
     "title": "Security update for the Linux Kernel",
     "tracking": {
-      "current_release_date": "2026-10-16T16:06:48Z",
+      "current_release_date": "2026-12-15T10:26:15Z",
       "generator": {
         "date": "2026-06-22T11:10:39Z",
         "engine": {
@@ -1216,10 +1216,30 @@
           "date": "2026-10-16T16:06:48Z",
           "number": "7",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T12:48:12Z",
+          "number": "8",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-11T11:57:41Z",
+          "number": "9",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-02T16:46:34Z",
+          "number": "10",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-15T10:26:15Z",
+          "number": "11",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "11"
     }
   },
   "product_tree": {
@@ -2962,7 +2982,7 @@
                   "name": "Open Enterprise Server 25.4",
                   "product_id": "Open Enterprise Server 25.4",
                   "product_identification_helper": {
-                    "cpe": "cpe:/o:novell,inc:OES:25.4"
+                    "cpe": "cpe:/o:novell%2cinc:OES:25.4"
                   }
                 }
               },
@@ -38125,6 +38145,11 @@
           "category": "external",
           "summary": "SUSE Bug 1266851 for CVE-2026-45886",
           "url": "https://bugzilla.suse.com/1266851"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1290006 for CVE-2026-45886",
+          "url": "https://bugzilla.suse.com/1290006"
         }
       ],
       "remediations": [

@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_22183-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22183-1.json"
       },
       {
         "category": "self",
@@ -76,7 +76,7 @@
     ],
     "title": "Security update for python-Brotli",
     "tracking": {
-      "current_release_date": "2026-11-04T21:58:26Z",
+      "current_release_date": "2026-11-16T16:44:46Z",
       "generator": {
         "date": "2026-10-29T14:55:24Z",
         "engine": {
@@ -101,10 +101,20 @@
           "date": "2026-11-04T21:58:26Z",
           "number": "3",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T16:04:56Z",
+          "number": "4",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-16T16:44:46Z",
+          "number": "5",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -348,6 +358,16 @@
           "category": "external",
           "summary": "SUSE Bug 1286564 for CVE-2026-111497",
           "url": "https://bugzilla.suse.com/1286564"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1287778 for CVE-2026-111497",
+          "url": "https://bugzilla.suse.com/1287778"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1287779 for CVE-2026-111497",
+          "url": "https://bugzilla.suse.com/1287779"
         },
         {
           "category": "external",

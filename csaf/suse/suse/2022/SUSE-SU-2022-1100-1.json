@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2022_1100-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2022/suse-su-2022_1100-1.json"
       },
       {
         "category": "self",
@@ -96,7 +96,7 @@
     ],
     "title": "Security update for 389-ds",
     "tracking": {
-      "current_release_date": "2026-09-20T14:20:20Z",
+      "current_release_date": "2026-12-06T08:47:59Z",
       "generator": {
         "date": "2022-04-04T11:00:18Z",
         "engine": {
@@ -116,10 +116,20 @@
           "date": "2026-09-20T14:20:20Z",
           "number": "2",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-15T14:20:33Z",
+          "number": "3",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-06T08:47:59Z",
+          "number": "4",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -135,7 +145,7 @@
                   "name": "389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.aarch64",
                   "product_id": "389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=aarch64\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -147,7 +157,7 @@
                   "name": "389-ds-devel-0:1.4.4.19~git28.b12c72226-150300.3.12.1.aarch64",
                   "product_id": "389-ds-devel-0:1.4.4.19~git28.b12c72226-150300.3.12.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=aarch64\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -159,7 +169,7 @@
                   "name": "389-ds-snmp-0:1.4.4.19~git28.b12c72226-150300.3.12.1.aarch64",
                   "product_id": "389-ds-snmp-0:1.4.4.19~git28.b12c72226-150300.3.12.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=aarch64\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -171,7 +181,7 @@
                   "name": "lib389-0:1.4.4.19~git28.b12c72226-150300.3.12.1.aarch64",
                   "product_id": "lib389-0:1.4.4.19~git28.b12c72226-150300.3.12.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/lib389@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=aarch64\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -183,7 +193,7 @@
                   "name": "libsvrcore0-0:1.4.4.19~git28.b12c72226-150300.3.12.1.aarch64",
                   "product_id": "libsvrcore0-0:1.4.4.19~git28.b12c72226-150300.3.12.1.aarch64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=aarch64\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -201,7 +211,7 @@
                   "name": "389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.ppc64le",
                   "product_id": "389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=ppc64le\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -213,7 +223,7 @@
                   "name": "389-ds-devel-0:1.4.4.19~git28.b12c72226-150300.3.12.1.ppc64le",
                   "product_id": "389-ds-devel-0:1.4.4.19~git28.b12c72226-150300.3.12.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=ppc64le\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -225,7 +235,7 @@
                   "name": "389-ds-snmp-0:1.4.4.19~git28.b12c72226-150300.3.12.1.ppc64le",
                   "product_id": "389-ds-snmp-0:1.4.4.19~git28.b12c72226-150300.3.12.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=ppc64le\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -237,7 +247,7 @@
                   "name": "lib389-0:1.4.4.19~git28.b12c72226-150300.3.12.1.ppc64le",
                   "product_id": "lib389-0:1.4.4.19~git28.b12c72226-150300.3.12.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/lib389@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=ppc64le\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -249,7 +259,7 @@
                   "name": "libsvrcore0-0:1.4.4.19~git28.b12c72226-150300.3.12.1.ppc64le",
                   "product_id": "libsvrcore0-0:1.4.4.19~git28.b12c72226-150300.3.12.1.ppc64le",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=ppc64le\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -267,7 +277,7 @@
                   "name": "389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.s390x",
                   "product_id": "389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=s390x\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -279,7 +289,7 @@
                   "name": "389-ds-devel-0:1.4.4.19~git28.b12c72226-150300.3.12.1.s390x",
                   "product_id": "389-ds-devel-0:1.4.4.19~git28.b12c72226-150300.3.12.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=s390x\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -291,7 +301,7 @@
                   "name": "389-ds-snmp-0:1.4.4.19~git28.b12c72226-150300.3.12.1.s390x",
                   "product_id": "389-ds-snmp-0:1.4.4.19~git28.b12c72226-150300.3.12.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=s390x\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -303,7 +313,7 @@
                   "name": "lib389-0:1.4.4.19~git28.b12c72226-150300.3.12.1.s390x",
                   "product_id": "lib389-0:1.4.4.19~git28.b12c72226-150300.3.12.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/lib389@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=s390x\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -315,7 +325,7 @@
                   "name": "libsvrcore0-0:1.4.4.19~git28.b12c72226-150300.3.12.1.s390x",
                   "product_id": "libsvrcore0-0:1.4.4.19~git28.b12c72226-150300.3.12.1.s390x",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=s390x\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -333,7 +343,7 @@
                   "name": "389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.x86_64",
                   "product_id": "389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=x86_64\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -345,7 +355,7 @@
                   "name": "389-ds-devel-0:1.4.4.19~git28.b12c72226-150300.3.12.1.x86_64",
                   "product_id": "389-ds-devel-0:1.4.4.19~git28.b12c72226-150300.3.12.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-devel@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=x86_64\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -357,7 +367,7 @@
                   "name": "389-ds-snmp-0:1.4.4.19~git28.b12c72226-150300.3.12.1.x86_64",
                   "product_id": "389-ds-snmp-0:1.4.4.19~git28.b12c72226-150300.3.12.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/389-ds-snmp@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=x86_64\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -369,7 +379,7 @@
                   "name": "lib389-0:1.4.4.19~git28.b12c72226-150300.3.12.1.x86_64",
                   "product_id": "lib389-0:1.4.4.19~git28.b12c72226-150300.3.12.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/lib389@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=x86_64\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }
@@ -381,7 +391,7 @@
                   "name": "libsvrcore0-0:1.4.4.19~git28.b12c72226-150300.3.12.1.x86_64",
                   "product_id": "libsvrcore0-0:1.4.4.19~git28.b12c72226-150300.3.12.1.x86_64",
                   "product_identification_helper": {
-                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19~git28.b12c72226:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:redhat:389_directory_server:1.4.4.19\\~git28.b12c72226:*:*:*:*:*:*:*",
                     "purl": "pkg:rpm/suse/libsvrcore0@1.4.4.19~git28.b12c72226-150300.3.12.1?arch=x86_64\u0026upstream=389-ds-0:1.4.4.19~git28.b12c72226-150300.3.12.1.src.rpm"
                   }
                 }

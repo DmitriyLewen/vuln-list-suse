@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_20498-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_20498-1.json"
       },
       {
         "category": "self",
@@ -5541,7 +5541,7 @@
     ],
     "title": "Security update for the Linux Kernel",
     "tracking": {
-      "current_release_date": "2026-09-30T15:55:39Z",
+      "current_release_date": "2026-12-04T09:52:54Z",
       "generator": {
         "date": "2026-02-24T09:10:01Z",
         "engine": {
@@ -5576,10 +5576,20 @@
           "date": "2026-09-30T15:55:39Z",
           "number": "5",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-09T13:54:07Z",
+          "number": "6",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-04T09:52:54Z",
+          "number": "7",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -58708,6 +58718,11 @@
           "category": "external",
           "summary": "SUSE Bug 1256615 for CVE-2025-71089",
           "url": "https://bugzilla.suse.com/1256615"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1293185 for CVE-2025-71089",
+          "url": "https://bugzilla.suse.com/1293185"
         }
       ],
       "remediations": [

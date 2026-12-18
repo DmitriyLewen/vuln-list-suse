@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2026_11665-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_11665-1.json"
       },
       {
         "category": "self",
@@ -201,7 +201,7 @@
     ],
     "title": "ffmpeg-7-7.1.5-2.1 on GA media",
     "tracking": {
-      "current_release_date": "2026-09-17T17:22:31Z",
+      "current_release_date": "2026-12-16T10:39:54Z",
       "generator": {
         "date": "2026-09-02T00:00:00Z",
         "engine": {
@@ -231,10 +231,20 @@
           "date": "2026-09-17T17:22:31Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-10T14:41:32Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-12-16T10:39:54Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -5485,6 +5495,11 @@
           "category": "external",
           "summary": "SUSE Bug 1272768 for CVE-2026-66038",
           "url": "https://bugzilla.suse.com/1272768"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1296072 for CVE-2026-66038",
+          "url": "https://bugzilla.suse.com/1296072"
         }
       ],
       "remediations": [

@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "URL of this CSAF notice",
-        "url": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2026_2284-1.json"
+        "url": "https://ftp.suse.com/pub/projects/security/csaf/2026/suse-su-2026_2284-1.json"
       },
       {
         "category": "self",
@@ -166,7 +166,7 @@
     ],
     "title": "Security update for mariadb",
     "tracking": {
-      "current_release_date": "2026-09-17T16:06:10Z",
+      "current_release_date": "2026-11-18T18:23:00Z",
       "generator": {
         "date": "2026-06-05T12:16:04Z",
         "engine": {
@@ -196,10 +196,20 @@
           "date": "2026-09-17T16:06:10Z",
           "number": "4",
           "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-09T14:40:28Z",
+          "number": "5",
+          "summary": "unknown changes"
+        },
+        {
+          "date": "2026-11-18T18:23:00Z",
+          "number": "6",
+          "summary": "unknown changes"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -3169,6 +3179,11 @@
           "category": "external",
           "summary": "SUSE Bug 1266815 for CVE-2026-48163",
           "url": "https://bugzilla.suse.com/1266815"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1290864 for CVE-2026-48163",
+          "url": "https://bugzilla.suse.com/1290864"
         }
       ],
       "remediations": [
@@ -3418,6 +3433,11 @@
           "category": "external",
           "summary": "SUSE Bug 1266814 for CVE-2026-48165",
           "url": "https://bugzilla.suse.com/1266814"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1290864 for CVE-2026-48165",
+          "url": "https://bugzilla.suse.com/1290864"
         }
       ],
       "remediations": [
@@ -3667,6 +3687,11 @@
           "category": "external",
           "summary": "SUSE Bug 1267542 for CVE-2026-49261",
           "url": "https://bugzilla.suse.com/1267542"
+        },
+        {
+          "category": "external",
+          "summary": "SUSE Bug 1290864 for CVE-2026-49261",
+          "url": "https://bugzilla.suse.com/1290864"
         }
       ],
       "remediations": [
